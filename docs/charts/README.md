@@ -33,7 +33,7 @@ Redraw them with `uv run python -m shelfshock.charts`. Every number is calculate
 - **That rise was uneven.** Food rose 22% in the ten months to January 2024, then 16% in February 2024 alone.
 - **The street dollar is an estimate.** It ran too high from March to June 2023, by about 20% in April. Between the press reports of March 2023 and February 2024 the street dollar rose 82%, not 67%, but March 2023 has only one report.
 - **Two periods are weaker.** Gold prices before March 2016 are partly the source's own estimates. No press quote was found to check March to November 2022.
-- **The verdict is not a winner.** The official dollar alone missed the rise of 2023, but the street dollar alone would have overstated the rise of 2016. The size and speed of the effect are not measured yet.
+- **The verdict is not a winner.** The official dollar alone missed the rise of 2023, but the street dollar alone would have overstated the rise of 2016. The size and speed of the effect are in the [model results](../model_results.md).
 - **The local comparison is weak.** Only potatoes and tomatoes are local, and their prices swing widely (34% and 95%).
 - **The end date matters for vegetables.** They cost 191 in February 2025 and 248 in August 2026, against 100 in February 2022. The other groups differ by at most 17 between the two dates.
 - **Windows differ in length.** The March 2016 window ends after 7 months and the March 2022 window after 6, because another devaluation followed.

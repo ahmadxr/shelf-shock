@@ -8,6 +8,8 @@ A US dollar in Egypt often has two prices: the official one at the bank, and the
 
 The chart shows what moved together. It doesn't prove that the street dollar caused the rise.
 
+Short on time? Read the [one-page summary for a pricing manager](docs/memo/memo.pdf).
+
 ## What the data shows
 
 | | Period | Official dollar | Street dollar | Food |
@@ -55,6 +57,10 @@ You can try your own number in two ways:
 - **Power BI:** open [`powerbi/shelf_shock.pbip`](powerbi) in Power BI Desktop and click "Refresh now" once. It needs the whole `powerbi` folder, but no database.
 
 You can also let only one of the two dollars go up. With the official dollar alone, the tool gives no number for any food, because the data can't tell how much it does by itself. The rules and all the answers are in the [notes on the tool](docs/what_if.md).
+
+### Which dollar does the model pick?
+
+It leans towards the street dollar, but the official one may matter just as much. If I leave out February 2024, the street dollar's lead shrinks from about 0.3 to about 0.1. The effect of both dollars together is much firmer: it stays in every check. The [model results](docs/model_results.md) have all the numbers.
 
 ## The charts behind it
 
@@ -186,7 +192,3 @@ The downloaded tables aren't in this repository, because CAPMAS doesn't say whet
 ## Licence
 
 The code is under the [MIT licence](LICENSE). The data keeps its sources' terms, listed above.
-
-## What comes next
-
-A one-page summary for a pricing manager.
