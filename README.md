@@ -1,4 +1,4 @@
-# Shelf Shock: which dollar do Egypt's food prices follow?
+# Shelf Shock: how the dollar moves food prices in Egypt
 
 A US dollar in Egypt often has two prices: the official one at the bank, and the one people pay on the street. When they drift apart, which should a food company watch?
 
