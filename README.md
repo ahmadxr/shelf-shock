@@ -8,7 +8,7 @@ A US dollar in Egypt often has two prices: the official one at the bank, and the
 
 The chart shows what moved together. It doesn't prove that the street dollar caused the rise.
 
-Short on time? Read the [one-page summary for a pricing manager](docs/memo/memo.pdf).
+There's also a [one-page summary for a pricing manager](docs/memo/memo.pdf).
 
 ## What the data shows
 
@@ -60,7 +60,7 @@ You can also let only one of the two dollars go up. With the official dollar alo
 
 ### Which dollar does the model pick?
 
-It leans towards the street dollar, but the official one may matter just as much. If I leave out February 2024, the street dollar's lead shrinks from about 0.3 to about 0.1. The effect of both dollars together is much firmer: it stays in every check. The [model results](docs/model_results.md) have all the numbers.
+It leans towards the street dollar, but the official one may matter just as much. If I leave out February 2024, the street dollar's lead shrinks from about 0.3 to about 0.1. The effect of both dollars together is much firmer and holds in every check. All the numbers are in the [model results](docs/model_results.md).
 
 ## The charts behind it
 
