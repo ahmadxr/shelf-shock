@@ -177,6 +177,9 @@ def pull(refresh: bool = False) -> None:
         writer.writeheader()
         writer.writerows(rows)
     print(f"{len(rows)} files in {RAW}")
+    changed = [r["path"] for r in rows if known.get(r["path"], r)["sha256"] != r["sha256"]]
+    if changed:
+        print(f"{len(changed)} changed at the source since the last manifest: {', '.join(changed)}")
 
 
 def verify() -> list[str]:

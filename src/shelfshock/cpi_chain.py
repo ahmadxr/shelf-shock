@@ -25,11 +25,10 @@ def published_rates() -> tuple[pd.DataFrame, pd.DataFrame]:
     groups = sources.reference("cpi_groups").set_index("capmas_series")["group"]
 
     def both_bases(kind: str) -> pd.DataFrame:
-        parts = [
-            sources.wide(sources.capmas(f"cpi_{kind}_change_{base}_base"))
-            for base in ("2010", "2018_19")
-        ]
-        return pd.concat(parts)[groups.index].rename(columns=groups).rename_axis(columns=None)
+        parts = [sources.capmas(f"cpi_{kind}_change_{base}_base") for base in ("2010", "2018_19")]
+        # Joined before wide(), so a month that differs between the bases is refused.
+        table = sources.wide(pd.concat(parts))
+        return table[groups.index].rename(columns=groups).rename_axis(columns=None)
 
     return both_bases("monthly"), both_bases("annual")
 

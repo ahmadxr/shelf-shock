@@ -94,6 +94,17 @@ BAD_DATA = {
 }
 
 
+def test_two_index_bases_that_disagree_are_caught(db):
+    """A month in both CPI tables would otherwise be settled silently by min()."""
+    db.execute(
+        "insert into raw.capmas select 'cpi_monthly_change_2010_base', series, month, value + 1 "
+        "from raw.capmas where source_table = 'cpi_monthly_change_2018_19_base' "
+        "and series = 'Meat' and month = '2020-05-01'"
+    )
+    _, problems = load.run_checks(db)
+    assert ("conflicting_duplicates", "Meat", "2020-05") in {p[:3] for p in problems}
+
+
 @pytest.mark.parametrize("check", BAD_DATA)
 def test_each_check_catches_bad_data(db, check):
     db.execute(BAD_DATA[check])

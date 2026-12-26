@@ -80,3 +80,34 @@ def test_pull_replaces_only_missing_and_damaged_files(tmp_path, monkeypatch):
     download.pull()
     assert sorted(pulled) == ["a", "b"]
     assert download.verify() == []
+
+
+def test_pull_names_the_files_whose_source_has_changed(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(download, "RAW", tmp_path / "raw")
+    monkeypatch.setattr(download, "MANIFEST", tmp_path / "manifest.csv")
+    monkeypatch.setattr(download, "sources", lambda: [download.Source(n, f"http://{n}", "test") for n in ("a", "b")])
+    monkeypatch.setattr(download, "fetch", lambda source: b"first version")
+    download.pull()
+    assert "changed" not in capsys.readouterr().out
+
+    for name in ("a", "b"):  # a fresh copy of the repository has the manifest and no files
+        (tmp_path / "raw" / name).unlink()
+    monkeypatch.setattr(download, "fetch", lambda source: b"revised" if source.path == "b" else b"first version")
+    download.pull()
+    assert "1 changed at the source since the last manifest: b" in capsys.readouterr().out
+
+
+def test_index_bases_that_disagree_are_refused(truth, monkeypatch):
+    real = sources.capmas
+
+    def overlapping(name):
+        table = real(name)
+        if name != "cpi_monthly_change_2010_base":
+            return table
+        extra = real("cpi_monthly_change_2018_19_base")
+        extra = extra[extra["month"] == made_up_data.month("2020-05")]
+        return pd.concat([table, extra.assign(value=extra["value"] + 1)])
+
+    monkeypatch.setattr(sources, "capmas", overlapping)
+    with pytest.raises(ValueError, match="different values for the same month"):
+        cpi_chain.food_index()

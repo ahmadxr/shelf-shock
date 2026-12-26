@@ -9,6 +9,7 @@ a chart is calculated here from the database.
 
 from __future__ import annotations
 
+import sys
 import textwrap
 
 import matplotlib
@@ -574,11 +575,19 @@ def draw(conn: psycopg.Connection) -> None:
     group_paths(panels, labels)
 
 
-def main() -> None:
+def main() -> int:
     print(f"Charts in {OUT.relative_to(ROOT).as_posix()}/")
-    with load.connect() as conn:
-        draw(conn)
+    try:
+        with load.connect() as conn:
+            draw(conn)
+    except psycopg.errors.UndefinedTable:
+        print("Stopped. The database is empty. Run: uv run python -m shelfshock.run --all")
+        return 1
+    except (load.LoadRefused, psycopg.OperationalError) as why:
+        print(f"Stopped. {why}")
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

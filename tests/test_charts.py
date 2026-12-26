@@ -38,6 +38,12 @@ def test_labels_are_moved_apart_and_keep_their_order():
     assert charts.spread([50, 10, 90], 10) == [50, 10, 90]
 
 
+def test_a_refused_database_gives_a_message_and_not_a_crash(monkeypatch, capsys):
+    monkeypatch.setenv("PGDATABASE", "postgres")
+    assert charts.main() == 1
+    assert "must start with 'shelfshock'" in capsys.readouterr().out
+
+
 def test_signed_numbers():
     assert [charts.signed(v) for v in (41.4, -17.9, 0.13, -0.2)] == ["+41%", "−18%", "0%", "0%"]
 

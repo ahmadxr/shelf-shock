@@ -127,7 +127,7 @@ The load deletes and rebuilds its tables, so it only accepts a database whose na
 
 The tests run on made-up data with the official tables' errors planted in it, then again on the real files once you've downloaded them. Without a database, the tests that need one are skipped.
 
-Your results may differ if a source has revised its data since I downloaded it. To see which files changed, compare the `sha256` column of `data/manifest.csv` before and after your download. The two IMF files always change, because they contain the time of the request.
+Your results may differ if a source has revised its data since I downloaded it. The download prints the names of the files that changed. The two IMF files always change, because they contain the time of the request.
 
 ## Data and credits
 
