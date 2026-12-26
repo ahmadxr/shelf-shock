@@ -1,0 +1,794 @@
+{
+ "pounds for a dollar": {
+  "goes where experts expect": {
+   "2026-12": 53.91,
+   "2027-06": 53.543,
+   "2027-12": 54.739,
+   "2028-06": 55.749,
+   "2028-12": 56.496
+  },
+  "lowest expert forecast": {
+   "2026-12": 53.91,
+   "2027-06": 51.709,
+   "2027-12": 50.0,
+   "2028-06": 54.82,
+   "2028-12": 53.647
+  },
+  "highest expert forecast": {
+   "2026-12": 53.91,
+   "2027-06": 56.874,
+   "2027-12": 60.0,
+   "2028-06": 58.9,
+   "2028-12": 60.088
+  },
+  "pound crashes": {
+   "2026-12": 53.91,
+   "2027-06": 53.543,
+   "2027-12": 61.826,
+   "2028-06": 71.39,
+   "2028-12": 75.252
+  }
+ },
+ "past forecasts": {
+  "past IMF forecasts": {
+   "all, 3 months": {
+    "off": 3.994,
+    "tests": 95,
+    "too low": 0.979,
+    "within 5": 0.758,
+    "within 10": 0.916,
+    "within 15": 0.958
+   },
+   "calm, 3 months": {
+    "off": 3.037,
+    "tests": 79,
+    "too low": -0.562,
+    "within 5": 0.835,
+    "within 10": 0.962,
+    "within 15": 0.987
+   },
+   "crash, 3 months": {
+    "off": 8.721,
+    "tests": 16,
+    "too low": 8.584,
+    "within 5": 0.375,
+    "within 10": 0.688,
+    "within 15": 0.812
+   },
+   "all, 12 months": {
+    "off": 18.41,
+    "tests": 86,
+    "too low": 8.179,
+    "within 5": 0.105,
+    "within 10": 0.384,
+    "within 15": 0.628
+   },
+   "calm, 12 months": {
+    "off": 9.049,
+    "tests": 57,
+    "too low": -6.274,
+    "within 5": 0.14,
+    "within 10": 0.561,
+    "within 15": 0.895
+   },
+   "crash, 12 months": {
+    "off": 36.81,
+    "tests": 29,
+    "too low": 36.586,
+    "within 5": 0.034,
+    "within 10": 0.034,
+    "within 15": 0.103
+   },
+   "all, 24 months": {
+    "off": 41.457,
+    "tests": 74,
+    "too low": 29.288,
+    "within 5": 0.095,
+    "within 10": 0.203,
+    "within 15": 0.297
+   },
+   "calm, 24 months": {
+    "off": 14.075,
+    "tests": 32,
+    "too low": -14.067,
+    "within 5": 0.188,
+    "within 10": 0.375,
+    "within 15": 0.469
+   },
+   "crash, 24 months": {
+    "off": 62.32,
+    "tests": 42,
+    "too low": 62.32,
+    "within 5": 0.024,
+    "within 10": 0.071,
+    "within 15": 0.167
+   }
+  },
+  "real later dollar": {
+   "all, 3 months": {
+    "off": 3.086,
+    "tests": 95,
+    "too low": 0.592,
+    "within 5": 0.832,
+    "within 10": 0.937,
+    "within 15": 0.979
+   },
+   "calm, 3 months": {
+    "off": 2.546,
+    "tests": 79,
+    "too low": -0.152,
+    "within 5": 0.886,
+    "within 10": 0.975,
+    "within 15": 0.987
+   },
+   "crash, 3 months": {
+    "off": 5.749,
+    "tests": 16,
+    "too low": 4.267,
+    "within 5": 0.562,
+    "within 10": 0.75,
+    "within 15": 0.938
+   },
+   "all, 12 months": {
+    "off": 8.44,
+    "tests": 86,
+    "too low": 4.294,
+    "within 5": 0.593,
+    "within 10": 0.733,
+    "within 15": 0.849
+   },
+   "calm, 12 months": {
+    "off": 3.611,
+    "tests": 57,
+    "too low": -2.273,
+    "within 5": 0.825,
+    "within 10": 0.982,
+    "within 15": 1.0
+   },
+   "crash, 12 months": {
+    "off": 17.932,
+    "tests": 29,
+    "too low": 17.202,
+    "within 5": 0.138,
+    "within 10": 0.241,
+    "within 15": 0.552
+   },
+   "all, 24 months": {
+    "off": 22.424,
+    "tests": 74,
+    "too low": 16.056,
+    "within 5": 0.135,
+    "within 10": 0.486,
+    "within 15": 0.622
+   },
+   "calm, 24 months": {
+    "off": 7.322,
+    "tests": 32,
+    "too low": -5.287,
+    "within 5": 0.156,
+    "within 10": 0.844,
+    "within 15": 1.0
+   },
+   "crash, 24 months": {
+    "off": 33.93,
+    "tests": 42,
+    "too low": 32.317,
+    "within 5": 0.119,
+    "within 10": 0.214,
+    "within 15": 0.333
+   }
+  },
+  "stays the same": {
+   "all, 3 months": {
+    "off": 3.346,
+    "tests": 95,
+    "too low": 0.618,
+    "within 5": 0.8,
+    "within 10": 0.947,
+    "within 15": 0.958
+   },
+   "calm, 3 months": {
+    "off": 2.706,
+    "tests": 79,
+    "too low": -0.415,
+    "within 5": 0.861,
+    "within 10": 0.975,
+    "within 15": 0.975
+   },
+   "crash, 3 months": {
+    "off": 6.508,
+    "tests": 16,
+    "too low": 5.716,
+    "within 5": 0.5,
+    "within 10": 0.812,
+    "within 15": 0.875
+   },
+   "all, 12 months": {
+    "off": 14.447,
+    "tests": 86,
+    "too low": 9.374,
+    "within 5": 0.395,
+    "within 10": 0.64,
+    "within 15": 0.698
+   },
+   "calm, 12 months": {
+    "off": 5.154,
+    "tests": 57,
+    "too low": -2.499,
+    "within 5": 0.579,
+    "within 10": 0.912,
+    "within 15": 0.982
+   },
+   "crash, 12 months": {
+    "off": 32.712,
+    "tests": 29,
+    "too low": 32.712,
+    "within 5": 0.034,
+    "within 10": 0.103,
+    "within 15": 0.138
+   },
+   "all, 24 months": {
+    "off": 39.849,
+    "tests": 74,
+    "too low": 33.109,
+    "within 5": 0.176,
+    "within 10": 0.284,
+    "within 15": 0.432
+   },
+   "calm, 24 months": {
+    "off": 8.81,
+    "tests": 32,
+    "too low": -6.776,
+    "within 5": 0.406,
+    "within 10": 0.562,
+    "within 15": 0.875
+   },
+   "crash, 24 months": {
+    "off": 63.497,
+    "tests": 42,
+    "too low": 63.497,
+    "within 5": 0.0,
+    "within 10": 0.071,
+    "within 15": 0.095
+   }
+  },
+  "rises with past inflation": {
+   "all, 3 months": {
+    "off": 3.575,
+    "tests": 95,
+    "too low": -0.225,
+    "within 5": 0.8,
+    "within 10": 0.958,
+    "within 15": 0.958
+   },
+   "calm, 3 months": {
+    "off": 2.986,
+    "tests": 79,
+    "too low": -1.279,
+    "within 5": 0.861,
+    "within 10": 0.975,
+    "within 15": 0.975
+   },
+   "crash, 3 months": {
+    "off": 6.482,
+    "tests": 16,
+    "too low": 4.981,
+    "within 5": 0.5,
+    "within 10": 0.875,
+    "within 15": 0.875
+   },
+   "all, 12 months": {
+    "off": 15.649,
+    "tests": 86,
+    "too low": 3.669,
+    "within 5": 0.174,
+    "within 10": 0.442,
+    "within 15": 0.698
+   },
+   "calm, 12 months": {
+    "off": 9.316,
+    "tests": 57,
+    "too low": -8.589,
+    "within 5": 0.193,
+    "within 10": 0.596,
+    "within 15": 0.965
+   },
+   "crash, 12 months": {
+    "off": 28.097,
+    "tests": 29,
+    "too low": 27.761,
+    "within 5": 0.138,
+    "within 10": 0.138,
+    "within 15": 0.172
+   },
+   "all, 24 months": {
+    "off": 39.204,
+    "tests": 74,
+    "too low": 20.512,
+    "within 5": 0.068,
+    "within 10": 0.176,
+    "within 15": 0.27
+   },
+   "calm, 24 months": {
+    "off": 21.005,
+    "tests": 32,
+    "too low": -20.894,
+    "within 5": 0.062,
+    "within 10": 0.156,
+    "within 15": 0.219
+   },
+   "crash, 24 months": {
+    "off": 53.07,
+    "tests": 42,
+    "too low": 52.059,
+    "within 5": 0.071,
+    "within 10": 0.19,
+    "within 15": 0.31
+   }
+  },
+  "no model: prices do not change": {
+   "all, 3 months": {
+    "off": 5.327,
+    "tests": 95,
+    "too low": 4.021,
+    "within 5": 0.737,
+    "within 10": 0.874,
+    "within 15": 0.926
+   },
+   "calm, 3 months": {
+    "off": 3.918,
+    "tests": 79,
+    "too low": 2.347,
+    "within 5": 0.823,
+    "within 10": 0.949,
+    "within 15": 0.962
+   },
+   "crash, 3 months": {
+    "off": 12.287,
+    "tests": 16,
+    "too low": 12.287,
+    "within 5": 0.312,
+    "within 10": 0.5,
+    "within 15": 0.75
+   },
+   "all, 12 months": {
+    "off": 19.376,
+    "tests": 86,
+    "too low": 18.961,
+    "within 5": 0.395,
+    "within 10": 0.523,
+    "within 15": 0.581
+   },
+   "calm, 12 months": {
+    "off": 6.755,
+    "tests": 57,
+    "too low": 6.129,
+    "within 5": 0.596,
+    "within 10": 0.772,
+    "within 15": 0.86
+   },
+   "crash, 12 months": {
+    "off": 44.184,
+    "tests": 29,
+    "too low": 44.184,
+    "within 5": 0.0,
+    "within 10": 0.034,
+    "within 15": 0.034
+   },
+   "all, 24 months": {
+    "off": 50.535,
+    "tests": 74,
+    "too low": 50.417,
+    "within 5": 0.149,
+    "within 10": 0.27,
+    "within 15": 0.324
+   },
+   "calm, 24 months": {
+    "off": 10.191,
+    "tests": 32,
+    "too low": 9.918,
+    "within 5": 0.344,
+    "within 10": 0.625,
+    "within 15": 0.75
+   },
+   "crash, 24 months": {
+    "off": 81.274,
+    "tests": 42,
+    "too low": 81.274,
+    "within 5": 0.0,
+    "within 10": 0.0,
+    "within 15": 0.0
+   }
+  }
+ },
+ "food without vegetables": {
+  "until the start": 1.331,
+  "rises": {
+   "2027": [
+    6.793,
+    -3.324,
+    16.62
+   ],
+   "2028": [
+    7.468,
+    0.357,
+    17.459
+   ],
+   "both years": [
+    14.769,
+    1.643,
+    26.289
+   ]
+  },
+  "with crashes": {
+   "2027": [
+    -0.709,
+    52.581
+   ],
+   "2028": [
+    1.409,
+    65.365
+   ],
+   "both years": [
+    2.044,
+    116.324
+   ]
+  },
+  "other": {
+   "stays the same": {
+    "dollar at the end": 54.865,
+    "2027": 7.064,
+    "2028": 5.325,
+    "both years": 12.766
+   },
+   "goes where experts expect": {
+    "dollar at the end": 56.496,
+    "2027": 6.793,
+    "2028": 7.468,
+    "both years": 14.769
+   },
+   "rises with past inflation": {
+    "dollar at the end": 75.722,
+    "2027": 16.364,
+    "2028": 15.376,
+    "both years": 34.255
+   },
+   "pound crashes": {
+    "dollar at the end": 75.252,
+    "2027": 12.327,
+    "2028": 20.152,
+    "both years": 34.963
+   }
+  },
+  "periods without a crash": {
+   "12": 67,
+   "24": 42
+  },
+  "periods": {
+   "12": 96,
+   "24": 84
+  },
+  "100 x log change since 2026-12": {
+   "2026-12": {
+    "middle": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "2027-01": {
+    "middle": 1.905,
+    "low": -0.249,
+    "high": 3.782
+   },
+   "2027-02": {
+    "middle": 4.788,
+    "low": 1.744,
+    "high": 7.692
+   },
+   "2027-03": {
+    "middle": 6.21,
+    "low": 1.378,
+    "high": 9.895
+   },
+   "2027-04": {
+    "middle": 6.814,
+    "low": 1.082,
+    "high": 11.229
+   },
+   "2027-05": {
+    "middle": 7.289,
+    "low": 1.16,
+    "high": 12.31
+   },
+   "2027-06": {
+    "middle": 6.241,
+    "low": -0.656,
+    "high": 12.356
+   },
+   "2027-07": {
+    "middle": 5.989,
+    "low": -1.439,
+    "high": 12.955
+   },
+   "2027-08": {
+    "middle": 5.939,
+    "low": -1.938,
+    "high": 13.35
+   },
+   "2027-09": {
+    "middle": 5.852,
+    "low": -2.527,
+    "high": 13.634
+   },
+   "2027-10": {
+    "middle": 5.644,
+    "low": -3.249,
+    "high": 13.782
+   },
+   "2027-11": {
+    "middle": 5.691,
+    "low": -3.726,
+    "high": 14.169
+   },
+   "2027-12": {
+    "middle": 6.573,
+    "low": -3.381,
+    "high": 15.375
+   },
+   "2028-01": {
+    "middle": 8.589,
+    "low": -2.528,
+    "high": 17.525
+   },
+   "2028-02": {
+    "middle": 11.725,
+    "low": 0.585,
+    "high": 21.619
+   },
+   "2028-03": {
+    "middle": 12.804,
+    "low": 0.865,
+    "high": 23.594
+   },
+   "2028-04": {
+    "middle": 13.846,
+    "low": 1.48,
+    "high": 24.387
+   },
+   "2028-05": {
+    "middle": 14.58,
+    "low": 2.266,
+    "high": 24.834
+   },
+   "2028-06": {
+    "middle": 13.798,
+    "low": 2.129,
+    "high": 23.728
+   },
+   "2028-07": {
+    "middle": 13.672,
+    "low": 2.187,
+    "high": 23.351
+   },
+   "2028-08": {
+    "middle": 13.634,
+    "low": 2.27,
+    "high": 23.174
+   },
+   "2028-09": {
+    "middle": 13.448,
+    "low": 1.977,
+    "high": 22.958
+   },
+   "2028-10": {
+    "middle": 13.096,
+    "low": 1.459,
+    "high": 22.601
+   },
+   "2028-11": {
+    "middle": 13.013,
+    "low": 1.151,
+    "high": 22.536
+   },
+   "2028-12": {
+    "middle": 13.775,
+    "low": 1.629,
+    "high": 23.34
+   }
+  }
+ },
+ "total food": {
+  "until the start": -0.141,
+  "rises": {
+   "2027": [
+    7.166,
+    -6.136,
+    19.09
+   ],
+   "2028": [
+    8.838,
+    -0.081,
+    16.769
+   ],
+   "both years": [
+    16.638,
+    -0.546,
+    28.881
+   ]
+  },
+  "with crashes": {
+   "2027": [
+    -1.476,
+    47.141
+   ],
+   "2028": [
+    0.744,
+    62.433
+   ],
+   "both years": [
+    0.908,
+    115.919
+   ]
+  },
+  "other": {
+   "stays the same": {
+    "dollar at the end": 54.865,
+    "2027": 7.402,
+    "2028": 6.714,
+    "both years": 14.614
+   },
+   "goes where experts expect": {
+    "dollar at the end": 56.496,
+    "2027": 7.166,
+    "2028": 8.838,
+    "both years": 16.638
+   },
+   "rises with past inflation": {
+    "dollar at the end": 75.722,
+    "2027": 16.631,
+    "2028": 16.707,
+    "both years": 36.117
+   },
+   "pound crashes": {
+    "dollar at the end": 75.252,
+    "2027": 12.743,
+    "2028": 21.349,
+    "both years": 36.813
+   }
+  },
+  "periods without a crash": {
+   "12": 67,
+   "24": 42
+  },
+  "periods": {
+   "12": 96,
+   "24": 84
+  },
+  "100 x log change since 2026-12": {
+   "2026-12": {
+    "middle": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "2027-01": {
+    "middle": 0.9,
+    "low": -1.858,
+    "high": 3.567
+   },
+   "2027-02": {
+    "middle": 4.032,
+    "low": -1.008,
+    "high": 7.781
+   },
+   "2027-03": {
+    "middle": 6.059,
+    "low": -0.246,
+    "high": 10.6
+   },
+   "2027-04": {
+    "middle": 6.982,
+    "low": 0.389,
+    "high": 12.412
+   },
+   "2027-05": {
+    "middle": 7.084,
+    "low": -0.058,
+    "high": 13.71
+   },
+   "2027-06": {
+    "middle": 5.349,
+    "low": -2.245,
+    "high": 12.529
+   },
+   "2027-07": {
+    "middle": 5.304,
+    "low": -3.156,
+    "high": 12.991
+   },
+   "2027-08": {
+    "middle": 6.527,
+    "low": -2.502,
+    "high": 14.647
+   },
+   "2027-09": {
+    "middle": 7.945,
+    "low": -2.108,
+    "high": 17.505
+   },
+   "2027-10": {
+    "middle": 8.28,
+    "low": -2.281,
+    "high": 18.183
+   },
+   "2027-11": {
+    "middle": 7.508,
+    "low": -3.983,
+    "high": 17.741
+   },
+   "2027-12": {
+    "middle": 6.921,
+    "low": -6.333,
+    "high": 17.471
+   },
+   "2028-01": {
+    "middle": 8.029,
+    "low": -6.408,
+    "high": 19.085
+   },
+   "2028-02": {
+    "middle": 11.453,
+    "low": -2.851,
+    "high": 22.458
+   },
+   "2028-03": {
+    "middle": 13.121,
+    "low": -0.714,
+    "high": 24.122
+   },
+   "2028-04": {
+    "middle": 14.497,
+    "low": 0.509,
+    "high": 25.39
+   },
+   "2028-05": {
+    "middle": 14.884,
+    "low": 1.486,
+    "high": 25.507
+   },
+   "2028-06": {
+    "middle": 13.52,
+    "low": -0.003,
+    "high": 23.82
+   },
+   "2028-07": {
+    "middle": 13.712,
+    "low": 0.169,
+    "high": 23.77
+   },
+   "2028-08": {
+    "middle": 15.069,
+    "low": 1.64,
+    "high": 24.997
+   },
+   "2028-09": {
+    "middle": 16.516,
+    "low": 2.49,
+    "high": 26.427
+   },
+   "2028-10": {
+    "middle": 16.847,
+    "low": 2.14,
+    "high": 26.761
+   },
+   "2028-11": {
+    "middle": 16.041,
+    "low": 0.659,
+    "high": 25.979
+   },
+   "2028-12": {
+    "middle": 15.39,
+    "low": -0.547,
+    "high": 25.372
+   }
+  }
+ }
+}

@@ -109,6 +109,12 @@ def sources() -> list[Source]:
             "World Bank",
         ),
         Source(
+            "worldbank/inflation_yearly.json",
+            "https://api.worldbank.org/v2/country/EGY/indicator/FP.CPI.TOTL.ZG"
+            "?date=2000:2026&format=json&per_page=100",
+            "World Bank",
+        ),
+        Source(
             "worldbank/commodity_prices.xlsx",
             "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026"
             "/related/CMO-Historical-Data-Monthly.xlsx",

@@ -1,0 +1,7761 @@
+{
+ "seed": 20261226,
+ "data": "efc8bca3805d",
+ "pounds for a dollar that the IMF expected": {
+  "2023-06": {
+   "2023-12": 33.45,
+   "2024-12": 35.5,
+   "2025-12": 37.12
+  },
+  "2023-08": {
+   "2024-12": 35.5,
+   "2025-12": 37.12
+  },
+  "2023-10": {
+   "2024-12": 43.56,
+   "2025-12": 46.16
+  },
+  "2024-02": {
+   "2024-12": 43.56,
+   "2025-12": 46.16
+  },
+  "2024-08": {
+   "2025-12": 58.39,
+   "2026-12": 59.46
+  },
+  "2025-02": {
+   "2025-12": 54.89,
+   "2026-12": 57.21
+  },
+  "2025-08": {
+   "2026-12": 54.14,
+   "2027-12": 54.65
+  }
+ },
+ "runs": 4000,
+ "range factors": {
+  "1": 1.35,
+  "3": 1.4,
+  "6": 1.4,
+  "12": 1.3
+ },
+ "rule on made-up prices": {
+  "official 0.35, street 0.0": {
+   "helped": 0.37,
+   "mixed": 0.439,
+   "did not help": 0.191
+  },
+  "official 0.0, street 0.35": {
+   "helped": 0.288,
+   "mixed": 0.457,
+   "did not help": 0.254
+  },
+  "official 0.25, street 0.25": {
+   "helped": 0.172,
+   "mixed": 0.476,
+   "did not help": 0.352
+  },
+  "official 0.0, street 0.0": {
+   "helped": 0.067,
+   "mixed": 0.378,
+   "did not help": 0.555
+  }
+ },
+ "answers": {
+  "scenario": {
+   "answer": "mixed",
+   "better at months": [
+    6,
+    12
+   ]
+  },
+  "forecast": {
+   "answer": "did not help",
+   "better at months": []
+  }
+ },
+ "scores": [
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 1,
+   "error": 1.305,
+   "bias": -1.305,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 3,
+   "error": 3.392,
+   "bias": -2.457,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 6,
+   "error": 14.596,
+   "bias": -14.049,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 12,
+   "error": 21.888,
+   "bias": -21.888,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 2.77,
+   "bias": 2.77,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 10.283,
+   "bias": 10.283,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 13.082,
+   "bias": 13.082,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 39.884,
+   "bias": 39.884,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 1.804,
+   "bias": 0.798,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 4.805,
+   "bias": 3.176,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 6.7,
+   "bias": -1.087,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 3.366,
+   "bias": 2.765,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 1.806,
+   "bias": 0.133,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 4.942,
+   "bias": 1.686,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 7.723,
+   "bias": -3.158,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 3.811,
+   "bias": -0.727,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 1.812,
+   "bias": 0.069,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 5.029,
+   "bias": 1.614,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 6.801,
+   "bias": -3.868,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 2.969,
+   "bias": -2.56,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 1.517,
+   "bias": 0.885,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 3.562,
+   "bias": 3.562,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 2.918,
+   "bias": 1.32,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 3.419,
+   "bias": -3.419,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 2.276,
+   "bias": 0.621,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 7.895,
+   "bias": 3.17,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 15.32,
+   "bias": -1.958,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 11.378,
+   "bias": 10.337,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 1.312,
+   "bias": -0.197,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 3.961,
+   "bias": 0.94,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 10.059,
+   "bias": -5.271,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 10.4,
+   "bias": -3.936,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 1,
+   "error": 1.305,
+   "bias": -1.305,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 3,
+   "error": 3.392,
+   "bias": -2.457,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 6,
+   "error": 14.596,
+   "bias": -14.049,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 12,
+   "error": 21.888,
+   "bias": -21.888,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 2.77,
+   "bias": 2.77,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 10.283,
+   "bias": 10.283,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 13.082,
+   "bias": 13.082,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 39.884,
+   "bias": 39.884,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 1.492,
+   "bias": 0.621,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 4.567,
+   "bias": 1.438,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 12.652,
+   "bias": -7.365,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 12.294,
+   "bias": -11.784,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 1.75,
+   "bias": -0.001,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 4.937,
+   "bias": 0.01,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 13.504,
+   "bias": -9.489,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 13.938,
+   "bias": -13.938,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 1.919,
+   "bias": 0.1,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 5.551,
+   "bias": 0.365,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 13.973,
+   "bias": -9.358,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 15.082,
+   "bias": -15.082,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 1.636,
+   "bias": 1.183,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 4.52,
+   "bias": 1.771,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 12.203,
+   "bias": -8.49,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 17.291,
+   "bias": -17.291,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 1.129,
+   "bias": -0.26,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 3.801,
+   "bias": 0.757,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 12.091,
+   "bias": -5.721,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 13.423,
+   "bias": -2.576,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 1.303,
+   "bias": -0.162,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 3.903,
+   "bias": 0.971,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 10.109,
+   "bias": -5.574,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 10.637,
+   "bias": -4.306,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 1,
+   "error": 1.65,
+   "bias": -1.65,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 3,
+   "error": 5.0,
+   "bias": -3.35,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 6,
+   "error": 14.78,
+   "bias": -14.78,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 12,
+   "error": 22.696,
+   "bias": -22.696,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 2.563,
+   "bias": 2.563,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 9.838,
+   "bias": 9.838,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 13.363,
+   "bias": 13.363,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 41.645,
+   "bias": 41.645,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 2.442,
+   "bias": 0.977,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 5.244,
+   "bias": 2.636,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 7.797,
+   "bias": -1.804,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 5.477,
+   "bias": 4.504,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 2.467,
+   "bias": 0.4,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 5.461,
+   "bias": 1.381,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 8.594,
+   "bias": -3.519,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 5.163,
+   "bias": 1.722,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 2.512,
+   "bias": 0.279,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 5.773,
+   "bias": 0.949,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 8.478,
+   "bias": -4.453,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 5.101,
+   "bias": 0.627,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 2.168,
+   "bias": 1.108,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 4.579,
+   "bias": 3.274,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 2.113,
+   "bias": 0.76,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 3.289,
+   "bias": -2.326,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 2.83,
+   "bias": 0.889,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 8.971,
+   "bias": 3.041,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 15.215,
+   "bias": -2.096,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 12.449,
+   "bias": 11.871,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 1.985,
+   "bias": 0.07,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 4.639,
+   "bias": 0.828,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 9.78,
+   "bias": -5.46,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 11.191,
+   "bias": -2.795,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 1,
+   "error": 1.65,
+   "bias": -1.65,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 3,
+   "error": 5.0,
+   "bias": -3.35,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 6,
+   "error": 14.78,
+   "bias": -14.78,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 12,
+   "error": 22.696,
+   "bias": -22.696,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 2.563,
+   "bias": 2.563,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 9.838,
+   "bias": 9.838,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 13.363,
+   "bias": 13.363,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 41.645,
+   "bias": 41.645,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 2.055,
+   "bias": 0.752,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 5.656,
+   "bias": 0.926,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 12.246,
+   "bias": -7.733,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 13.278,
+   "bias": -10.078,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 2.262,
+   "bias": 0.198,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 5.961,
+   "bias": -0.217,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 12.944,
+   "bias": -9.342,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 14.401,
+   "bias": -11.683,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 2.421,
+   "bias": 0.2,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 6.527,
+   "bias": -0.226,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 13.258,
+   "bias": -9.325,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 13.359,
+   "bias": -11.804,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 2.295,
+   "bias": 1.394,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 5.396,
+   "bias": 1.619,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 11.859,
+   "bias": -8.502,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 16.02,
+   "bias": -16.02,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 1.693,
+   "bias": -0.0,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 4.908,
+   "bias": 0.635,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 11.751,
+   "bias": -5.849,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 14.497,
+   "bias": -1.702,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 1.979,
+   "bias": 0.098,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 4.641,
+   "bias": 0.857,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 9.797,
+   "bias": -5.684,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 11.63,
+   "bias": -3.455,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 1,
+   "error": 6.161,
+   "bias": -6.161,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 3,
+   "error": 15.102,
+   "bias": -12.276,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 6,
+   "error": 30.991,
+   "bias": -25.709,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 12,
+   "error": 24.627,
+   "bias": -20.055,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 5.789,
+   "bias": -1.283,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 14.686,
+   "bias": 3.084,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 15.772,
+   "bias": 7.377,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 57.093,
+   "bias": 57.093,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 5.214,
+   "bias": -3.886,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 14.193,
+   "bias": -4.861,
+   "inside": 1.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 19.87,
+   "bias": -9.511,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 9.461,
+   "bias": 9.461,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 5.698,
+   "bias": -4.96,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 14.437,
+   "bias": -7.217,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 21.549,
+   "bias": -11.779,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 8.428,
+   "bias": 5.415,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 5.669,
+   "bias": -5.07,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 14.148,
+   "bias": -7.714,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 21.35,
+   "bias": -11.889,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 8.464,
+   "bias": 5.177,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 4.53,
+   "bias": -4.305,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 6.27,
+   "bias": -5.733,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 8.491,
+   "bias": -6.17,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 4.897,
+   "bias": -0.597,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 5.933,
+   "bias": -3.636,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 20.686,
+   "bias": -3.187,
+   "inside": 1.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 29.189,
+   "bias": -10.362,
+   "inside": 1.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 17.232,
+   "bias": 17.232,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 5.078,
+   "bias": -4.632,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 12.416,
+   "bias": -6.304,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 20.498,
+   "bias": -14.012,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 11.88,
+   "bias": -2.109,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 1,
+   "error": 6.161,
+   "bias": -6.161,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 3,
+   "error": 15.102,
+   "bias": -12.276,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 6,
+   "error": 30.991,
+   "bias": -25.709,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 12,
+   "error": 24.627,
+   "bias": -20.055,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 5.789,
+   "bias": -1.283,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 14.686,
+   "bias": 3.084,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 15.772,
+   "bias": 7.377,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 57.093,
+   "bias": 57.093,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 5.161,
+   "bias": -4.369,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 15.026,
+   "bias": -8.271,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 28.404,
+   "bias": -19.784,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 17.146,
+   "bias": -9.84,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 5.489,
+   "bias": -5.489,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 15.071,
+   "bias": -10.841,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 29.213,
+   "bias": -22.918,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 19.374,
+   "bias": -11.825,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 5.548,
+   "bias": -5.548,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 14.928,
+   "bias": -11.176,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 28.98,
+   "bias": -23.321,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 19.303,
+   "bias": -12.049,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 5.698,
+   "bias": -3.857,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 15.845,
+   "bias": -9.724,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 29.308,
+   "bias": -24.581,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 21.001,
+   "bias": -21.001,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 5.277,
+   "bias": -5.025,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 14.613,
+   "bias": -7.229,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 26.582,
+   "bias": -14.985,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 17.642,
+   "bias": 3.126,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 5.09,
+   "bias": -4.653,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 12.271,
+   "bias": -6.42,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 21.581,
+   "bias": -13.98,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 11.643,
+   "bias": 1.411,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 1,
+   "error": 0.906,
+   "bias": -0.717,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 3,
+   "error": 7.959,
+   "bias": -1.842,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 6,
+   "error": 25.736,
+   "bias": -19.168,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 12,
+   "error": 23.319,
+   "bias": -17.119,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 3.943,
+   "bias": 3.943,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 12.805,
+   "bias": 12.805,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 20.561,
+   "bias": 12.283,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 55.725,
+   "bias": 55.725,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 1.961,
+   "bias": 1.961,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 5.911,
+   "bias": 5.911,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 11.666,
+   "bias": -3.03,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 5.983,
+   "bias": 5.91,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 1.492,
+   "bias": 0.878,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 4.527,
+   "bias": 3.421,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 11.121,
+   "bias": -6.323,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 4.843,
+   "bias": 0.942,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 1.342,
+   "bias": 0.777,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 4.312,
+   "bias": 3.4,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 8.642,
+   "bias": -7.164,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 3.762,
+   "bias": -3.358,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 1.882,
+   "bias": 1.882,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 5.562,
+   "bias": 5.562,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 8.082,
+   "bias": -0.579,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 4.794,
+   "bias": -0.38,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 1.942,
+   "bias": 1.942,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 10.781,
+   "bias": 6.757,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 20.949,
+   "bias": -3.738,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 17.019,
+   "bias": 17.019,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 1.226,
+   "bias": 1.226,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 6.152,
+   "bias": 4.518,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 17.307,
+   "bias": -6.692,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 11.218,
+   "bias": 2.089,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 1,
+   "error": 0.906,
+   "bias": -0.717,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 3,
+   "error": 7.959,
+   "bias": -1.842,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 6,
+   "error": 25.736,
+   "bias": -19.168,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 12,
+   "error": 23.319,
+   "bias": -17.119,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 3.943,
+   "bias": 3.943,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 12.805,
+   "bias": 12.805,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 20.561,
+   "bias": 12.283,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 55.725,
+   "bias": 55.725,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 2.071,
+   "bias": 2.071,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 7.425,
+   "bias": 4.194,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 20.855,
+   "bias": -11.313,
+   "inside": 1.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 14.849,
+   "bias": -9.725,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 1.478,
+   "bias": 1.035,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 6.988,
+   "bias": 1.68,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 21.898,
+   "bias": -14.802,
+   "inside": 1.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 16.599,
+   "bias": -12.528,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 1.759,
+   "bias": 1.36,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 8.006,
+   "bias": 2.515,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 22.815,
+   "bias": -15.038,
+   "inside": 1.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 16.546,
+   "bias": -16.546,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 2.366,
+   "bias": 2.366,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 6.537,
+   "bias": 2.744,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 20.65,
+   "bias": -14.893,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 17.181,
+   "bias": -15.99,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 0.936,
+   "bias": 0.936,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 7.198,
+   "bias": 4.031,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 20.11,
+   "bias": -7.245,
+   "inside": 1.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 15.808,
+   "bias": 5.644,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 1.22,
+   "bias": 1.22,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 6.378,
+   "bias": 4.48,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 17.559,
+   "bias": -6.776,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 12.362,
+   "bias": 4.296,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 1,
+   "error": 14.109,
+   "bias": -6.72,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 3,
+   "error": 57.203,
+   "bias": -37.786,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 6,
+   "error": 53.265,
+   "bias": -37.536,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 12,
+   "error": 56.612,
+   "bias": -42.583,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 15.191,
+   "bias": -2.83,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 57.545,
+   "bias": -25.677,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 64.6,
+   "bias": -11.088,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 46.92,
+   "bias": 19.352,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 15.113,
+   "bias": 1.322,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 34.841,
+   "bias": -34.841,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 38.219,
+   "bias": -28.379,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 44.392,
+   "bias": -12.585,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 14.741,
+   "bias": 2.356,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 33.617,
+   "bias": -33.617,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 37.097,
+   "bias": -26.733,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 43.245,
+   "bias": -10.696,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 14.993,
+   "bias": 4.649,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 33.142,
+   "bias": -32.9,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 35.905,
+   "bias": -23.39,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 36.708,
+   "bias": -1.444,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 11.149,
+   "bias": 0.056,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 31.539,
+   "bias": -28.066,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 41.692,
+   "bias": -30.939,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 50.393,
+   "bias": -34.215,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 14.749,
+   "bias": 1.149,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 32.729,
+   "bias": -32.729,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 38.169,
+   "bias": -28.01,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 43.197,
+   "bias": -13.554,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 11.511,
+   "bias": -0.655,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 30.167,
+   "bias": -29.89,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 40.208,
+   "bias": -35.216,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 52.762,
+   "bias": -33.265,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 1,
+   "error": 14.109,
+   "bias": -6.72,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 3,
+   "error": 57.203,
+   "bias": -37.786,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 6,
+   "error": 53.265,
+   "bias": -37.536,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 12,
+   "error": 56.612,
+   "bias": -42.583,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 15.191,
+   "bias": -2.83,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 57.545,
+   "bias": -25.677,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 64.6,
+   "bias": -11.088,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 46.92,
+   "bias": 19.352,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 11.841,
+   "bias": -0.871,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 30.743,
+   "bias": -29.662,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 34.076,
+   "bias": -28.027,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 54.605,
+   "bias": -23.517,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 11.29,
+   "bias": 0.047,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 30.984,
+   "bias": -27.602,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 30.665,
+   "bias": -24.946,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 55.138,
+   "bias": -22.07,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 10.133,
+   "bias": 1.663,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 29.887,
+   "bias": -21.5,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 18.766,
+   "bias": -11.606,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 53.031,
+   "bias": -12.189,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 11.632,
+   "bias": 0.17,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 31.574,
+   "bias": -31.574,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 42.666,
+   "bias": -37.74,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 56.053,
+   "bias": -41.236,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 12.117,
+   "bias": -0.94,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 30.634,
+   "bias": -30.634,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 38.588,
+   "bias": -33.486,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 55.926,
+   "bias": -29.707,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 11.511,
+   "bias": -0.655,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 30.167,
+   "bias": -29.89,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 40.208,
+   "bias": -35.216,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 52.762,
+   "bias": -33.265,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 1,
+   "error": 0.641,
+   "bias": -0.19,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 3,
+   "error": 5.376,
+   "bias": 1.533,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 6,
+   "error": 24.629,
+   "bias": -16.424,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 12,
+   "error": 19.904,
+   "bias": -14.727,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 3.902,
+   "bias": 3.902,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 14.33,
+   "bias": 14.33,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 22.441,
+   "bias": 10.849,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 47.457,
+   "bias": 47.457,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 2.947,
+   "bias": 2.149,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 7.779,
+   "bias": 7.14,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 13.526,
+   "bias": -3.391,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 5.817,
+   "bias": 5.817,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 3.059,
+   "bias": 1.031,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 7.323,
+   "bias": 4.706,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 14.039,
+   "bias": -6.545,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 6.274,
+   "bias": 0.979,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 2.931,
+   "bias": 0.974,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 7.189,
+   "bias": 4.692,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 12.187,
+   "bias": -7.864,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 4.081,
+   "bias": -2.256,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 2.329,
+   "bias": 1.975,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 6.864,
+   "bias": 6.624,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 7.125,
+   "bias": -0.056,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 6.174,
+   "bias": -4.887,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 3.271,
+   "bias": 2.224,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 12.351,
+   "bias": 8.676,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 25.129,
+   "bias": -3.102,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 19.849,
+   "bias": 19.849,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 1.975,
+   "bias": 1.245,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 5.989,
+   "bias": 5.566,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 18.319,
+   "bias": -6.231,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 12.793,
+   "bias": 2.821,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 1,
+   "error": 0.641,
+   "bias": -0.19,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 3,
+   "error": 5.376,
+   "bias": 1.533,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 6,
+   "error": 24.629,
+   "bias": -16.424,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 12,
+   "error": 19.904,
+   "bias": -14.727,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 3.902,
+   "bias": 3.902,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 14.33,
+   "bias": 14.33,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 22.441,
+   "bias": 10.849,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 47.457,
+   "bias": 47.457,
+   "inside": null,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 2.481,
+   "bias": 1.915,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 6.471,
+   "bias": 4.679,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 21.686,
+   "bias": -11.655,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 14.895,
+   "bias": -11.071,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 2.696,
+   "bias": 0.855,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 6.931,
+   "bias": 2.353,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 22.857,
+   "bias": -14.766,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 16.632,
+   "bias": -13.693,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 2.917,
+   "bias": 1.145,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 7.905,
+   "bias": 3.329,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 23.482,
+   "bias": -14.327,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 15.937,
+   "bias": -15.937,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 2.726,
+   "bias": 2.526,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 6.174,
+   "bias": 3.323,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 20.907,
+   "bias": -15.854,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 20.009,
+   "bias": -20.009,
+   "inside": 2.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 1.663,
+   "bias": 0.787,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 5.423,
+   "bias": 4.845,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 21.83,
+   "bias": -7.2,
+   "inside": 1.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 16.958,
+   "bias": 4.447,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 1.971,
+   "bias": 1.248,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 6.008,
+   "bias": 5.571,
+   "inside": 3.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 18.369,
+   "bias": -6.335,
+   "inside": 4.0,
+   "starts": 4
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 12.676,
+   "bias": 2.84,
+   "inside": 4.0,
+   "starts": 4
+  }
+ ],
+ "scores of the later dates": [
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 1,
+   "error": 1.538,
+   "bias": -1.538,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 3,
+   "error": 1.841,
+   "bias": -1.247,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 6,
+   "error": 3.918,
+   "bias": -2.944,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 12,
+   "error": 3.547,
+   "bias": -3.547,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 1.01,
+   "bias": -0.567,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 2.47,
+   "bias": 1.709,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 3.133,
+   "bias": 3.1,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 9.097,
+   "bias": 9.097,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 1.145,
+   "bias": -1.145,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 2.401,
+   "bias": -1.263,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 2.694,
+   "bias": -0.188,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 2.63,
+   "bias": 2.63,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 1.103,
+   "bias": -1.084,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 2.302,
+   "bias": -1.182,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 2.803,
+   "bias": -0.058,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 3.053,
+   "bias": 3.053,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 1.287,
+   "bias": -1.261,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 2.594,
+   "bias": -1.41,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 3.198,
+   "bias": -0.35,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 2.783,
+   "bias": 2.783,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 1.535,
+   "bias": -1.489,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 3.001,
+   "bias": -1.522,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 3.489,
+   "bias": -0.249,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 2.96,
+   "bias": 2.96,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 0.492,
+   "bias": -0.408,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 0.659,
+   "bias": 0.405,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 2.935,
+   "bias": 2.935,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 7.403,
+   "bias": 7.403,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 0.967,
+   "bias": -0.45,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 2.406,
+   "bias": 1.592,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 6.07,
+   "bias": 6.07,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 13.896,
+   "bias": 13.896,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 1,
+   "error": 1.538,
+   "bias": -1.538,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 3,
+   "error": 1.841,
+   "bias": -1.247,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 6,
+   "error": 3.918,
+   "bias": -2.944,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 12,
+   "error": 3.547,
+   "bias": -3.547,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 1.01,
+   "bias": -0.567,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 2.47,
+   "bias": 1.709,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 3.133,
+   "bias": 3.1,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 9.097,
+   "bias": 9.097,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 0.872,
+   "bias": -0.872,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 1.474,
+   "bias": -0.143,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 2.764,
+   "bias": 2.512,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 8.212,
+   "bias": 8.212,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 0.856,
+   "bias": -0.818,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 1.432,
+   "bias": -0.092,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 3.003,
+   "bias": 2.553,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 8.419,
+   "bias": 8.419,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 1.034,
+   "bias": -0.99,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 1.716,
+   "bias": -0.318,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 3.247,
+   "bias": 2.301,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 8.193,
+   "bias": 8.193,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 1.28,
+   "bias": -1.234,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 2.139,
+   "bias": -0.543,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 3.399,
+   "bias": 2.22,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 8.127,
+   "bias": 8.127,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 0.382,
+   "bias": -0.299,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 0.964,
+   "bias": 0.964,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 4.315,
+   "bias": 4.315,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 10.475,
+   "bias": 10.475,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 0.877,
+   "bias": -0.436,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 2.084,
+   "bias": 1.641,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 6.067,
+   "bias": 6.067,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "food without vegetables",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 13.832,
+   "bias": 13.832,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 1,
+   "error": 2.567,
+   "bias": -2.567,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 3,
+   "error": 1.58,
+   "bias": -1.58,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 6,
+   "error": 2.692,
+   "bias": -2.018,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 12,
+   "error": 3.834,
+   "bias": -3.834,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 1.719,
+   "bias": -1.719,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 2.439,
+   "bias": 1.009,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 6.161,
+   "bias": 3.302,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 10.986,
+   "bias": 7.41,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 0.926,
+   "bias": -0.422,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 0.998,
+   "bias": 0.059,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 4.418,
+   "bias": 1.506,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 3.895,
+   "bias": 3.895,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 0.924,
+   "bias": -0.379,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 0.893,
+   "bias": 0.12,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 4.367,
+   "bias": 1.616,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 4.299,
+   "bias": 4.299,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 0.979,
+   "bias": -0.422,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 0.887,
+   "bias": 0.055,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 4.345,
+   "bias": 1.506,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 4.179,
+   "bias": 4.179,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 1.559,
+   "bias": -0.956,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 1.684,
+   "bias": -0.383,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 3.927,
+   "bias": 1.359,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 4.405,
+   "bias": 4.405,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 0.681,
+   "bias": 0.127,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 1.451,
+   "bias": 1.451,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 4.721,
+   "bias": 4.188,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 8.126,
+   "bias": 8.126,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 1.044,
+   "bias": -0.001,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 2.559,
+   "bias": 2.559,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 7.301,
+   "bias": 7.301,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 14.825,
+   "bias": 14.825,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 1,
+   "error": 2.567,
+   "bias": -2.567,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 3,
+   "error": 1.58,
+   "bias": -1.58,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 6,
+   "error": 2.692,
+   "bias": -2.018,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 12,
+   "error": 3.834,
+   "bias": -3.834,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 1.719,
+   "bias": -1.719,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 2.439,
+   "bias": 1.009,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 6.161,
+   "bias": 3.302,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 10.986,
+   "bias": 7.41,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 0.677,
+   "bias": -0.15,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 1.213,
+   "bias": 1.18,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 5.147,
+   "bias": 4.203,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 9.586,
+   "bias": 9.586,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 0.693,
+   "bias": -0.118,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 1.199,
+   "bias": 1.199,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 5.107,
+   "bias": 4.212,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 9.755,
+   "bias": 9.755,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 0.738,
+   "bias": -0.153,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 1.154,
+   "bias": 1.154,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 5.116,
+   "bias": 4.153,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 9.714,
+   "bias": 9.714,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 1.314,
+   "bias": -0.703,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 0.869,
+   "bias": 0.591,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 4.629,
+   "bias": 3.779,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 9.522,
+   "bias": 9.522,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 0.718,
+   "bias": 0.228,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 1.977,
+   "bias": 1.977,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 5.597,
+   "bias": 5.597,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 11.377,
+   "bias": 11.377,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 0.97,
+   "bias": 0.011,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 2.603,
+   "bias": 2.603,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 7.323,
+   "bias": 7.323,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "total food",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 14.861,
+   "bias": 14.861,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 1,
+   "error": 0.333,
+   "bias": -0.068,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 3,
+   "error": 1.001,
+   "bias": -0.06,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 6,
+   "error": 2.502,
+   "bias": 0.705,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 12,
+   "error": 3.125,
+   "bias": 1.316,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 1.302,
+   "bias": 0.468,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 4.244,
+   "bias": 1.604,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 8.063,
+   "bias": 4.202,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 12.621,
+   "bias": 9.027,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 0.913,
+   "bias": -0.913,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 1.114,
+   "bias": -1.114,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 2.71,
+   "bias": -0.171,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 3.839,
+   "bias": 0.421,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 0.837,
+   "bias": -0.723,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 1.108,
+   "bias": -1.108,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 2.691,
+   "bias": -0.434,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 4.422,
+   "bias": 0.144,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 0.733,
+   "bias": -0.732,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 0.954,
+   "bias": -0.954,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 2.525,
+   "bias": -0.07,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 3.769,
+   "bias": 0.86,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 0.967,
+   "bias": -0.967,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 1.54,
+   "bias": -0.191,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 2.339,
+   "bias": 2.057,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 4.301,
+   "bias": 4.301,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 1.124,
+   "bias": -1.124,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 2.265,
+   "bias": -2.265,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 4.27,
+   "bias": -2.268,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 8.548,
+   "bias": -3.223,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 0.838,
+   "bias": -0.838,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 0.992,
+   "bias": -0.278,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 5.685,
+   "bias": 2.208,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 4.903,
+   "bias": 4.713,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 1,
+   "error": 0.333,
+   "bias": -0.068,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 3,
+   "error": 1.001,
+   "bias": -0.06,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 6,
+   "error": 2.502,
+   "bias": 0.705,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 12,
+   "error": 3.125,
+   "bias": 1.316,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 1.302,
+   "bias": 0.468,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 4.244,
+   "bias": 1.604,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 8.063,
+   "bias": 4.202,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 12.621,
+   "bias": 9.027,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 0.881,
+   "bias": -0.487,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 0.744,
+   "bias": 0.501,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 3.768,
+   "bias": 3.768,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 10.474,
+   "bias": 10.474,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 0.96,
+   "bias": -0.304,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 0.78,
+   "bias": 0.554,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 3.627,
+   "bias": 3.627,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 10.61,
+   "bias": 10.61,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 0.88,
+   "bias": -0.298,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 0.851,
+   "bias": 0.691,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 3.873,
+   "bias": 3.873,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 10.886,
+   "bias": 10.886,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 0.552,
+   "bias": -0.552,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 1.158,
+   "bias": 1.005,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 4.953,
+   "bias": 4.953,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 11.646,
+   "bias": 11.646,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 0.966,
+   "bias": -0.966,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 1.565,
+   "bias": -1.124,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 4.789,
+   "bias": 1.589,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 8.541,
+   "bias": 8.541,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 0.829,
+   "bias": -0.829,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 1.009,
+   "bias": -0.115,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 5.923,
+   "bias": 3.819,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: government_influenced",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 12.208,
+   "bias": 12.208,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 1,
+   "error": 0.317,
+   "bias": -0.317,
+   "inside": null,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 3,
+   "error": 0.898,
+   "bias": -0.898,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 6,
+   "error": 3.191,
+   "bias": -3.191,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 1.899,
+   "bias": -0.032,
+   "inside": null,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 4.959,
+   "bias": 4.959,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 8.866,
+   "bias": 8.866,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 0.464,
+   "bias": -0.464,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 1.846,
+   "bias": -1.846,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 2.012,
+   "bias": 2.012,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 0.268,
+   "bias": -0.25,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 1.577,
+   "bias": -1.577,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 1.853,
+   "bias": 1.853,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 0.849,
+   "bias": -0.744,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 2.895,
+   "bias": -2.895,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 0.537,
+   "bias": 0.537,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 0.367,
+   "bias": -0.367,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 1.678,
+   "bias": -1.678,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 2.354,
+   "bias": 2.354,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 0.406,
+   "bias": 0.187,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 1.259,
+   "bias": 1.259,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 5.797,
+   "bias": 5.797,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 0.103,
+   "bias": 0.103,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 1.24,
+   "bias": 1.24,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 6.618,
+   "bias": 6.618,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 1,
+   "error": 0.317,
+   "bias": -0.317,
+   "inside": null,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 3,
+   "error": 0.898,
+   "bias": -0.898,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 6,
+   "error": 3.191,
+   "bias": -3.191,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 1.899,
+   "bias": -0.032,
+   "inside": null,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 4.959,
+   "bias": 4.959,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 8.866,
+   "bias": 8.866,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 0.06,
+   "bias": -0.06,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 1.165,
+   "bias": 1.165,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 6.711,
+   "bias": 6.711,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 0.154,
+   "bias": 0.154,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 1.47,
+   "bias": 1.47,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 6.583,
+   "bias": 6.583,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 0.442,
+   "bias": -0.329,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 0.02,
+   "bias": 0.02,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 4.963,
+   "bias": 4.963,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 0.147,
+   "bias": 0.059,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 1.286,
+   "bias": 1.286,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 6.912,
+   "bias": 6.912,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 0.576,
+   "bias": 0.288,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 3.2,
+   "bias": 3.2,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 10.471,
+   "bias": 10.471,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 0.107,
+   "bias": 0.107,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 2.584,
+   "bias": 2.584,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 10.773,
+   "bias": 10.773,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 12,
+   "error": 3.702,
+   "bias": -3.702,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 18.699,
+   "bias": -18.699,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 4.176,
+   "bias": -4.176,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 3.342,
+   "bias": -3.342,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 3.314,
+   "bias": -3.314,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 4.877,
+   "bias": -4.877,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 3.256,
+   "bias": 3.256,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 9.123,
+   "bias": 9.123,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 12,
+   "error": 3.702,
+   "bias": -3.702,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 18.699,
+   "bias": -18.699,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 7.517,
+   "bias": 7.517,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 7.771,
+   "bias": 7.771,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 7.867,
+   "bias": 7.867,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 7.234,
+   "bias": 7.234,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 9.367,
+   "bias": 9.367,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: imported",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 11.325,
+   "bias": 11.325,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 1,
+   "error": 16.218,
+   "bias": -10.426,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 3,
+   "error": 21.523,
+   "bias": -12.144,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 6,
+   "error": 39.069,
+   "bias": 1.905,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 12,
+   "error": 63.526,
+   "bias": -29.52,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 15.073,
+   "bias": -11.689,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 36.366,
+   "bias": -15.158,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 68.551,
+   "bias": -1.821,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 123.158,
+   "bias": -27.688,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 11.305,
+   "bias": 8.014,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 23.884,
+   "bias": 3.205,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 38.996,
+   "bias": -1.356,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 70.724,
+   "bias": -28.428,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 10.983,
+   "bias": 7.766,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 23.473,
+   "bias": 3.075,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 38.545,
+   "bias": -1.306,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 70.309,
+   "bias": -28.148,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 12.216,
+   "bias": 9.043,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 25.068,
+   "bias": 4.822,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 39.847,
+   "bias": 0.115,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 71.665,
+   "bias": -26.492,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 9.171,
+   "bias": 5.933,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 20.395,
+   "bias": 1.299,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 35.568,
+   "bias": -1.493,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 67.163,
+   "bias": -26.991,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 9.519,
+   "bias": 6.246,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 22.004,
+   "bias": 0.872,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 37.48,
+   "bias": -3.416,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 69.085,
+   "bias": -31.285,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 9.062,
+   "bias": 6.384,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 20.318,
+   "bias": 3.148,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 33.655,
+   "bias": 1.585,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 64.239,
+   "bias": -21.275,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 1,
+   "error": 16.218,
+   "bias": -10.426,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 3,
+   "error": 21.523,
+   "bias": -12.144,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 6,
+   "error": 39.069,
+   "bias": 1.905,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 12,
+   "error": 63.526,
+   "bias": -29.52,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 15.073,
+   "bias": -11.689,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 36.366,
+   "bias": -15.158,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 68.551,
+   "bias": -1.821,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 123.158,
+   "bias": -27.688,
+   "inside": null,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 11.41,
+   "bias": 8.331,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 23.499,
+   "bias": 4.777,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 36.75,
+   "bias": 1.451,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 69.325,
+   "bias": -22.784,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 11.065,
+   "bias": 8.031,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 23.051,
+   "bias": 4.468,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 36.415,
+   "bias": 1.293,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 68.896,
+   "bias": -22.847,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 12.297,
+   "bias": 9.295,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 24.609,
+   "bias": 6.252,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 37.546,
+   "bias": 2.667,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 70.231,
+   "bias": -21.112,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 9.208,
+   "bias": 6.104,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 20.283,
+   "bias": 1.973,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 34.671,
+   "bias": -0.088,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 66.203,
+   "bias": -24.235,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 9.608,
+   "bias": 6.506,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 21.625,
+   "bias": 2.203,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 35.584,
+   "bias": -0.686,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 67.796,
+   "bias": -25.538,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 9.062,
+   "bias": 6.384,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 20.318,
+   "bias": 3.148,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 33.655,
+   "bias": 1.585,
+   "inside": 2.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: local",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 64.239,
+   "bias": -21.275,
+   "inside": 3.0,
+   "starts": 3
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 1,
+   "error": 0.873,
+   "bias": -0.645,
+   "inside": null,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 3,
+   "error": 0.615,
+   "bias": -0.615,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 6,
+   "error": 7.245,
+   "bias": -7.245,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 2.419,
+   "bias": -0.227,
+   "inside": null,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 5.393,
+   "bias": 5.393,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 5.132,
+   "bias": 5.132,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 1.363,
+   "bias": 1.192,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 1.972,
+   "bias": -1.972,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 0.299,
+   "bias": 0.299,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 1.432,
+   "bias": 1.328,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 1.901,
+   "bias": -1.901,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 0.02,
+   "bias": -0.02,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 1.787,
+   "bias": 1.008,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 2.85,
+   "bias": -2.85,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 1.272,
+   "bias": -1.272,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 1.895,
+   "bias": 0.774,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 3.145,
+   "bias": -3.145,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 0.953,
+   "bias": -0.953,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 1.869,
+   "bias": 1.869,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 1.468,
+   "bias": 1.468,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 6.586,
+   "bias": 6.586,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 1.8,
+   "bias": 1.8,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 1.247,
+   "bias": 1.247,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 8.258,
+   "bias": 8.258,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 1,
+   "error": 0.873,
+   "bias": -0.645,
+   "inside": null,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 3,
+   "error": 0.615,
+   "bias": -0.615,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 6,
+   "error": 7.245,
+   "bias": -7.245,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 1,
+   "error": 2.419,
+   "bias": -0.227,
+   "inside": null,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 3,
+   "error": 5.393,
+   "bias": 5.393,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 6,
+   "error": 5.132,
+   "bias": 5.132,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 1,
+   "error": 1.659,
+   "bias": 1.659,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 3,
+   "error": 0.289,
+   "bias": 0.289,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 6,
+   "error": 2.925,
+   "bias": 2.925,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 1,
+   "error": 1.786,
+   "bias": 1.786,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 3,
+   "error": 0.27,
+   "bias": 0.27,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 6,
+   "error": 2.502,
+   "bias": 2.502,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 1,
+   "error": 1.537,
+   "bias": 1.475,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 3,
+   "error": 0.685,
+   "bias": -0.685,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 6,
+   "error": 1.413,
+   "bias": 1.413,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 1,
+   "error": 1.647,
+   "bias": 1.218,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 3,
+   "error": 1.097,
+   "bias": -1.097,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 6,
+   "error": 1.922,
+   "bias": 1.922,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 1,
+   "error": 2.025,
+   "bias": 2.025,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 3,
+   "error": 2.405,
+   "bias": 2.405,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 6,
+   "error": 7.203,
+   "bias": 7.203,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 1,
+   "error": 1.82,
+   "bias": 1.82,
+   "inside": 2.0,
+   "starts": 2
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 3,
+   "error": 1.677,
+   "bias": 1.677,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 6,
+   "error": 8.427,
+   "bias": 8.427,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No change",
+   "ahead": 12,
+   "error": 0.612,
+   "bias": -0.612,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 13.341,
+   "bias": -13.341,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 3.015,
+   "bias": -3.015,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 1.848,
+   "bias": -1.848,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 2.061,
+   "bias": -2.061,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 2.462,
+   "bias": -2.462,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 6.848,
+   "bias": 6.848,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "scenario",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 17.211,
+   "bias": 17.211,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No change",
+   "ahead": 12,
+   "error": 0.612,
+   "bias": -0.612,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Last year's trend",
+   "ahead": 12,
+   "error": 13.341,
+   "bias": -13.341,
+   "inside": null,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Main: both dollars",
+   "ahead": 12,
+   "error": 10.282,
+   "bias": 10.282,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "The same with raw gold",
+   "ahead": 12,
+   "error": 10.773,
+   "bias": 10.773,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "First version of the model",
+   "ahead": 12,
+   "error": 10.734,
+   "bias": 10.734,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Street dollar only",
+   "ahead": 12,
+   "error": 10.534,
+   "bias": 10.534,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "Official dollar only",
+   "ahead": 12,
+   "error": 13.625,
+   "bias": 13.625,
+   "inside": 1.0,
+   "starts": 1
+  },
+  {
+   "outcome": "items: made_from_imports",
+   "test": "forecast",
+   "method": "No dollar",
+   "ahead": 12,
+   "error": 17.285,
+   "bias": 17.285,
+   "inside": 1.0,
+   "starts": 1
+  }
+ ]
+}

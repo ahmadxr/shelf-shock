@@ -36,6 +36,7 @@ INK, MUTED, GRID, BASE, SHADE = "#191919", "#666666", "#e7e7e7", "#c2c2c2", "#f3
 BEFORE, AFTER = 3, 12  # months drawn on each side of a devaluation
 FLAT = (pd.Period("2023-03", "M"), pd.Period("2024-02", "M"))  # official rate does not move
 CRISIS = (pd.Period("2022-02", "M"), pd.Period("2025-02", "M"))  # both dollars agree at each end
+FLOAT = pd.Period("2024-03", "M")  # the bank rate is freed
 MAIN = (pd.Period("2023-01", "M"), pd.Period("2024-12", "M"))
 GROUPS = ["bread", "oils", "dairy_eggs", "meat", "sugar", "vegetables"]
 EXPOSURE = {
@@ -555,6 +556,196 @@ def items(prices: pd.DataFrame, table: pd.DataFrame) -> None:
         ax.text(0, 1.02, f"{a.strftime('%b %Y')} to {b.strftime('%b %Y')}", transform=ax.transAxes, fontsize=12,
                 color=MUTED, va="bottom")
     _save(fig, "4_imported_and_local")
+
+
+SAME = "#dedede"
+KNOWN, GUESSED = "Guess, dollar known", "Guess, expert dollar"
+
+
+def _bars(ax: plt.Axes, bars: list[tuple[str, float, str, str]], limits: tuple[float, float]) -> None:
+    """Flat bars. Each has a name (may be empty), a value, a color and the text at its end."""
+    ax.set_xlim(*limits)
+    ax.set_ylim(len(bars) - 0.5, -0.5)
+    ax.axis("off")
+    ax.plot([0, 0], [-0.45, len(bars) - 0.55], color=BASE, lw=1, zorder=3)
+    for y, (name, value, color, text) in enumerate(bars):
+        ax.barh(y, value, height=0.66, color=color, lw=0, zorder=2)
+        ax.text(-0.03, y, name, transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=12)
+        ax.text(max(value, 0) + 0.02 * (limits[1] - limits[0]), y, text, va="center", fontsize=12.5,
+                weight="bold" if color == COLOR["food"] else "normal")
+
+
+def forecast(real: pd.Series, band: pd.DataFrame, rises: dict[str, list[float]], other: list[tuple[str, float]],
+             dollar: list[float], crashes: float) -> None:
+    """Food prices up to now and in the next two years.
+
+    `real` and `band` (middle, low, high) are price levels by month, with the first forecast month at 100.
+    `rises` has the forecast, low and high percent for 2027, 2028 and both years. `other` has the name of each
+    path of the dollar and the rise of food over both years. `dollar` is its price now and at the end of each
+    year, and `crashes` the share of past years in which it jumped.
+    """
+    height = 12.8
+    fig = _page(
+        height, "Food prices in Egypt: forecast for 2027 and 2028",
+        f"If the dollar goes where experts expect: {dollar[0]:.0f} pounds now, {dollar[1]:.0f} in a year, {dollar[2]:.0f} in two years.",
+        f"Now is {band.index[0].strftime('%B %Y')}. Light blue does not cover a crash. The dollar jumped by 15% or more in about "
+        f"{10 * crashes:.0f} of 10 past 12-month periods.\nFood without vegetables. Dollar: IMF, S&P, Reuters poll, Goldman Sachs, "
+        "Capital Economics, BNP Paribas. World food: World Bank.",
+    )
+    page = lambda inches: 1 - inches / height  # noqa: E731
+
+    def heading(top: float, text: str, detail: str) -> None:
+        fig.add_artist(Line2D([0.03, 0.97], [page(top - 0.14)] * 2, color=GRID, lw=1))
+        fig.text(0.03, page(top), text, fontsize=16, weight="bold", va="top")
+        fig.text(0.03, page(top + 0.33), detail, fontsize=12.5, color=MUTED, va="top")
+
+    first = band.index[0]
+    cost = [band["middle"].iloc[i] for i in (0, 12, 24)]
+    texts = ["", f"{signed(rises['2027'][0])} in 2027",
+             f"{signed(rises['2028'][0])} in 2028\n{signed(rises['both years'][0])} over both years"]
+    heading(1.35, "What could 100 pounds of food cost later?", "The forecast. Blue is the extra money you would pay for the same food.")
+    ax = _axes(fig, 1.95, 2.1, 7.75, 1.85)
+    ax.set_xlim(0, 247)
+    ax.set_ylim(2.5, -0.5)
+    ax.axis("off")
+    for y, (value, text) in enumerate(zip(cost, texts, strict=True)):
+        month = "Now" if y == 0 else f"{(first + 12 * y).strftime('%B %Y')}"
+        ax.text(-3, y, month, ha="right", va="center", fontsize=13.5)
+        ax.barh(y, 100, height=0.7, color=SAME, lw=0)
+        ax.barh(y, value - 100, left=100, height=0.7, color=COLOR["food"], lw=0)
+        ax.text(value + 3, y, f"{value:.0f} pounds", va="center", fontsize=17, weight="bold")
+        ax.text(188, y, text, va="center", fontsize=13, linespacing=1.35)
+
+    top = 4.4
+    heading(top, "The same food, month by month", "In pounds. Light blue: how far off it could be if the pound does not crash.")
+    ax = _axes(fig, 0.75, top + 0.85, 7.7, 3.65)
+    at = lambda months: [(m - first).n for m in months]  # noqa: E731
+    ax.fill_between(at(band.index), band["low"], band["high"], color="#dfeaf8", lw=0, zorder=1)
+    ax.plot(at(real.index), real, color=COLOR["food"], lw=3.2, zorder=3)
+    ax.plot(at(band.index), band["middle"], color=COLOR["food"], lw=3.2, ls=(0, (2, 1.2)), zorder=3)
+    marks = [first, first + 12, first + 24]
+    ax.plot(at(marks), band.loc[marks, "middle"], "o", ms=9, color=COLOR["food"], mec="white", mew=2, zorder=4, clip_on=False)
+    for m in marks[:2]:
+        ax.annotate(f"{band.loc[m, 'middle']:.0f}", (at([m])[0], band.loc[m, "middle"]), xytext=(-5, 9),
+                    textcoords="offset points", ha="right", fontsize=13, weight="bold", zorder=5)
+    end = at(marks[2:])[0]
+    for y, text, weight in ((band["middle"].iloc[-1], f"{band['middle'].iloc[-1]:.0f} forecast", "bold"),
+                            (band["high"].iloc[-1], f"{band['high'].iloc[-1]:.0f} high end", "normal"),
+                            (band["low"].iloc[-1], f"{band['low'].iloc[-1]:.0f} low end", "normal")):
+        ax.text(end + 1.2, y, text, va="center", fontsize=13, weight=weight, color=INK if weight == "bold" else MUTED)
+    ax.axvline(0, color=BASE, lw=1, zorder=2)
+    ceiling = 1.15 * band["high"].max()
+    ax.text(-1, 0.98 * ceiling, "real prices", ha="right", va="top", fontsize=12, color=MUTED)
+    ax.text(1, 0.98 * ceiling, "forecast", ha="left", va="top", fontsize=12, color=MUTED)
+    ax.set_ylim(0, ceiling)
+    ax.set_xlim(at(real.index)[0], end)
+    ticks = [m for m in real.index.append(band.index) if m.month == 12]
+    ax.set_xticks(at(ticks), [m.strftime("Dec %Y") for m in ticks], fontsize=11.5)
+    ax.tick_params(axis="y", labelsize=11.5)
+
+    top = 9.55
+    heading(top, "What if the dollar does something else?",
+            "Rise of food prices over both years, for the price of a dollar in December 2028.")
+    limits = (0, 1.35 * max(rise for _, rise in other))
+    _bars(_axes(fig, 4.75, top + 0.8, 4.4, 1.3), [
+        (name, rise, COLOR["food"] if i == 1 else SAME, signed(rise)) for i, (name, rise) in enumerate(other)
+    ], limits)
+    _save(fig, "6_forecast")
+
+
+CRASHED = 50  # percent: the accuracy chart marks a year in which the dollar went up by more than this
+FORECAST = "#b9bcc0"
+
+
+def accuracy(years: pd.DataFrame, off: dict[str, float]) -> None:
+    """The forecast from a year earlier, next to what happened, one pair of bars for each year.
+
+    `years` has, by the month that was forecast, the percent rises `guess`, `real` and `dollar`.
+    `off` is the average miss over all months, in calm times and in a crash.
+    """
+    height = 7.7
+    shown = years.round()  # so that the difference printed agrees with the two numbers above it
+    gap = shown["guess"] - shown["real"]
+    bad = years["dollar"] > CRASHED
+    month = years.index[0].strftime("%B")
+    fig = _page(
+        height, f"Food price prediction model: accuracy test, {years.index[0].year} to {years.index[-1].year}",
+        f"In calm times the forecast is about {off['calm']:.0f} points off. When the pound crashed, it was far too low.",
+        f"Rise of food prices in the 12 months to {month}, without vegetables. Each forecast is rebuilt with the data of a year earlier\n"
+        "and the IMF’s dollar forecast of that time. Grey area: the dollar rose by more than half in the year.\n"
+        f"Average miss, counting a forecast from every month: {off['calm']:.0f} points if the dollar rose less than 15%, {off['crash']:.0f} if it rose more.",
+    )
+    for x, color, name in ((0.034, FORECAST, "Forecast one year before"), (0.33, COLOR["food"], "What really happened")):
+        y = 1 - 1.32 / height
+        fig.add_artist(Line2D([x, x + 0.018], [y, y], color=color, lw=13, solid_capstyle="butt"))
+        fig.text(x + 0.032, y, name, fontsize=14, va="center")
+
+    ax = _axes(fig, 0.3, 1.7, 9.4, 4.15)
+    top, bottom = shown[["guess", "real"]].max().max(), min(shown[["guess", "real"]].min().min(), 0)
+    ax.set_xlim(-0.5, len(years) - 0.5)
+    ax.set_ylim(bottom - 0.06 * top, 1.22 * top)
+    ax.axis("off")
+    ax.axhline(0, color=BASE, lw=1, zorder=3)
+    crashed = [i for i, flag in enumerate(bad) if flag]
+    for i in crashed:
+        ax.axvspan(i - 0.5, i + 0.5, color=SHADE, lw=0, zorder=0)
+    if crashed:
+        ax.text(crashed[0] - 0.4, 1.19 * top, "The pound crashed", va="top", fontsize=13, weight="bold", color=MUTED)
+    for i, (when, row) in enumerate(shown.iterrows()):
+        for shift, name, color in ((-0.2, "guess", FORECAST), (0.2, "real", COLOR["food"])):
+            value = row[name]
+            ax.bar(i + shift, value, width=0.38, color=color, lw=0, zorder=2)
+            ax.text(i + shift, max(value, 0) + 0.015 * top, signed(value), ha="center", va="bottom", fontsize=12,
+                    weight="bold" if name == "real" else "normal")
+        x = (0.3 + 9.4 * (i + 0.5) / len(years)) / 10
+        fig.text(x, 1 - 5.96 / height, str(when.year), ha="center", va="top", fontsize=14, weight="bold")
+        words = "exact" if gap.iloc[i] == 0 else f"{abs(gap.iloc[i]):.0f} too {'high' if gap.iloc[i] > 0 else 'low'}"
+        fig.text(x, 1 - 6.26 / height, words, ha="center", va="top", fontsize=12.5,
+                 color=INK if bad.iloc[i] else MUTED, weight="bold" if bad.iloc[i] else "normal")
+    _save(fig, "7_backtest")
+
+
+def backtest_months(paths: pd.DataFrame) -> None:
+    """The same test month by month, with the 80% range.
+
+    `paths` has one row per start date and month ahead, all as percent changes since the start.
+    """
+    lines = (
+        ("real", "Real food prices", {"color": COLOR["food"], "lw": 3.2}),
+        ("told", KNOWN, {"color": INK, "lw": 2}),
+        ("experts", GUESSED, {"color": MUTED, "lw": 2, "ls": (0, (3, 2))}),
+    )
+    height = 8.75
+    fig = _page(
+        height, "The guess and the real price, month by month",
+        "Food without vegetables: change since each start date. The model saw no food price after it.",
+        "Shaded: where the real price should be 80% of the time, if the later dollar is known.\n"
+        "All four start dates cover the same crisis, so they are not four separate tests.",
+    )
+    keys = [Line2D([], [], label=label, **look) for _, label, look in lines]
+    fig.legend(handles=keys, loc="upper left", ncols=3, frameon=False, fontsize=13, handlelength=1.6,
+               bbox_to_anchor=(0.026, 1 - 1.0 / height), columnspacing=1.8, borderaxespad=0)
+    values = paths[["real", "told", "experts", "low", "high"]]
+    bottom, top = min(values.min().min(), 0), values.max().max()
+    for i, (start, part) in enumerate(paths.groupby("start")):
+        part = part.set_index("ahead")
+        ax = _axes(fig, 0.75 + 4.65 * (i % 2), 1.8 + 3.05 * (i // 2), 3.95, 2.45)
+        ax.fill_between(part.index, part["low"], part["high"], color=SHADE, lw=0, zorder=1)
+        ax.axhline(0, color=BASE, lw=1, zorder=1.5)
+        for name, _, look in reversed(lines):
+            ax.plot(part.index, part[name], zorder=3, **look)
+        ends = [part.loc[12, name] for name, *_ in lines]
+        for (_, _, look), value, y in zip(lines, ends, spread(ends, 0.085 * (top - bottom)), strict=True):
+            ax.text(12.25, y, signed(value), color=INK if look["color"] != MUTED else MUTED, va="center", fontsize=12,
+                    weight="bold" if look["color"] == COLOR["food"] else "normal")
+        ax.set_title(f"From {start.strftime('%B %Y')}", loc="left", fontsize=14, weight="bold", color=INK)
+        ax.set_xlim(0, 14)
+        ax.set_ylim(bottom - 0.03 * (top - bottom), top * 1.05)
+        ax.set_xticks([0, 3, 6, 9, 12], ["start", "3", "6", "9", "12 months"], fontsize=11.5)
+        ax.yaxis.set_major_locator(plt.MaxNLocator(5, integer=True))
+        ax.yaxis.set_major_formatter(lambda v, _: f"{v:.0f}%".replace("-", "−"))
+        ax.tick_params(axis="y", labelsize=11.5)
+    _save(fig, "detail/backtest_by_month")
 
 
 def draw(conn: psycopg.Connection) -> None:

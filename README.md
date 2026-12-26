@@ -23,7 +23,27 @@ It isn't only about imports. In the year to February 2024, potatoes and tomatoes
 
 So if you set food prices, watch both dollars. When they split, the official rate alone can hide a price rise.
 
-### The charts behind it
+## What could food cost in 2027 and 2028?
+
+If the dollar goes where experts expect it, food would go up about 7% in 2027 and 7% again in 2028.
+
+![Forecast: food that costs 100 pounds now would cost 107 in December 2027 and 115 in December 2028. The range without a crash of the pound is 102 to 126 in December 2028. If the dollar stays at 55 pounds the rise is 13% over both years, and if the pound crashes and a dollar costs 75, it is 35%.](docs/charts/6_forecast.png)
+
+The dollar's path is the middle of six forecasts: IMF, S&P, a Reuters poll, Goldman Sachs, Capital Economics and BNP Paribas. The light blue range only holds if the pound doesn't crash. In about 3 of 10 past 12-month periods the dollar jumped by 15% or more, and forecasters didn't see it coming.
+
+### How good is the model?
+
+I went back to past years, made the forecast again with only the data from one year before, and compared it with what really happened.
+
+![Accuracy test, forecast and real rise of food prices for each year. 2019: 7% and -3%. 2020: 11% and 1%. 2021: 15% and 13%. 2022, the pound crashed: 8% and 32%. 2023, the pound crashed: 5% and 62%. 2024: 17% and 23%. 2025: 13% and 3%. 2026: 12% and 9%.](docs/charts/7_backtest.png)
+
+It's a rough guide in calm times. The forecast is about 9 points off and mostly too high, so when it says 12%, the real rise is usually somewhere between -1% and 18%. Guessing "no change" was even a little closer, at 7 points. When the pound crashes, don't trust it: it was 37 points off.
+
+At least half of the miss comes from not knowing the dollar. With the real dollar price, the same model was 4 points off in calm times and 18 in a crash. So use it for "what if the dollar goes to this price?" rather than as a promise.
+
+The full numbers are in the [forecast](docs/forecast.md) and the [accuracy test](docs/backtest.md).
+
+## The charts behind it
 
 Click a chart to see it full size.
 
@@ -58,7 +78,7 @@ Click a chart to see it full size.
 - Most of the evidence comes from one crisis, 2022 to 2024. The 2016 episode points the other way.
 - All the food prices come from Egypt's statistics agency. I found no independent price data to check them against.
 - The food index covers the whole country, but the prices of single items cover cities only.
-- I haven't yet measured how much of a dollar rise reaches the shelf, or how fast.
+- The forecast assumes a smooth rise of the dollar. Egypt's dollar has mostly stood still and then jumped, and no model here can say when.
 
 There are longer notes on [the charts](docs/charts/README.md) and [the data tests](docs/m0_results.md).
 
@@ -91,7 +111,7 @@ flowchart TB
     style fail stroke:#d64545,stroke-width:3px
 ```
 
-There are 227 files, and [`data/manifest.csv`](data/manifest.csv) lists each one with its address, date and fingerprint. The [SQL](sql) and the [six checks](sql/checks) are plain files you can read. WFP's food prices and the IMF's food index only check the results, so the database doesn't load them.
+There are 228 files, and [`data/manifest.csv`](data/manifest.csv) lists each one with its address, date and fingerprint. The [SQL](sql) and the [six checks](sql/checks) are plain files you can read. WFP's food prices and the IMF's food index only check the results, so the database doesn't load them. The yearly inflation goes straight to the forecast and the accuracy test.
 
 The official tables contain mistakes. Two months of item prices were swapped, two minus signs were lost, and three months repeat the month before. I list every fix with its reason in [`corrections.csv`](data/reference/corrections.csv) and never change the raw files.
 
@@ -115,6 +135,8 @@ You need [uv](https://docs.astral.sh/uv/) and PostgreSQL 18, with its command-li
    ```
    uv run python -m shelfshock.run --all
    uv run python -m shelfshock.charts
+   uv run python -m shelfshock.forecast
+   uv run python -m shelfshock.backtest
    ```
 
 4. Run the tests.
@@ -136,6 +158,7 @@ Your results may differ if a source has revised its data since I downloaded it. 
 | Food price index and item prices | [CAPMAS](https://www.capmas.gov.eg/data/mainSubject/1/subSubject/13), Egypt's statistics agency | Credit required, no sale of the data |
 | Official exchange rate | [IMF](https://data.imf.org/) and [World Bank](https://datacatalog.worldbank.org/search/dataset/0037798/global-economic-monitor) | IMF: credit required, commercial reuse needs permission. World Bank: CC BY 4.0 |
 | Gold price in Egypt | [Gramaty](https://github.com/gramatyapp/egypt-gold-price-api) | CC BY 4.0 |
+| Egypt's yearly inflation, used to estimate the later dollar | [World Bank](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=EG) | CC BY 4.0 |
 | World gold price | [World Bank commodity prices](https://www.worldbank.org/en/research/commodity-markets) | World Bank: CC BY 4.0. The prices behind it come from the London gold market, which has its own terms |
 | Gaps in item prices, import shares | [FAO](https://fpma.fao.org/giews/fpmat4/global/) and [FAOSTAT](https://www.fao.org/faostat/) | CC BY 4.0 and FAO's database terms |
 | Checks only: food index (IMF) and food prices (WFP) | [IMF](https://data.imf.org/) and [WFP](https://data.humdata.org/dataset/wfp-food-prices-for-egypt) | IMF as above. WFP: CC BY-IGO |

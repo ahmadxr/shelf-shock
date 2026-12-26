@@ -54,13 +54,14 @@ class Version:
     diesel: bool = False
     leads: bool = False
     world: bool = True
+    pull: float = 0.0  # months of evidence that both dollars have the same effect; only for predictions
 
 
-def _sum_of_lags(moves: pd.Series, first: int, last: int) -> np.ndarray:
-    return sum(moves.shift(lag).reindex(MONTHS) for lag in range(first, last + 1)).to_numpy()
+def _sum_of_lags(moves: pd.Series, first: int, last: int, months: pd.PeriodIndex) -> np.ndarray:
+    return sum(moves.shift(lag).reindex(months) for lag in range(first, last + 1)).to_numpy()
 
 
-def design(drivers: pd.DataFrame, version: Version) -> tuple[pd.DataFrame, pd.DataFrame]:
+def design(drivers: pd.DataFrame, version: Version, months: pd.PeriodIndex = MONTHS) -> tuple[pd.DataFrame, pd.DataFrame]:
     """The regression's terms by month, and how to add coefficients up to effects.
 
     A coefficient applies to every month of its block, so an effect counts it
@@ -72,13 +73,13 @@ def design(drivers: pd.DataFrame, version: Version) -> tuple[pd.DataFrame, pd.Da
         moves = change(drivers[STREET[version.street] if dollar == "street" else dollar])
         for first, last in version.blocks:
             name = f"{dollar} {first} to {last}"
-            terms[name] = _sum_of_lags(moves, first, last)
+            terms[name] = _sum_of_lags(moves, first, last, months)
             effects[dollar][name] = last - first + 1
             if last <= 2:
                 early[name] = last - first + 1
         if version.leads:
             name = f"{dollar} next 3 months"
-            terms[name] = _sum_of_lags(moves, -3, -1)
+            terms[name] = _sum_of_lags(moves, -3, -1, months)
             leads[f"{dollar} leads"] = {name: 1}
     if len(version.dollars) == 2:
         official, street = effects["official"], effects["street"]
@@ -88,44 +89,64 @@ def design(drivers: pd.DataFrame, version: Version) -> tuple[pd.DataFrame, pd.Da
     effects |= leads
     if version.world:
         for first, last in BLOCKS:
-            terms[f"world {first} to {last}"] = _sum_of_lags(change(drivers["world"]), first, last)
+            terms[f"world {first} to {last}"] = _sum_of_lags(change(drivers["world"]), first, last, months)
     if version.diesel:
-        terms["diesel 0 to 2"] = _sum_of_lags(change(drivers["diesel"]), 0, 2)
+        terms["diesel 0 to 2"] = _sum_of_lags(change(drivers["diesel"]), 0, 2, months)
     for name in ("ramadan", "eid"):
-        terms[name] = drivers[name].diff().reindex(MONTHS).to_numpy()
-    month = MONTHS.month.to_numpy()
+        terms[name] = drivers[name].diff().reindex(months).to_numpy()
+    month = months.month.to_numpy()
     if version.month_dummies:
         terms |= {f"month {m}": (month == m).astype(float) for m in range(2, 13)}
     else:
         for waves in (1, 2):
             terms[f"sine {waves}"] = np.sin(2 * np.pi * waves * month / 12)
             terms[f"cosine {waves}"] = np.cos(2 * np.pi * waves * month / 12)
-    terms["constant"] = np.ones(len(MONTHS))
-    table = pd.DataFrame(terms, index=MONTHS)
+    terms["constant"] = np.ones(len(months))
+    table = pd.DataFrame(terms, index=months)
     return table, pd.DataFrame(effects).T.reindex(columns=table.columns).fillna(0)
+
+
+def _pulled(table: pd.DataFrame, version: Version) -> np.ndarray:
+    """Least squares with extra evidence that the two dollars have the same effect.
+
+    When both dollars moved together, the months alone cannot split the effect between them.
+    `pull` counts as that many months in which the two coefficients of a block were seen to be equal.
+    """
+    x = table.to_numpy()
+    size = table.std(ddof=0)
+    extra = np.zeros((x.shape[1],) * 2)
+    for first, last in version.blocks:
+        names = [f"{dollar} {first} to {last}" for dollar in ("official", "street")]
+        gap = np.zeros(x.shape[1])
+        gap[table.columns.get_indexer(names)] = 1, -1
+        extra += version.pull * np.outer(gap, gap) / (1 / size[names] ** 2).sum()
+    return np.linalg.solve(x.T @ x + extra, x.T)
 
 
 class Fit:
     """The regression for one version and one set of months.
 
     Everything that does not depend on food prices is worked out once. Prices
-    are passed in afterwards, as one row of 151 changes or as many rows at once.
+    are passed in afterwards, as one row of changes (one for each of `months`) or as many rows at once.
     """
 
-    def __init__(self, drivers: pd.DataFrame, version: Version = Version(), use: np.ndarray | None = None):
-        table, effects = design(drivers, version)
+    def __init__(self, drivers: pd.DataFrame, version: Version = Version(), use: np.ndarray | None = None,
+                 months: pd.PeriodIndex = MONTHS):
+        table, effects = design(drivers, version, months)
         known = table.notna().all(axis=1).to_numpy()
         self.use = known if use is None else known & np.asarray(use)
         x = table[self.use].to_numpy()
         if np.linalg.matrix_rank(x) < x.shape[1]:
             raise ValueError("some terms cannot be told apart in these months")
-        solve = np.linalg.pinv(x)
+        solve = np.linalg.pinv(x) if not version.pull else _pulled(table[self.use], version)
         self.effects = list(effects.index)
         self.weights = effects.to_numpy() @ solve  # effects x months
+        self.predict = table.to_numpy() @ solve  # turns the prices used into the change of every month in `months`
         self.leverage = np.einsum("ij,ji->i", x, solve)
         if self.leverage.max() > 1 - 1e-9:
             raise ValueError("one month alone decides a term")
         self._leftover = np.eye(len(x)) - x @ solve
+        self._months = months[self.use]
         self._when = np.flatnonzero(self.use)  # places in the calendar, so blocks do not shift
 
     def estimate(self, prices: np.ndarray) -> np.ndarray:
@@ -139,8 +160,8 @@ class Fit:
         number = (self._when + start) // length
         return (number[:, None] == np.arange(number.max() + 1)).astype(float)
 
-    def error(self, prices: np.ndarray, length: int = BLOCK_MONTHS) -> np.ndarray:
-        """Standard error of each effect.
+    def error(self, prices: np.ndarray, length: int = BLOCK_MONTHS, weights: np.ndarray | None = None) -> np.ndarray:
+        """Standard error of each effect, or of other weighted sums of the prices used.
 
         How much the effect varies when the residuals of each block of months
         keep or flip their sign together, averaged over the possible starts.
@@ -150,14 +171,14 @@ class Fit:
         for start in range(length):
             blocks = self._blocks(start, length)
             total = total + np.stack(
-                [(((moved * w) @ blocks) ** 2).sum(axis=-1) for w in self.weights], axis=-1
+                [(((moved * w) @ blocks) ** 2).sum(axis=-1) for w in (self.weights if weights is None else weights)], axis=-1
             )
         return np.sqrt(total / length)
 
     def influence(self, prices: np.ndarray) -> pd.DataFrame:
         """How much each effect would change if one month were left out."""
         moved = self.residuals(prices) / (1 - self.leverage)
-        return pd.DataFrame(-(self.weights * moved).T, index=MONTHS[self.use], columns=self.effects)
+        return pd.DataFrame(-(self.weights * moved).T, index=self._months, columns=self.effects)
 
     def early_share(self, prices: np.ndarray, seed: int, draws: int = 2000) -> tuple[float, float, float]:
         """Share of the combined effect in months 0 to 2, with its 5th and 95th percentiles."""

@@ -12,7 +12,7 @@ MONTHS = pd.period_range("2014-01", "2026-08", freq="M")
 def test_ramadan_and_eid_dates_are_possible():
     dates = sources.reference("ramadan")
     day = {e: pd.to_datetime(rows["date"]).reset_index(drop=True) for e, rows in dates.groupby("event")}
-    assert [len(d) for d in day.values()] == [13, 13, 13]
+    assert [len(d) for d in day.values()] == [15, 15, 15]  # 2014 to 2028
     # An Islamic month has 29 or 30 days, and Eid al-Adha is two months and nine days after Ramadan.
     assert set((day["eid_al_fitr"] - day["ramadan_starts"]).dt.days) <= {29, 30}
     assert (day["eid_al_adha"] - day["eid_al_fitr"]).dt.days.between(67, 70).all()

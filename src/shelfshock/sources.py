@@ -62,6 +62,13 @@ def worldbank_official_rate() -> pd.Series:
     return pd.Series(pairs, name="official").sort_index()
 
 
+def yearly_inflation() -> pd.Series:
+    """Egypt's consumer price inflation by calendar year, in percent. The index is the year."""
+    _, rows = json.loads((RAW / "worldbank" / "inflation_yearly.json").read_text(encoding="utf-8"))
+    values = {int(r["date"]): r["value"] for r in rows if r["value"] is not None}
+    return pd.Series(values, name="inflation", dtype=float).sort_index()
+
+
 def _commodity_sheet(sheet_name: str) -> tuple[pd.DataFrame, pd.DataFrame]:
     """The World Bank monthly file: header rows, and data rows indexed by month."""
     sheet = pd.read_excel(

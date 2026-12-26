@@ -1,0 +1,27 @@
+what,source,made,month,value,url,note
+dollar,Central Bank of Egypt,2026-12-24,2026-12,53.91,https://www.cbe.org.eg/en/,"Not a forecast: the bank rate on 24 December 2026, middle of 53.84 and 53.98. Every path starts here."
+dollar,IMF,2026-10,2027-12,56.0,https://www.imf.org/en/Publications/WEO,"World Economic Outlook, October 2026. Output in pounds divided by output in dollars. An average for July 2027 to June 2028, placed in the middle."
+dollar,IMF,2026-10,2028-12,57.0,https://www.imf.org/en/Publications/WEO,"The same, for July 2028 to June 2029."
+dollar,S&P,2026-10-09,2027-06,52.0,https://ent.news/2026/10/480.pdf,"End of the fiscal year, which is June. News sites read it as the end of 2027."
+dollar,S&P,2026-10-09,2028-06,55.0,https://ent.news/2026/10/480.pdf,End of the fiscal year
+dollar,S&P,2026-10-09,2029-06,57.0,https://ent.news/2026/10/480.pdf,End of the fiscal year
+dollar,Reuters poll,2026-10-22,2027-06,52.14,https://www.byteseu.com/2473314/,"Middle answer. Answers ran from 48.76 to 57.50. Read in search results, not on the page."
+dollar,Reuters poll,2026-10-22,2028-06,54.82,https://www.byteseu.com/2473314/,"Middle answer. Read in search results, not on the page."
+dollar,Reuters poll,2026-10-22,2029-06,52.50,https://www.byteseu.com/2473314/,"Read in search results, not on the page. How many economists answered is not known."
+dollar,Goldman Sachs,2026-11-22,2027-02,53.0,https://enterpriseam.com/egypt/2026/11/22/goldman-sachs-expects-cbe-to-hold-at-20-until-late-1q-then-cut-by-700-bps-through-2028/,In 3 months
+dollar,Goldman Sachs,2026-11-22,2027-05,52.0,https://enterpriseam.com/egypt/2026/11/22/goldman-sachs-expects-cbe-to-hold-at-20-until-late-1q-then-cut-by-700-bps-through-2028/,In 6 months
+dollar,Goldman Sachs,2026-11-22,2027-12,50.0,https://enterpriseam.com/egypt/2026/11/22/goldman-sachs-expects-cbe-to-hold-at-20-until-late-1q-then-cut-by-700-bps-through-2028/,"In 12 months, which is November 2027. Used for December."
+dollar,Capital Economics,2026-10-26,2027-12,60.0,https://www.intellinews.com/egypt-s-pound-hits-record-low-but-capital-economics-sees-no-cause-for-panic-478946,"End of 2027. Read in search results, not on the page."
+dollar,BNP Paribas,2026-12-04,2027-06,56.2,https://meobserver.news/business-economix/market-updates-finance/2026/12/06/egypt-stocks-recover-egp187bn-as-pound-strengthens-and-foreign-investors-favour-debt/,"Worked out: the pound loses 3 to 5% by June 2027, so 53.91 / 0.96"
+dollar,BNP Paribas,2026-11-25,2028-06,58.9,https://web.matrixnews.in/news/rkoaiq5issre2/bnp-paribas-outlines-three-paths-for-egypts-pound-through-2030,"Worked out: the pound loses 4.6% in the fiscal year 2027/28, so 56.2 / 0.954"
+dollar,BNP Paribas,2026-11-25,2029-06,61.3,https://web.matrixnews.in/news/rkoaiq5issre2/bnp-paribas-outlines-three-paths-for-egypts-pound-through-2030,"Worked out: the pound loses 4% in the fiscal year 2028/29, so 58.9 / 0.96"
+crash,BNP Paribas,2026-11-25,2028-06,25,https://web.matrixnews.in/news/rkoaiq5issre2/bnp-paribas-outlines-three-paths-for-egypts-pound-through-2030,"Its currency crisis case: percent that the pound loses in the fiscal year 2027/28"
+crash,BNP Paribas,2026-11-25,2029-06,10,https://web.matrixnews.in/news/rkoaiq5issre2/bnp-paribas-outlines-three-paths-for-egypts-pound-through-2030,The same for the fiscal year 2028/29
+world food,World Bank,2026-10,2027-07,129.1,https://openknowledge.worldbank.org/server/api/core/bitstreams/1c9dc022-37f3-4d4f-95be-1e353b232a8c/content,"Commodity Markets Outlook, October 2026. Average of 2027, placed in the middle of the year. 2010 = 100."
+world food,World Bank,2026-10,2028-07,122.4,https://openknowledge.worldbank.org/server/api/core/bitstreams/1c9dc022-37f3-4d4f-95be-1e353b232a8c/content,"The same for 2028, from the forecast fall of 5.2%"
+inflation,IMF,2026-10,2027-06,14.8,https://www.imf.org/en/Publications/WEO,"Percent, average of the fiscal year 2026/27"
+inflation,IMF,2026-10,2028-06,8.9,https://www.imf.org/en/Publications/WEO,"Percent, average of the fiscal year 2027/28"
+inflation,S&P,2026-10-09,2027-06,12.9,https://ent.news/2026/10/480.pdf,"Percent, fiscal year 2026/27"
+inflation,S&P,2026-10-09,2028-06,10.8,https://ent.news/2026/10/480.pdf,"Percent, fiscal year 2027/28"
+inflation,Goldman Sachs,2026-11-22,2027-06,11.1,https://enterpriseam.com/egypt/2026/11/22/goldman-sachs-expects-cbe-to-hold-at-20-until-late-1q-then-cut-by-700-bps-through-2028/,"Percent, fiscal year 2026/27"
+inflation,Goldman Sachs,2026-11-22,2028-06,9.3,https://enterpriseam.com/egypt/2026/11/22/goldman-sachs-expects-cbe-to-hold-at-20-until-late-1q-then-cut-by-700-bps-through-2028/,"Percent, fiscal year 2027/28"
