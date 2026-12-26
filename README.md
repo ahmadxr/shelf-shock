@@ -64,13 +64,34 @@ There are longer notes on [the charts](docs/charts/README.md) and [the data test
 
 ## How it works
 
-```
-source files  ->  raw  ->  staging  ->  marts  ->  charts
-(saved once)      as       cleaned,     ready
-                  received corrected    to use
+```mermaid
+%%{init: {"flowchart": {"nodeSpacing": 18, "rankSpacing": 36}}}%%
+flowchart TB
+    subgraph download ["1. Download"]
+        capmas["<b>CAPMAS</b><br>food prices"]
+        gramaty["<b>Gramaty</b><br>gold in Egypt"]
+        worldbank["<b>World Bank</b><br>world prices,<br>official dollar"]
+        imf["<b>IMF</b><br>official dollar"]
+        fao["<b>FAO</b><br>fills gaps<br>in prices"]
+    end
+    subgraph clean ["2. Clean in PostgreSQL"]
+        direction LR
+        raw["<b>raw</b><br>as received,<br>nothing corrected"]
+        staging["<b>staging</b><br>10 listed fixes,<br>with reasons"]
+        marts["<b>marts</b><br>monthly prices,<br>food index,<br>both dollars"]
+        raw --> staging --> marts
+    end
+    checks{"<b>3. Six checks</b><br>Does the data<br>look right?"}
+    pass["<b>New tables saved</b><br>charts are drawn"]
+    fail["<b>Load stops</b><br>old tables stay"]
+    download --> clean --> checks
+    checks -- yes --> pass
+    checks -- no --> fail
+    style pass stroke:#2e9e4f,stroke-width:3px
+    style fail stroke:#d64545,stroke-width:3px
 ```
 
-Python downloads each file once and records its address, date and fingerprint in [`data/manifest.csv`](data/manifest.csv). PostgreSQL then cleans and joins the data in [plain SQL](sql). If the data looks wrong, one of [six checks](sql/checks) stops the load and the old tables stay in place.
+There are 227 files, and [`data/manifest.csv`](data/manifest.csv) lists each one with its address, date and fingerprint. The [SQL](sql) and the [six checks](sql/checks) are plain files you can read. WFP's food prices and the IMF's food index only check the results, so the database doesn't load them.
 
 The official tables contain mistakes. Two months of item prices were swapped, two minus signs were lost, and three months repeat the month before. I list every fix with its reason in [`corrections.csv`](data/reference/corrections.csv) and never change the raw files.
 
