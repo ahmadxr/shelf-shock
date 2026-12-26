@@ -28,3 +28,15 @@ create table if not exists results.fct_model_result (
     months int not null,
     primary key (run_id, outcome, street_version, check_name, effect)
 );
+
+-- Answers of the what-if tool for the newest run. shelfshock.export writes it again each time.
+create table if not exists results.fct_scenario (
+    run_id text not null references results.model_run on delete cascade,
+    food text not null,
+    dollar text not null,          -- which dollar goes up
+    dollar_rise double precision not null,  -- share: 0.2 is 20%
+    price_rise double precision,   -- null when the range of the effect includes zero
+    low double precision,
+    high double precision,
+    primary key (run_id, food, dollar, dollar_rise)
+);

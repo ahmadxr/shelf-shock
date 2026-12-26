@@ -1,0 +1,85 @@
+table 'Months'
+
+	measure 'Official dollar' =
+			AVERAGE(Months[Official])
+		formatString: 0
+
+	measure 'Street dollar' =
+			AVERAGE(Months[Street])
+		formatString: 0
+
+	measure 'Food prices' =
+			AVERAGE(Months[Food])
+		formatString: 0
+
+	measure 'Official dollar change' =
+			VAR first = CALCULATE([Official dollar], Months[Month] = DATE(2023, 3, 1))
+			VAR last = CALCULATE([Official dollar], Months[Month] = DATE(2024, 2, 1))
+			RETURN last / first - 1
+		formatString: +0%;-0%;0%
+
+	measure 'Street dollar change' =
+			VAR first = CALCULATE([Street dollar], Months[Month] = DATE(2023, 3, 1))
+			VAR last = CALCULATE([Street dollar], Months[Month] = DATE(2024, 2, 1))
+			RETURN last / first - 1
+		formatString: +0%;-0%;0%
+
+	measure 'Food prices change' =
+			VAR first = CALCULATE([Food prices], Months[Month] = DATE(2023, 3, 1))
+			VAR last = CALCULATE([Food prices], Months[Month] = DATE(2024, 2, 1))
+			RETURN last / first - 1
+		formatString: +0%;-0%;0%
+
+	column 'Month'
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		sourceColumn: Month
+
+	column 'Official'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Official
+
+	column 'Street'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Street
+
+	column 'Food'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Food
+
+	partition 'Months' = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [#"Month" = date, #"Official" = number, #"Street" = number, #"Food" = number], {
+						{#date(2023, 1, 1), 93, 91, 83},
+						{#date(2023, 2, 1), 99, 90, 95},
+						{#date(2023, 3, 1), 100, 100, 100},
+						{#date(2023, 4, 1), 100, 115, 102},
+						{#date(2023, 5, 1), 100, 119, 106},
+						{#date(2023, 6, 1), 100, 115, 107},
+						{#date(2023, 7, 1), 100, 109, 110},
+						{#date(2023, 8, 1), 100, 114, 112},
+						{#date(2023, 9, 1), 100, 113, 116},
+						{#date(2023, 10, 1), 100, 121, 118},
+						{#date(2023, 11, 1), 100, 132, 118},
+						{#date(2023, 12, 1), 100, 142, 120},
+						{#date(2024, 1, 1), 100, 168, 122},
+						{#date(2024, 2, 1), 100, 167, 141},
+						{#date(2024, 3, 1), 147, 137, 142},
+						{#date(2024, 4, 1), 155, 133, 141},
+						{#date(2024, 5, 1), 153, 130, 137},
+						{#date(2024, 6, 1), 155, 132, 141},
+						{#date(2024, 7, 1), 156, 133, 142},
+						{#date(2024, 8, 1), 159, 136, 144},
+						{#date(2024, 9, 1), 157, 133, 148},
+						{#date(2024, 10, 1), 158, 133, 150},
+						{#date(2024, 11, 1), 160, 137, 146},
+						{#date(2024, 12, 1), 164, 139, 144}
+					})
+				in
+					Source

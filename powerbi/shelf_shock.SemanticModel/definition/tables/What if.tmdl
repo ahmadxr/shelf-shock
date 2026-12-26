@@ -1,0 +1,140 @@
+table 'What if'
+
+	measure 'Chosen rise' =
+			SELECTEDVALUE('Dollar rise'[The dollar goes up by], 0.2)
+		formatString: 0%
+
+	measure 'Chosen dollar' =
+			SELECTEDVALUE('What if'[Dollar], "Both dollars")
+
+	measure 'Food goes up by' =
+			VAR chosen = [Chosen dollar]
+			VAR effect = CALCULATE(SELECTEDVALUE('What if'[Effect]), 'What if'[Dollar] = chosen)
+			VAR lowest = CALCULATE(SELECTEDVALUE('What if'[Low]), 'What if'[Dollar] = chosen)
+			RETURN IF(lowest > 0, POWER(1 + [Chosen rise], effect) - 1)
+		formatString: +0%;-0%;0%
+
+	measure 'Lowest' =
+			VAR chosen = [Chosen dollar]
+			VAR effect = CALCULATE(SELECTEDVALUE('What if'[Low]), 'What if'[Dollar] = chosen)
+			VAR lowest = CALCULATE(SELECTEDVALUE('What if'[Low]), 'What if'[Dollar] = chosen)
+			RETURN IF(lowest > 0, POWER(1 + [Chosen rise], effect) - 1)
+		formatString: +0%;-0%;0%
+
+	measure 'Highest' =
+			VAR chosen = [Chosen dollar]
+			VAR effect = CALCULATE(SELECTEDVALUE('What if'[High]), 'What if'[Dollar] = chosen)
+			VAR lowest = CALCULATE(SELECTEDVALUE('What if'[Low]), 'What if'[Dollar] = chosen)
+			RETURN IF(lowest > 0, POWER(1 + [Chosen rise], effect) - 1)
+		formatString: +0%;-0%;0%
+
+	measure 'Extra pounds' =
+			IF(SELECTEDVALUE('What if'[Kind]) = "food", 100 * [Food goes up by])
+		formatString: 0" pounds more"
+
+	measure 'At least' =
+			IF(SELECTEDVALUE('What if'[Kind]) = "food", 100 * [Lowest])
+		formatString: 0" pounds more"
+
+	measure 'At most' =
+			IF(SELECTEDVALUE('What if'[Kind]) = "food", 100 * [Highest])
+		formatString: 0" pounds more"
+
+	measure 'Dollar price' =
+			"From 54 to " & FORMAT(54 * (1 + [Chosen rise]), "0") & " pounds for one dollar"
+
+	measure 'Later' =
+			IF(ISBLANK(CALCULATE([Food goes up by], 'What if'[Food] = "Food without vegetables")), "? pounds", FORMAT(100 * (1 + CALCULATE([Food goes up by], 'What if'[Food] = "Food without vegetables")), "0") & " pounds")
+
+	measure 'Range' =
+			IF(ISBLANK(CALCULATE([Food goes up by], 'What if'[Food] = "Food without vegetables")), "The data cannot say how much.", "It could be anything from " & FORMAT(100 * (1 + CALCULATE([Lowest], 'What if'[Food] = "Food without vegetables")), "0") & " to " & FORMAT(100 * (1 + CALCULATE([Highest], 'What if'[Food] = "Food without vegetables")), "0") & ".")
+
+	measure 'Missing' =
+			VAR foods = CALCULATETABLE(VALUES('What if'[Food]), 'What if'[Kind] = "food")
+			VAR missing = FILTER(foods, ISBLANK([Food goes up by]))
+			RETURN SWITCH(COUNTROWS(missing) + 0, 0, " ", COUNTROWS(foods), "The data cannot say for any food.",
+			    "The data cannot say for: " & CONCATENATEX(missing, 'What if'[Food], ", "))
+
+	measure 'Warning' =
+			IF([Chosen rise] < 0.1, "Below 10% this is a guess", " ")
+
+	column 'Food'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Food
+		sortByColumn: 'Food order'
+
+	column 'Dollar'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Dollar
+		sortByColumn: 'Dollar order'
+
+	column 'Effect'
+		dataType: double
+		formatString: 0.00
+		summarizeBy: none
+		sourceColumn: Effect
+
+	column 'Low'
+		dataType: double
+		formatString: 0.00
+		summarizeBy: none
+		sourceColumn: Low
+
+	column 'High'
+		dataType: double
+		formatString: 0.00
+		summarizeBy: none
+		sourceColumn: High
+
+	column 'Food order'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Food order
+
+	column 'Dollar order'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Dollar order
+
+	column 'Kind'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Kind
+
+	partition 'What if' = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [#"Food" = text, #"Dollar" = text, #"Effect" = number, #"Low" = number, #"High" = number, #"Food order" = number, #"Dollar order" = number, #"Kind" = text], {
+						{"Food without vegetables", "Both dollars", 0.584748, 0.306171, 0.889522, 1, 1, "total"},
+						{"Food without vegetables", "Only the street dollar", 0.446857, 0.038172, 0.849014, 1, 2, "total"},
+						{"Food without vegetables", "Only the official dollar", 0.137891, -0.208134, 0.496001, 1, 3, "total"},
+						{"All food", "Both dollars", 0.573447, 0.30712, 0.86597, 2, 1, "total"},
+						{"All food", "Only the street dollar", 0.37598, -0.009626, 0.76113, 2, 2, "total"},
+						{"All food", "Only the official dollar", 0.197467, -0.122179, 0.524496, 2, 3, "total"},
+						{"Bread and cereals", "Both dollars", 0.595931, 0.337146, 0.886654, 3, 1, "food"},
+						{"Bread and cereals", "Only the street dollar", 0.474688, 0.079345, 0.875426, 3, 2, "food"},
+						{"Bread and cereals", "Only the official dollar", 0.121243, -0.217994, 0.487023, 3, 3, "food"},
+						{"Oils and fats", "Both dollars", 0.450372, 0.164555, 0.753195, 4, 1, "food"},
+						{"Oils and fats", "Only the street dollar", 0.450372, 0.065127, 0.833528, 4, 2, "food"},
+						{"Oils and fats", "Only the official dollar", -1e-06, -0.362541, 0.369891, 4, 3, "food"},
+						{"Dairy and eggs", "Both dollars", 0.578713, 0.321, 0.863822, 5, 1, "food"},
+						{"Dairy and eggs", "Only the street dollar", 0.385923, -0.041127, 0.814162, 5, 2, "food"},
+						{"Dairy and eggs", "Only the official dollar", 0.19279, -0.148031, 0.524528, 5, 3, "food"},
+						{"Meat", "Both dollars", 0.66482, 0.112585, 1.242692, 6, 1, "food"},
+						{"Meat", "Only the street dollar", 0.549932, -0.037292, 1.114445, 6, 2, "food"},
+						{"Meat", "Only the official dollar", 0.114888, -0.421819, 0.673671, 6, 3, "food"},
+						{"Sugar and sweets", "Both dollars", 0.49447, 0.145828, 0.863585, 7, 1, "food"},
+						{"Sugar and sweets", "Only the street dollar", 0.517768, 0.177407, 0.843394, 7, 2, "food"},
+						{"Sugar and sweets", "Only the official dollar", -0.023298, -0.266518, 0.213571, 7, 3, "food"},
+						{"Vegetables", "Both dollars", 0.550383, 0.148354, 0.977621, 8, 1, "food"},
+						{"Vegetables", "Only the street dollar", 0.010704, -0.683994, 0.679715, 8, 2, "food"},
+						{"Vegetables", "Only the official dollar", 0.539679, -0.104688, 1.184524, 8, 3, "food"}
+					})
+				in
+					Source

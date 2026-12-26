@@ -43,6 +43,19 @@ At least half of the miss comes from not knowing the dollar. With the real dolla
 
 The full numbers are in the [forecast](docs/forecast.md) and the [accuracy test](docs/backtest.md).
 
+## What if the dollar goes up?
+
+If the dollar goes up 20%, food would cost about 11% more six months later. The range is wide, 6% to 18%, because Egypt had only a few devaluations to learn from.
+
+![Dashboard page: if the dollar goes up 20%, from 54 to 65 pounds, food that costs 100 pounds today would cost about 111 pounds six months later, or anything from 106 to 118. For every 100 pounds, meat would cost 13 pounds more, bread, dairy and vegetables 11 more, sugar and oils 9 more.](docs/dashboard/2_what_if.jpg)
+
+You can try your own number in two ways:
+
+- **Excel:** download [`what_if.xlsx`](excel/what_if.xlsx) and change the yellow cells.
+- **Power BI:** open [`powerbi/shelf_shock.pbip`](powerbi) in Power BI Desktop and click "Refresh now" once. It needs the whole `powerbi` folder, but no database.
+
+You can also let only one of the two dollars go up. With the official dollar alone, the tool gives no number for any food, because the data can't tell how much it does by itself. The rules and all the answers are in the [notes on the tool](docs/what_if.md).
+
 ## The charts behind it
 
 Click a chart to see it full size.
@@ -130,13 +143,15 @@ You need [uv](https://docs.astral.sh/uv/) and PostgreSQL 18, with its command-li
 
 2. Copy `.env.example` to `.env` and put the `shelfshock` password in it.
 
-3. Download the data, build the database and draw the charts.
+3. Download the data, build the database, draw the charts, run the model and write the what-if files.
 
    ```
    uv run python -m shelfshock.run --all
    uv run python -m shelfshock.charts
+   uv run python -m shelfshock.score
    uv run python -m shelfshock.forecast
    uv run python -m shelfshock.backtest
+   uv run python -m shelfshock.export
    ```
 
 4. Run the tests.
@@ -174,6 +189,4 @@ The code is under the [MIT licence](LICENSE). The data keeps its sources' terms,
 
 ## What comes next
 
-1. A model of how much of a dollar rise reaches food prices, and how fast, with a range around each estimate.
-2. A test of that model on months it hasn't seen.
-3. A dashboard and an Excel tool for "what if the dollar rises by 20%?"
+A one-page summary for a pricing manager.

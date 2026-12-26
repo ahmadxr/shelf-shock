@@ -15,6 +15,7 @@ dependencies = [
     "python-dotenv>=1.0",
     "requests>=2.32",
     "truststore>=0.10",
+    "xlsxwriter>=3.3.7",
 ]
 
 [dependency-groups]
