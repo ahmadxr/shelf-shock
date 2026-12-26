@@ -1,6 +1,6 @@
 # Model rules, written before the model is run
 
-Date: 26 December 2026. Status: approved on 26 December 2026.
+Date: 26 December 2026. Status: approved on 26 December 2026. Two rules were improved the same day, before the model had seen any real food price (see the [change log](#change-log)).
 
 This file fixes how the model works and what its results will be allowed to say. It is committed before the model sees real food prices. Any later change goes in the log at the bottom, with its date, its reason, and the result before and after.
 
@@ -87,30 +87,36 @@ In the trial, the April 2023 correction was the largest: 41.6 pounds became 34.8
 Devaluations are rare and prices are noisier in a crisis, so textbook ranges come out too narrow. Ours are built in two steps.
 
 1. **Standard error, in blocks of six months.** Each residual is divided by (1 − its leverage). Then we ask how much the effect would vary if the residuals in each six-month block kept or flipped their sign together. This is a block bootstrap, but the answer has an exact formula, so nothing is drawn at random. The result is averaged over the six possible starting months. The exchange rates stay as they were, because reshuffling them could remove a devaluation.
-2. **Widening.** The range is the estimate ± the **widening factor** × the standard error. A textbook 95% range uses 1.96. We use the factor that makes the range contain the true value 95% of the time on simulated prices.
+2. **Widening.** The range is the estimate ± the **widening factor** × the standard error. A textbook 95% range uses 1.96. We use the factor that makes the range contain the true value 95% of the time on simulated prices. Each effect has its own factor.
 
-`src/shelfshock/simulate.py` finds the factor with the real exchange rates and made-up food prices. The made-up noise is set by:
+`src/shelfshock/simulate.py` finds the factors with the real exchange rates and made-up food prices. The made-up noise is set by:
 
 - the calm-month noise measured above, rounded up to 1.1 points a month
 - a link of 0.3 between one month's noise and the next (0.11 was measured)
 - crisis months (March 2016 to August 2017, and March 2022 to September 2024) that are twice as noisy as calm ones, called the reference case
 
-The factor is the largest one needed by the official, street, combined and difference effects in the reference case, rounded up to one decimal. In the design trial it was **3.0**.
+The factors come from the reference case. Each is the largest one its effect needs in four made-up worlds: only the official dollar matters, only the street dollar, both equally, or neither. It is then rounded up to the next 0.05:
 
-We tried to break it. With 3.0, the ranges held the true value in at least 93% of runs in every case below:
+| Effect | Official | Street | Combined | Difference |
+|---|---|---|---|---|
+| Widening factor | 3.05 | 2.75 | 2.75 | 2.85 |
+
+A model with one dollar uses that dollar's factor for its effect. The terms in the "do prices move first?" test have no factor of their own, so they use the largest of the four.
+
+We tried to break the ranges. They held the true value in at least 93% of runs in every case below:
 
 | Made-up trouble | Lowest share of runs with the true value inside |
 |---|---|
 | Crisis months 1 to 4 times as noisy | 94% |
 | Stronger link between months (0.5) | 93% |
-| Only one crisis noisy, four times as much (three versions) | 97% |
-| Noise only in months with a big dollar move | 96% |
-| A one-month shock of 12 points in February 2024 | 97% |
+| Only one crisis noisy, four times as much (three versions) | 95% |
+| Noise only in months with a big dollar move | 95% |
+| A one-month shock of 12 points in February 2024 | 96% |
 | Many small extreme months | 98% |
 
 A second method gave ranges about 10% to 15% narrower by assuming that all crisis months are equally noisy. It was rejected: when only the 2024 float was noisy, its ranges held the true value in as few as 75% of runs.
 
-After the real run we measure how noisy crisis months were against calm ones, and the link between months. If crisis months were more than four times as noisy, or the link is above 0.3, the factor is worked out again with the measured values. It may go up, never down.
+After the real run we measure how noisy crisis months were against calm ones, and the link between months. If crisis months were more than four times as noisy, or the link is above 0.3, the factors are worked out again with the measured values. Each may go up, never down.
 
 "Above zero" below always means that the low end of this widened range is above zero. An effect whose whole range is below zero counts as not above zero, and is checked like any effect over the review mark.
 
@@ -139,28 +145,28 @@ The plan named a winner as soon as one dollar was above zero and the other was n
 
 Asking for a clear difference as well fixes this. With equal effects the full rule then named a clear winner in at most 4% of runs.
 
-**The limit we accept is 5%.** `simulate.py` tests equal effects that add up to 0.35, 0.5 and 0.7. It does so at one, two and three times the noise in crisis months, with both dollars working at the same speed and with either one slower. Each case has 2,000 runs. It applies the full rule, both versions included, and tries each version as the true street rate. If a clear winner is named in more than 5% of runs in any case, the model is not run on real prices until the rule is fixed and approved again.
+**The limit we accept is 5%.** `simulate.py` tests equal effects that add up to 0.35, 0.5 and 0.7. It does so at one, two and three times the noise in crisis months, with both dollars working fast, both working slowly, and with either one slower. Each case has 2,000 runs. It applies the full rule, both versions included, and tries each version as the true street rate. If a clear winner is named in more than 5% of runs in any case, the model is not run on real prices until the rule is fixed and approved again.
 
 ### What to expect
 
-Rounded results of the design trial, for food without vegetables:
+Rounded results of `simulate.py`, for food without vegetables. Each range covers both dollars, both versions of the gold rate, and prices that react fast or slowly:
 
 | True state of the made-up prices | Crisis noise | Clear, right dollar | Leans, right dollar | Clear, wrong dollar | Combined effect above zero |
 |---|---|---|---|---|---|
-| Only one dollar matters, effect 0.35 | same as calm | 58–70% | 27–39% | under 1% | 99–100% |
-| | twice | 20–27% | 30–46% | under 1% | 76–85% |
-| | three times | 9–13% | 17–30% | under 1% | 49–57% |
-| Neither matters | any | – | – | up to 2.3% | 1–3% |
+| Only one dollar matters, effect 0.35 | same as calm | 53–73% | 25–40% | under 1% | 100% |
+| | twice | 20–29% | 36–44% | under 1% | 80–89% |
+| | three times | 11–15% | 19–27% | under 1% | 53–64% |
+| Neither matters | any | – | – | up to 2.4% | 1–3% |
 
-At twice the noise, the ranges were about ±0.27 for the official effect, ±0.30 for the street effect and ±0.24 for the combined effect. On total food they were ±0.43, ±0.49 and ±0.38.
+At twice the noise, the ranges were about ±0.27 for the official effect, ±0.28 for the street effect and ±0.22 for the combined effect. On total food they were about ±0.44, ±0.45 and ±0.35.
 
-Three warnings follow from the trial:
+Three warnings follow:
 
-- **A clear verdict is still less likely than not**, unless crisis months turn out as calm as normal ones. "Leans", "Undecided" and "the data cannot separate them" are real possible outcomes, and they will be published like any other.
+- **A clear verdict is still less likely than not**, unless crisis months turn out as calm as normal ones. "Leans", "Undecided" and "the data cannot separate them" are real possible outcomes, and they will be published like any other. The limit is the history itself, not the test. With these regressions, even a perfect test of the difference would find the right dollar in only about 40% of runs at twice the noise, because Egypt had only a handful of devaluations.
 - **"Leans" is weak evidence.** With equal effects it still appeared in up to 46% of runs, which is why the label carries its warning.
-- **"Leans" is tilted towards the official dollar.** With equal effects it pointed to the official dollar more often than to the street dollar, for example 28% against 16%. The official range is a little narrower, so it clears zero more easily. A verdict that leans official is weaker evidence than one that leans street.
+- **"Leans" is tilted towards the official dollar.** With equal effects it pointed to the official dollar a little more often than to the street dollar (on average 14.7% against 13.3% of runs). A verdict that leans official is weaker evidence than one that leans street.
 
-These trial numbers came from a throwaway script. The README will only quote numbers produced by `simulate.py`.
+The 40% limit and the total food ranges came from throwaway scripts. The README will only quote numbers produced by `simulate.py`.
 
 ## How much and how fast
 
@@ -170,7 +176,7 @@ These trial numbers came from a throwaway script. The README will only quote num
 
 ## Groups and items
 
-The same model is run on each group with the same widening factor. Groups get sizes and ranges, but no verdict on which dollar.
+The same model is run on each group with the same widening factors. Groups get sizes and ranges, but no verdict on which dollar.
 
 - **Index groups (national):** bread and cereals, oils, dairy and eggs, meat, sugar, vegetables.
 - **Item groups (urban prices):** imported, made from imports, government-influenced, local. The items are listed in `data/reference/item_map.csv`.
@@ -199,7 +205,7 @@ Each check changes one thing and is run with raw and corrected gold.
 5. One dollar at a time, with six, nine and twelve months of lags (blocks 0–2, 3–6, then 7–9 or 7–12).
 6. Eleven month dummies in place of the sine and cosine terms.
 7. The diesel price, months 0 to 2. Fuel is left out of the main model because devaluations help to cause fuel rises.
-8. Blocks of 3 and 12 months for the standard error, each with its own widening factor.
+8. Blocks of 3 and 12 months for the standard error, each with its own widening factors.
 9. A vegetable weight 0.03 higher and 0.03 lower.
 
 **Item checks**
@@ -207,11 +213,11 @@ Each check changes one thing and is run with raw and corrected gold.
 10. "Made from imports" without the cottonseed oil blend. Its price also looks odd in late 2021 (21.0, 25.0, 21.4, 24.0 from October to January). FAO shows the same jump, so it was not corrected.
 11. The groups with goods on the government's strategic list, without January to June 2024. In our data these are pasta, the cottonseed oil blend, sugar, rice and fava beans. No source says whether the list was renewed after six months.
 
-**Do prices move first?** The main model is run again with the sum of the next three months' changes in each dollar. If the official term is above zero, food moved before the bank rate did. If the street term is above zero, the street rate may have been following prices or fears of inflation, and that warning goes next to the verdict. In the trial this test raised a false alarm in at most 3% of runs for each dollar.
+**Do prices move first?** The main model is run again with the sum of the next three months' changes in each dollar. If the official term is above zero, food moved before the bank rate did. If the street term is above zero, the street rate may have been following prices or fears of inflation, and that warning goes next to the verdict. In the simulation this test raised a false alarm in at most 4% of runs for each dollar.
 
-**How checks affect the verdict.** They never change it. If the verdict names a dollar, it is marked **"fragile"** when in any period check that dollar's effect falls below half its main size, or the other dollar's effect becomes the larger one. The note says which period is responsible. All checks are published.
+**How checks affect the verdict.** They never change it. If the verdict names a dollar, it is marked **"fragile"** when in any period check the other dollar's effect becomes the larger one with both versions of the gold rate. The note says which period is responsible. All checks are published.
 
-The tag is useful but not proof. In the trial it marked 0% to 8% of correct verdicts, and 9% to 39% of verdicts that named one dollar when both mattered equally.
+The tag is useful but not proof. In the simulation it marked 0% to 3% of correct verdicts, and 4% to 32% of verdicts that named one dollar when both mattered equally. So a missing tag does not prove that a verdict is solid.
 
 **Published studies.** The official-only model is compared with 0.25 after six months, and its twelve-month version with 0.43 to 0.53. The published models differ from ours in period and controls, so this is a rough comparison.
 
@@ -227,17 +233,49 @@ The tag is useful but not proof. In the trial it marked 0% to 8% of correct verd
 
 1. This file is approved and committed.
 2. `ramadan.csv`, the model code, `simulate.py` and the tests are written. Tests use made-up prices only.
-3. `simulate.py` sets the final widening factor and tests the 5% limit. The results are committed. If the factor is more than 0.3 away from 3.0, or the limit is broken, work stops for a new decision.
+3. `simulate.py` sets the final widening factors and tests the 5% limit. The results are committed. If the largest factor is more than 0.3 away from 3.0, or the limit is broken, work stops for a new decision.
 4. The model is run on real prices once, with every check above.
 5. Effects, ranges, the verdict and a run ID are saved to `fct_model_result`, in a part of the database that a rebuild does not delete. The run ID ties each result to the code version, the data files and the seed.
 
 **Tests that must pass before step 4:**
 - The model finds a known effect of 0.35 in made-up prices, on average within 0.03.
-- In the reference case, the widened ranges contain it in 93% to 99% of runs. The plan said 93% to 97%, but one shared factor makes some of the four ranges slightly too wide.
+- In the reference case, the widened ranges contain it in 93% to 99% of runs. The plan said 93% to 97%, but the factors are rounded up and cover four made-up worlds, so some ranges are slightly too wide.
 - With equal effects, a clear winner is named in no more than 5% of runs.
 - An effect of 0.30 on a move from 30.9 to 49.5 gives +15.2%.
 - A missing month removes two monthly changes.
 
 ## Change log
 
-None yet.
+Both changes were made on 26 December 2026, after the rules were approved and before the model was run on real food prices. They were chosen on made-up prices only. So "before" and "after" below are simulation results, not answers about Egypt.
+
+### 1. Each effect has its own widening factor
+
+**Reason.** One shared factor of 3.0 was set by the official effect, which needs the widest range. The street, combined and difference ranges were wider than they had to be, and that cost clear verdicts.
+
+**Before and after**, on the same made-up prices, with only one dollar mattering. The clear verdicts are averages over both dollars, both gold versions, and fast and slow prices:
+
+| | One factor (3.0) | Own factors |
+|---|---|---|
+| Clear and right, crisis months as calm as others | 62% | 66% |
+| Clear and right, twice as noisy | 22% | 25% |
+| Clear and right, three times as noisy | 11% | 13% |
+| Clear winner with equal effects, worst case (limit: 5%) | 3.5% | 4.0% |
+
+The gain is small. Most of the difficulty comes from the few crises in the data, so no fair test can remove it.
+
+**Tried and rejected:**
+- Shorter windows and weights that shrink with time. They find more winners when prices react fast. But they named a false winner in 7% to 24% of runs when one dollar worked more slowly.
+- Adding price months from 2010 to 2013. This gained about one point.
+- Giving crisis months less weight. No real gain.
+- A smaller factor for the difference. False winners went over the 5% limit.
+
+### 2. The "fragile" tag needs both gold versions, and only looks at the lead
+
+**Reason.** The old tag was set off by either gold version, and also when the effect fell below half its size. The verdict itself needs both versions to agree, so the tag was easier to set off than the verdict was to reach. The half-size part told almost nothing: it marked correct verdicts nearly as often as wrong ones.
+
+| Share of named verdicts marked | Before | After |
+|---|---|---|
+| One dollar matters and is named (false alarm) | 1–9% | 0–3% |
+| Both matter equally but one is named (caught) | 13–48% | 4–32% |
+
+This is a trade. False alarms fall by more than half, and the tag also catches fewer of the verdicts it should catch. The "before" run did not include slow prices for the first row, and the "after" run does.

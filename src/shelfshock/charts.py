@@ -22,7 +22,7 @@ import pandas as pd
 import psycopg
 from matplotlib.lines import Line2D
 
-from shelfshock import gold_check, load, m0, sources
+from shelfshock import gold_check, load, m0, sources, study
 from shelfshock.paths import ROOT
 
 OUT = ROOT / "docs" / "charts"
@@ -62,23 +62,18 @@ SOURCE = "Sources: CAPMAS, IMF, World Bank, Gramaty (CC BY 4.0). More: docs/char
 # --- numbers ---------------------------------------------------------------
 
 
-def _table(conn: psycopg.Connection, query: str) -> pd.DataFrame:
-    cur = conn.execute(query)
-    return pd.DataFrame(cur.fetchall(), columns=[c.name for c in cur.description])
-
-
 def monthly(conn: psycopg.Connection) -> pd.DataFrame:
     """One row per month: both dollars, total food and every food group."""
-    fx = _table(conn, "select month, official::float, street::float from marts.fct_fx_monthly")
-    cpi = _table(conn, "select month, food_group, level::float from marts.fct_cpi_monthly")
-    table = fx.set_index("month").join(cpi.pivot(index="month", columns="food_group", values="level"))
-    table.index = pd.PeriodIndex(table.index.astype(str), freq="M")
-    return table.rename(columns={"total": "food"}).sort_index()
+    fx = study.table(conn, "select month, official::float, street::float from marts.fct_fx_monthly")
+    fx = fx.set_index("month")
+    fx.index = pd.PeriodIndex(fx.index.astype(str), freq="M")
+    cpi = study.table(conn, "select month, food_group, level::float from marts.fct_cpi_monthly")
+    return fx.join(study.by_month(cpi)).rename(columns={"total": "food"}).sort_index()
 
 
 def item_prices(conn: psycopg.Connection) -> pd.DataFrame:
     """One row per item, one column per month, with label and exposure in the index."""
-    rows = _table(
+    rows = study.table(
         conn,
         "select exposure, label, month, price::float from marts.fct_price_monthly "
         "join marts.dim_item using (item)",

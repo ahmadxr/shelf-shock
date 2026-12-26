@@ -29,3 +29,16 @@ def official_monthly() -> pd.Series:
     return sources.imf("official_rate_average").combine_first(
         sources.worldbank_official_rate()
     ).rename("official")
+
+
+def corrected(street: pd.Series, gaps: pd.Series, reach: int = 3) -> pd.Series:
+    """The gold rate divided by one plus its average gap to the press quotes.
+
+    `gaps` has one value for each month with a quote. Months between two quoted
+    months at most `reach` apart use a straight line. All others stay as they are.
+    """
+    known = gaps.reindex(street.index)
+    line = known.interpolate()  # the months are evenly spaced
+    months = pd.Series(range(len(street)), street.index, dtype=float)
+    before, after = months.where(known.notna()).ffill(), months.where(known.notna()).bfill()
+    return (street / (1 + line.where(after - before <= reach).fillna(0))).rename("street_corrected")

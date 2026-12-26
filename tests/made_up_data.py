@@ -221,3 +221,28 @@ def write(folder: Path) -> Truth:
             out.writerow([path.relative_to(raw).as_posix(), "made up", "none", "2026-01-01T00:00:00Z",
                           len(body), hashlib.sha256(body).hexdigest()])
     return truth
+
+
+def drivers() -> pd.DataFrame:
+    """Made-up exchange rates and world prices, with two crises and a street premium in each."""
+    from shelfshock import study
+
+    rng = np.random.default_rng(11)
+    official = pd.Series(7.0, MONTHS)
+    for start, rate in (("2016-03", 8.8), ("2016-11", 15.0), ("2016-12", 18.0), ("2017-06", 17.8),
+                        ("2022-03", 18.4), ("2022-05", 19.0), ("2022-10", 20.5), ("2022-11", 24.4),
+                        ("2023-01", 29.0), ("2023-02", 30.6), ("2024-03", 45.0), ("2024-04", 48.0)):
+        official[month(start):] = rate
+    premium = pd.Series(0.0, MONTHS)
+    premium["2015-10":"2016-10"] = np.linspace(0.05, 0.6, 13)
+    premium["2022-04":"2022-12"] = np.linspace(0.05, 0.3, 9)
+    premium["2023-03":"2024-02"] = np.linspace(0.1, 1.0, 12)
+    calm = lambda size: np.exp(rng.normal(0, size, len(MONTHS)).cumsum())  # noqa: E731
+    official = official * calm(0.004)
+    out = pd.DataFrame({"official": official, "street": official * (1 + premium)})
+    out["street"] *= np.exp(rng.normal(0, 0.01, len(MONTHS)))
+    out["street_corrected"] = out["street"]
+    out.loc["2023-03":"2023-06", "street_corrected"] /= 1.1
+    out["world"] = 100 * calm(0.03)
+    out["diesel"] = study.diesel(MONTHS)
+    return out.join(study.calendar(MONTHS))
