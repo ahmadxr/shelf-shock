@@ -4,7 +4,7 @@ A US dollar in Egypt often has two prices: the official one at the bank, and the
 
 **Short answer: do not price food by the official dollar alone.** From March 2023 to February 2024 the official dollar stood still while food went up 41% and the street dollar 67%. Then the pound was floated, the official dollar jumped, and food hardly moved.
 
-![Two panels from January 2023 to December 2024. The official dollar is flat until the pound is floated on 6 March 2024, while the street dollar and food prices rise.](docs/charts/1_which_dollar.png)
+![Verdict: do not price food in Egypt by the official dollar alone. Five findings, each with bars for the official dollar, the street dollar and food. The numbers are in the table below.](docs/charts/5_verdict.png)
 
 The chart shows what moved together. It doesn't prove that the street dollar caused the rise.
 
@@ -23,12 +23,32 @@ It isn't only about imports. In the year to February 2024, potatoes and tomatoes
 
 So if you set food prices, watch both dollars. When they split, the official rate alone can hide a price rise.
 
-| Chart | Question |
-|---|---|
-| [Verdict](docs/charts/5_verdict.png) | What do we learn from all of it? |
-| [Five devaluations](docs/charts/2_five_devaluations.png) | How did food move after each one since 2016? |
-| [Food groups](docs/charts/3_food_groups.png) | How much did each food go up, and when? |
-| [Imported and local](docs/charts/4_imported_and_local.png) | Did imported food move differently? |
+### The charts behind it
+
+Click a chart to see it full size.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>What did food do while the official dollar stood still?</b><br>
+      <a href="docs/charts/1_which_dollar.png"><img src="docs/charts/1_which_dollar.png" alt="Official dollar, street dollar and food prices from January 2023 to December 2024" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <b>How did food move after each devaluation since 2016?</b><br>
+      <a href="docs/charts/2_five_devaluations.png"><img src="docs/charts/2_five_devaluations.png" alt="Food and both dollars around each of the five devaluations" width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>How much did each food go up, and when?</b><br>
+      <a href="docs/charts/3_food_groups.png"><img src="docs/charts/3_food_groups.png" alt="Six cards, one for each food group, from February 2022 to February 2025" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <b>Did imported food move differently?</b><br>
+      <a href="docs/charts/4_imported_and_local.png"><img src="docs/charts/4_imported_and_local.png" alt="Price changes of 14 items, grouped from mostly imported to local" width="100%"></a>
+    </td>
+  </tr>
+</table>
 
 ## Limits
 
