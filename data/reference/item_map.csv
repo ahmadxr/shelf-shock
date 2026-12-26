@@ -1,0 +1,15 @@
+item,label,capmas_series,exposure,world_price,cpi_group,fao_series,fao_product
+tea,Tea (packet),Pack of Tea,imported,"Tea, Mombasa",,,Tea (including mate)
+frozen_beef,Imported frozen beef,Imported frozen buffalo meat,imported,Beef **,meat,,Bovine Meat
+lentils,Whole lentils,Lentil,imported,,,,"Lentils, dry"
+sunflower_oil,Sunflower oil,Sun Flower Oil,imported,Sunflower oil,oils,,Sunflowerseed Oil
+corn_oil,Corn oil,Corn Oil,imported,Maize,oils,,Maize Germ Oil
+flour,Wheat flour 72% (unpacked),Unpacked Wheat Flour 72%,made_from_imports,"Wheat, US HRW",bread,flour,Wheat and products
+pasta,Pasta (unpacked),Unpacked Pasta,made_from_imports,"Wheat, US HRW",bread,,Wheat and products
+cottonseed_oil,Cottonseed oil blend,Cotton Seed Oil,made_from_imports,Soybean oil,oils,cottonseed_oil,Cottonseed Oil
+chicken,Farm chicken,Farm Chicken,made_from_imports,Maize + Soybean meal,meat,,Maize and products + Soyabeans
+sugar,Sugar (packed),Packed Sugar,government_influenced,"Sugar, world",sugar,sugar,Sugar (Raw Equivalent)
+rice,Rice (unpacked),Unpacked Rice,government_influenced,"Rice, Thai 5% ",bread,rice_unpacked,Rice and products
+fava,Dry fava beans,Broad Beans,imported,,,,"Broad beans and horse beans, dry"
+tomatoes,Tomatoes,Tomato,local,,vegetables,tomatoes,Tomatoes and products
+potatoes,Potatoes,Potato,local,,vegetables,potatoes,Potatoes and products

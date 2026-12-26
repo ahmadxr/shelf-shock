@@ -1,0 +1,115 @@
+# Shelf Shock: which dollar do Egypt's food prices follow?
+
+A US dollar in Egypt often has two prices: the official one at the bank, and the one people pay on the street. When they drift apart, which should a food company watch?
+
+**Short answer: do not price food by the official dollar alone.** From March 2023 to February 2024 the official dollar stood still while food went up 41% and the street dollar 67%. Then the pound was floated, the official dollar jumped, and food hardly moved.
+
+![Two panels from January 2023 to December 2024. The official dollar is flat until the pound is floated on 6 March 2024, while the street dollar and food prices rise.](docs/charts/1_which_dollar.png)
+
+The chart shows what moved together. It doesn't prove that the street dollar caused the rise.
+
+## What the data shows
+
+| | Period | Official dollar | Street dollar | Food |
+|---|---|---|---|---|
+| 1. The dollar more than tripled. Food rose a lot too, but less | Feb 2022 to Feb 2025 | +222% | +220% | **+150%** |
+| 2. Food kept rising while the official dollar was frozen | Mar 2023 to Feb 2024 | 0% | +67% | **+41%** |
+| 3. When the official dollar jumped, food hardly moved | Feb to Dec 2024 | +64% | −17% | **+2%** |
+| 4. But the street dollar can mislead too | Feb to Oct 2016 | +13% | +80% | **+15%** |
+
+Some foods rose far more than others. By February 2025, meat, bread and dairy cost about 2.8 times what they did in February 2022. Vegetables, sugar and oils cost less than twice as much.
+
+It isn't only about imports. In the year to February 2024, potatoes and tomatoes, which are grown in Egypt, went up about as much on average as the imported items. That's a weak test, though, with only two local items.
+
+So if you set food prices, watch both dollars. When they split, the official rate alone can hide a price rise.
+
+| Chart | Question |
+|---|---|
+| [Verdict](docs/charts/5_verdict.png) | What do we learn from all of it? |
+| [Five devaluations](docs/charts/2_five_devaluations.png) | How did food move after each one since 2016? |
+| [Food groups](docs/charts/3_food_groups.png) | How much did each food go up, and when? |
+| [Imported and local](docs/charts/4_imported_and_local.png) | Did imported food move differently? |
+
+## Limits
+
+- World prices, harvests, Ramadan and fuel move food prices too. Part of the 2023 rise may also be a late reaction to the official devaluations of October 2022 and January 2023.
+- The street dollar is an estimate. I found no public monthly series, so I worked it out from the price of gold in Egypt. I checked it against press quotes on 53 days, and the median gap is 2.8%. In April 2023 it was about 20% too high.
+- The 41% rise from March 2023 to February 2024 was uneven. Food was up 22% by January, and the rest came in February alone.
+- Most of the evidence comes from one crisis, 2022 to 2024. The 2016 episode points the other way.
+- All the food prices come from Egypt's statistics agency. I found no independent price data to check them against.
+- The food index covers the whole country, but the prices of single items cover cities only.
+- I haven't yet measured how much of a dollar rise reaches the shelf, or how fast.
+
+There are longer notes on [the charts](docs/charts/README.md) and [the data tests](docs/m0_results.md).
+
+## How it works
+
+```
+source files  ->  raw  ->  staging  ->  marts  ->  charts
+(saved once)      as       cleaned,     ready
+                  received corrected    to use
+```
+
+Python downloads each file once and records its address, date and fingerprint in [`data/manifest.csv`](data/manifest.csv). PostgreSQL then cleans and joins the data in [plain SQL](sql). If the data looks wrong, one of [six checks](sql/checks) stops the load and the old tables stay in place.
+
+The official tables contain mistakes. Two months of item prices were swapped, two minus signs were lost, and three months repeat the month before. I list every fix with its reason in [`corrections.csv`](data/reference/corrections.csv) and never change the raw files.
+
+Two short notes explain [why I chose this price source](docs/adr/0001-price-source.md) and [why I used gold for the street dollar](docs/adr/0002-street-dollar.md).
+
+## Run it yourself
+
+You need [uv](https://docs.astral.sh/uv/) and PostgreSQL 18, with its command-line tools on your path. If you don't have Python 3.12, uv installs it.
+
+1. Create a login and an empty database. The first command asks for a new password for `shelfshock`, and either may ask for your PostgreSQL admin password.
+
+   ```
+   createuser -U postgres --pwprompt shelfshock
+   createdb -U postgres --owner shelfshock shelfshock
+   ```
+
+2. Copy `.env.example` to `.env` and put the `shelfshock` password in it.
+
+3. Download the data, build the database and draw the charts.
+
+   ```
+   uv run python -m shelfshock.run --all
+   uv run python -m shelfshock.charts
+   ```
+
+4. Run the tests.
+
+   ```
+   uv run pytest
+   ```
+
+The load deletes and rebuilds its tables, so it only accepts a database whose name starts with `shelfshock`.
+
+The tests run on made-up data with the official tables' errors planted in it, then again on the real files once you've downloaded them. Without a database, the tests that need one are skipped.
+
+Your results may differ if a source has revised its data since I downloaded it. To see which files changed, compare the `sha256` column of `data/manifest.csv` before and after your download. The two IMF files always change, because they contain the time of the request.
+
+## Data and credits
+
+| Data | Source | Terms |
+|---|---|---|
+| Food price index and item prices | [CAPMAS](https://www.capmas.gov.eg/data/mainSubject/1/subSubject/13), Egypt's statistics agency | Credit required, no sale of the data |
+| Official exchange rate | [IMF](https://data.imf.org/) and [World Bank](https://datacatalog.worldbank.org/search/dataset/0037798/global-economic-monitor) | IMF: credit required, commercial reuse needs permission. World Bank: CC BY 4.0 |
+| Gold price in Egypt | [Gramaty](https://github.com/gramatyapp/egypt-gold-price-api) | CC BY 4.0 |
+| World gold price | [World Bank commodity prices](https://www.worldbank.org/en/research/commodity-markets) | World Bank: CC BY 4.0. The prices behind it come from the London gold market, which has its own terms |
+| Gaps in item prices, import shares | [FAO](https://fpma.fao.org/giews/fpmat4/global/) and [FAOSTAT](https://www.fao.org/faostat/) | CC BY 4.0 and FAO's database terms |
+| Checks only: food index (IMF) and food prices (WFP) | [IMF](https://data.imf.org/) and [WFP](https://data.humdata.org/dataset/wfp-food-prices-for-egypt) | IMF as above. WFP: CC BY-IGO |
+| Street dollar quotes | Egyptian and international press, [each with its link](data/reference/press_quotes.csv) | Facts quoted with a link |
+
+I rebuilt the food index from the published monthly and yearly changes, and calculated the street dollar myself. Neither is an official figure, and none of these organisations has reviewed this project.
+
+The downloaded tables aren't in this repository, because CAPMAS doesn't say whether they may be republished. The code gets them from the source.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The data keeps its sources' terms, listed above.
+
+## What comes next
+
+1. A model of how much of a dollar rise reaches food prices, and how fast, with a range around each estimate.
+2. A test of that model on months it hasn't seen.
+3. A dashboard and an Excel tool for "what if the dollar rises by 20%?"

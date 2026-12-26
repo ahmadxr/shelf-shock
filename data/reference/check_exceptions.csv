@@ -1,0 +1,31 @@
+check_name,series,month,reason
+gaps,fava,2014-04,CAPMAS published no price.
+gaps,fava,2014-05,CAPMAS published no price.
+gaps,fava,2025-09,CAPMAS published no price.
+gaps,frozen_beef,2024-03,CAPMAS published no price.
+gaps,frozen_beef,2025-02,CAPMAS published no price.
+gaps,potatoes,2024-05,CAPMAS published no price.
+gaps,chicken,2024-07,CAPMAS published no price.
+gaps,sunflower_oil,2026-03,CAPMAS published no price.
+gaps,corn_oil,2026-03,CAPMAS published no price.
+gaps,cottonseed_oil,2026-03,CAPMAS published no price.
+index_levels_and_rates,dairy_eggs,2024-03,"The published level for March 2024 is a misprint: it jumps and returns the next month. The index uses the monthly change."
+index_levels_and_rates,dairy_eggs,2024-04,"The published level returns from the March 2024 misprint. The index uses the monthly change."
+index_levels_and_rates,sugar,2024-08,"The published level for August 2024 is a misprint: it jumps and returns the next month. The index uses the monthly change."
+index_levels_and_rates,sugar,2024-09,"The published level returns from the August 2024 misprint. The index uses the monthly change."
+index_levels_and_rates,meat,2024-10,"The published level for October 2024 is a misprint: it jumps and returns the next month. The index uses the monthly change."
+index_levels_and_rates,meat,2024-11,"The published level returns from the October 2024 misprint. The index uses the monthly change."
+index_levels_and_rates,oils,2024-10,"The published level for October 2024 is a misprint: it jumps and returns the next month. The index uses the monthly change."
+index_levels_and_rates,oils,2024-11,"The published level returns from the October 2024 misprint. The index uses the monthly change."
+index_levels_and_rates,bread,2024-12,"The published level for December 2024 is a misprint: it jumps and returns the next month. The index uses the monthly change."
+index_levels_and_rates,bread,2025-01,"The published level returns from the December 2024 misprint. The index uses the monthly change."
+index_levels_and_rates,oils,2024-12,"The published level for December 2024 is a misprint: it jumps and returns the next month. The index uses the monthly change."
+index_levels_and_rates,oils,2025-01,"The published level returns from the December 2024 misprint. The index uses the monthly change."
+index_levels_and_rates,sugar,2024-12,"The published level for December 2024 is a misprint: it jumps and returns the next month. The index uses the monthly change."
+index_levels_and_rates,sugar,2025-01,"The published level returns from the December 2024 misprint. The index uses the monthly change."
+index_levels_and_rates,total,2024-12,"The published level for December 2024 is a misprint: it jumps and returns the next month. The index uses the monthly change."
+index_levels_and_rates,total,2025-01,"The published level returns from the December 2024 misprint. The index uses the monthly change."
+index_levels_and_rates,vegetables,2024-12,"The published level for December 2024 is a misprint: it jumps and returns the next month. The index uses the monthly change."
+index_levels_and_rates,vegetables,2025-01,"The published level returns from the December 2024 misprint. The index uses the monthly change."
+official_rates_disagree,official,2016-10,"The official rate was held near 8.86 all month. The World Bank's 9.25 is wrong. The IMF is used."
+official_rates_disagree,official,2016-11,"The pound was floated on 3 November, so the month's average depends on which days are counted. The IMF is used."

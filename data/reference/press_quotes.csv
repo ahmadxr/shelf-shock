@@ -1,0 +1,67 @@
+date,low,high,outlet,url,use,note
+2013-04-03,8.25,8.25,Daily News Egypt,https://dailynewsegypt.com/2013/04/03/us-dollar-soars-to-8-25-egyptian-pounds-on-black-market/,main,Figure is in the headline only
+2013-04-17,7.56,7.6,Daily News Egypt,https://dailynewsegypt.com/2013/04/17/dollar-price-jumps-22-piasters-on-black-market/,main,
+2013-12-18,7.4,7.4,Reuters via Daily News Egypt,https://dailynewsegypt.com/2013/12/19/egyptian-pound-down-at-forex-sale-for-second-time-in-two-days/,main,Midpoint of three traders
+2013-12-19,7.42,7.42,Reuters via Daily News Egypt,https://dailynewsegypt.com/2013/12/19/egyptian-pound-down-at-forex-sale-for-second-time-in-two-days/,main,Two traders
+2016-04-19,11,11,Daily News Egypt,https://www.dailynewsegypt.com/2016/04/19/us-dollar-records-egp-11-informal-market-tuesday-traders/,main,Several traders
+2016-04-21,11,11.15,AP via Fox News,https://www.foxnews.com/world/egypts-pound-flops-on-black-market-amid-exchange-crackdown,main,
+2016-05-31,11,11,Reuters via Ahram Online,https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=218990,main,One trader
+2016-07-21,11.85,12.05,Reuters via Gulf News,https://gulfnews.com/business/markets/egypts-black-market-dollar-hits-record-high-amid-devaluation-talk-1.1866590,main,Ten traders
+2016-08-09,12.65,12.65,Reuters via Gulf News,https://gulfnews.com/business/markets/egyptian-pound-weaker-on-black-market-but-official-rate-stable-1.1876411,main,One trader
+2016-08-14,12.5,12.5,Daily News Egypt,https://dailynewsegypt.com/2016/08/14/panic-dominates-punishment-toughened-currency-traders/,vague_date,Price some firms charge importers; no day given
+2016-09-19,12.5,12.5,Daily News Egypt,https://dailynewsegypt.com/2016/09/19/challenges-facing-egyptian-economy-eyes-dealers/,vague_date,"""In the past few weeks"""
+2016-10-02,13.4,13.4,Daily News Egypt,https://www.dailynewsegypt.com/2016/10/02/local-market-holds-breath-anticipation-large-devaluation-egyptian-pound/,vague_date,"""Recently"""
+2016-10-18,14.8,14.8,Ahram Online,https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=246044,main,
+2016-10-23,16,16,Daily News Egypt,https://www.dailynewsegypt.com/2016/10/23/looking-investment-safe-havens-egyptians-turn-away-us-dollar/,vague_date,"""This most recent period"""
+2016-10-30,17.5,18.2,Reuters via The New Arab,https://www.newarab.com/news/crisis-averted-egypt-caves-imf-floats-pound,main,"Bought at 17.5 to 17.85, sold at 18 to 18.2"
+2016-10-31,18.1,18.1,Daily News Egypt,https://dailynewsegypt.com/2016/11/02/588797/,main,
+2016-10-31,18.25,18.25,Reuters via Aswat Masriya,https://www.aswatmasriya.com/en/news/details/17943,main,
+2016-11-02,15.5,16,Daily News Egypt,https://dailynewsegypt.com/2016/11/02/588797/,main,Rate fell all day
+2016-11-02,15.5,16.5,Daily News Egypt,https://www.dailynewsegypt.com/2016/11/02/588630/,main,Rate fell all day
+2016-11-02,15.5,15.5,Reuters via Aswat Masriya,https://www.aswatmasriya.com/en/news/details/17943,main,Afternoon
+2016-11-02,11,13.5,Reuters via The New Arab,https://www.newarab.com/news/crisis-averted-egypt-caves-imf-floats-pound,main,"Evening: bought at 11 to 11.5, sold at 13 to 13.5"
+2022-12-03,28,30,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-thursday-3-december-2022,main,
+2022-12-07,28,30,Middle East Monitor,https://www.middleeastmonitor.com/20221207-egypt-pound-hits-record-low-amid-calls-to-fully-liberalise-exchange-rate/,main,Same article: gold traders use 35
+2022-12-10,32,33,Reuters via Al-Ain,https://al-ain.com/article/price-dollar-egypt-december-10-2022-pound-holding,main,
+2022-12-11,32,33,Reuters via Al-Ain,https://al-ain.com/article/price-dollar-today-egypt-sunday-december-11-2022,repeated_text,Same sentence as 10 December
+2022-12-15,32,36,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-thursday-15-december-2022,main,Social media prices; 38 quoted in Upper Egypt
+2022-12-24,30,33,Al-Ain,https://al-ain.com/article/price-dollar-today-egypt-saturday-december-24-2022,vague_date,"""These days""; the same page also repeats 32 to 36"
+2022-12-27,29,31,Al-Ain,https://al-ain.com/article/dollar-today-in-egypt-tuesday-december-27-2022,main,Another passage says 28 to 31
+2022-12-29,28.5,30,Al-Ain,https://al-ain.com/article/dollar-egp-rate-today-friday-30-december-2022,main,"""Last night"" in an article of 30 December"
+2023-03-04,32,32.5,Al-Ain,https://al-ain.com/article/price-dollar-today-tuesday-egypt-march-4-2023,main,
+2023-04-11,36,36.5,Al-Ain,https://al-ain.com/article/price-dollar-today-egypt-tuesday-11-april-2023,main,
+2023-04-13,36,36.5,Al-Ain,https://al-ain.com/article/price-dollar-today-egypt-thursday-13-april-2023,repeated_text,Same sentence as 11 April
+2023-04-15,36,36.5,Al-Ain,https://al-ain.com/article/price-dollar-today-egypt-saturday-15-april-2023,repeated_text,Same sentence as 11 April
+2023-04-19,37,37,Al-Ain,https://al-ain.com/article/price-dollar-today-egypt-wednesday-19-april-2023,main,Owner of an exchange firm
+2023-04-23,37,37,Al-Ain,https://al-ain.com/article/price-dollar-today-egypt-sunday-april-23-2023,main,
+2023-04-27,37,37,Al-Ain,https://al-ain.com/article/price-dollar-today-egypt-thursday-april-27-2023,main,
+2023-04-28,37,37,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-friday-28-april-2023,main,
+2023-04-30,40,40,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-sunday-30-april-2023,main,
+2023-05-14,38,38,New Zealand MFAT,https://www.mfat.govt.nz/en/trade/mfat-market-reports/egypt-its-about-the-long-game-june-2023,main,
+2023-06-17,36,40,Business Monthly,http://businessmonthlyeg.com/whats-the-egyptian-pounds-fair-value-against-the-greenback/,main,"36 for small deals, 40 for large"
+2023-09-03,39,40,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-sunday-3-september-2023,main,
+2023-09-10,40.5,41,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-sunday-10-september-2023,main,
+2023-10-05,40.5,40.5,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-thursday-5-october-2023,main,
+2023-10-18,42.5,42.5,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-wednesday-18-october-2023,main,
+2023-10-20,43,43.75,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-friday-20-october-2023,main,
+2023-10-22,43.75,43.75,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-sunday-22-october-2023,main,
+2023-10-23,43.75,44,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-monday-23-october-2023,main,
+2023-10-26,47,48,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-thursday-26-october-2023,main,
+2023-10-28,45,46,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-saturday-28-october-2023,main,
+2023-10-29,45,46,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-sunday-29-october-2023,main,
+2023-10-30,45.5,46.8,Al-Ain,https://al-ain.com/article/dollar-to-egp-rate-today-monday-30-october-2023,main,Trading described as paralysed
+2023-11-14,48.68,48.68,EnterpriseAM,https://enterpriseam.com/egypt/2023/11/14/amr-adib-takes-aim-at-the-egp-and-sugar-price-hikes/,main,Quoted by a television host
+2023-12-27,53,53,The National,https://www.thenationalnews.com/mena/egypt/2023/12/27/egypt-pound-dollar-exchange-rate-fx/,main,
+2024-01-14,53,54,Al-Ain,https://al-ain.com/article/dollar-today-egypt-sunday-january-14-2024,main,
+2024-01-15,53,54,Al-Ain,https://al-ain.com/article/dollar-today-egypt-monday-january-15-2024,repeated_text,Same sentence as 14 January
+2024-01-18,57,60,Al-Ain,https://al-ain.com/article/dollar-today-egypt-thursday-january-18-2024,main,
+2024-01-21,57,57,Al-Ain,https://al-ain.com/article/dollar-today-egypt-sunday-january-21-2024,main,
+2024-01-23,60,60,Al-Ain,https://al-ain.com/article/dollar-today-egypt-tuesday-january-23-2024,main,
+2024-01-24,65,65,Al-Ain,https://al-ain.com/article/dollar-today-egypt-wednesday-january-24-2024,main,
+2024-01-26,66.7,67.7,Al-Ain,https://al-ain.com/article/dollar-today-egypt-friday-january-26-2024,main,"Bought at 66.7, sold at 67.7"
+2024-01-27,67.3,67.3,Al-Ain,https://al-ain.com/article/price-dollar-today-egypt-saturday-january-27-2024,main,
+2024-01-28,67,67,Al-Ain,https://al-ain.com/article/dollar-today-egypt-sunday-january-28-2024,main,Dealers said few real trades
+2024-01-29,67,67,Al-Ain,https://al-ain.com/article/dollar-today-egypt-monday-january-29-2024,main,
+2024-02-12,60,65,Bloomberg via abokiFX,https://abokifx.com/news/how-to-tell-when-egypt-s-next-currency-devaluation-is-coming-punch?type=market,main,
+2024-02-23,65,65,The National,https://www.thenationalnews.com/business/economy/2024/02/27/uaes-35bn-investment-to-develop-ras-al-hikma-provides-lifeline-for-egypts-economy/,main,"One trader, reported on 27 February"
+2024-02-25,49,49,The National,https://www.thenationalnews.com/business/economy/2024/02/27/uaes-35bn-investment-to-develop-ras-al-hikma-provides-lifeline-for-egypts-economy/,main,"One trader, reported on 27 February"

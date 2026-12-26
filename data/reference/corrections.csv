@@ -1,0 +1,11 @@
+dataset,series,month,action,value,reason
+cpi,*,2020-06,swap_monthly_annual,,"Monthly and annual columns are exchanged in CAPMAS's tables. The annual column equals the monthly change in the published levels for 69 of 70 series."
+cpi,vegetables,2017-06,set_monthly,-4.1,"Minus sign lost (published 4.1). Annual rates for June 2017 imply -4.07, and every annual rate for the next 11 months agrees."
+cpi,dairy_eggs,2016-08,set_monthly,-0.7,"Minus sign lost (published 0.7). Annual rates for August 2016 imply -0.7, and every annual rate for the next 11 months agrees."
+cpi,total,2017-04,ignore_annual,,"Published 14.3. The monthly chain gives 44.2 and the IMF index 43.6. Not used in the chain."
+items,*,2013-01,swap_with,2014-01,"January 2013 and January 2014 are exchanged in CAPMAS's table. Exchanging them back improves 48 of 56 items and worsens none."
+items,*,2025-01,repeated_month,,"All 56 items repeat December 2024 exactly. FAO holds different values. Use FAO where it has the item, otherwise missing."
+items,*,2025-05,repeated_month,,"All 56 items repeat April 2025 exactly. FAO holds different values. Use FAO where it has the item, otherwise missing."
+items,*,2025-08,repeated_month,,"50 of 56 items repeat July 2025 exactly. FAO holds different values. Use FAO where it has the item, otherwise missing. Items that did change are kept."
+items,flour,2023-10,set_missing,,"25.88 between 19.44 and 19.61. FAO carries the same value, so the error is CAPMAS's own."
+items,lentils,2026-06,set_missing,,"51.34 between 64.93 and 65.24, while crushed lentils barely move (60.78, 61.03, 61.09)."

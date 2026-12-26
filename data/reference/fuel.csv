@@ -1,0 +1,15 @@
+date,diesel_before,diesel_after,source,second_source
+2014-07-05,1.10,1.80,https://www.thefuelprice.com/Feg/en/07-05-2014,https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=105481
+2016-11-04,1.80,2.35,https://www.dailynewsegypt.com/2016/11/06/fuel-subsidy-cost-increase-egp-64bn-following-pounds-flotation-petroleum-minister/,https://www.dailynewsegypt.com/2016/11/04/government-raises-fuel-prices/
+2017-06-29,2.35,3.65,https://www.dailynewsegypt.com/2017/06/29/government-raises-fuel-prices-gasoline-92-surges-egp-5/,https://www.aljazeera.com/economy/2017/6/29/egypt-raises-fuel-prices-for-second-time-in-months
+2018-06-16,3.65,5.50,https://www.dailynewsegypt.com/2018/06/16/government-reduces-fuel-subsides-by-16-66-raises-gasoline-92-to-egp-6-75/,https://www.thefuelprice.com/Feg/en/06-16-2018
+2019-07-05,5.50,6.75,https://www.dailynewsegypt.com/2019/07/05/egypt-slash-fuel-subsidies-raising-petrol-and-diesel-prices-by-25/,https://www.thefuelprice.com/Feg/en/07-05-2019
+2022-07-13,6.75,7.25,https://www.eglegypt.com/circular-no-1-2022-egypt-increases-fuel-prices-update/,https://www.thenationalnews.com/mena/egypt/2022/07/14/egypts-pm-seeks-to-reassure-egyptians-after-increasing-fuel-prices/
+2023-05-04,7.25,8.25,https://sis.gov.eg/en/media-center/news/egypt-to-save-20-in-diesel-subsidies-after-recent-price-increase-petroleum-ministry/,https://www.thefuelprice.com/Feg/en/03-22-2024
+2024-03-22,8.25,10.00,https://www.thefuelprice.com/Feg/en/03-22-2024,https://egyptianstreets.com/2024/10/18/egypt-increases-fuel-prices-by-up-to-egp-2-for-the-third-time-in-2024/
+2024-07-25,10.00,11.50,https://english.news.cn/africa/20240725/734d88aea3c44915a2a2f21c1dffb86e/c.html,https://www.thefuelprice.com/Feg/en/07-25-2024
+2024-10-18,11.50,13.50,https://www.arabnews.com/node/2575744/middle-east,https://egyptianstreets.com/2024/10/18/egypt-increases-fuel-prices-by-up-to-egp-2-for-the-third-time-in-2024/
+2025-04-11,13.50,15.50,https://www.thenationalnews.com/news/mena/2025/04/11/egypt-raises-fuel-prices-for-first-time-in-2025-as-subsidy-phase-out-continues/,https://egyptianstreets.com/2025/04/11/
+2025-10-17,15.50,17.50,https://egyptianstreets.com/2025/10/17/egypt-increases-domestic-fuel-prices-by-10-12-percent/,https://www.thefuelprice.com/Feg/en
+2026-03-10,17.50,20.50,https://english.aawsat.com/business/5249515-egypt-raises-fuel-prices-30-percent,https://www.thefuelprice.com/Feg/en
+2026-12-10,20.50,22.50,https://www.thenationalnews.com/news/mena/2026/12/10/egypt-raises-fuel-prices-by-about-10-in-second-increase-this-year/,https://www.thefuelprice.com/Feg/en

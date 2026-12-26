@@ -1,0 +1,738 @@
+product,element,year,thousand_tonnes,flag,fao_table
+Bovine Meat,exports,2014,1,I,FBS
+Bovine Meat,exports,2015,1,I,FBS
+Bovine Meat,exports,2016,1,I,FBS
+Bovine Meat,exports,2017,1,I,FBS
+Bovine Meat,exports,2018,1,I,FBS
+Bovine Meat,exports,2019,1,I,FBS
+Bovine Meat,exports,2020,2,I,FBS
+Bovine Meat,exports,2021,1,I,FBS
+Bovine Meat,exports,2022,1,I,FBS
+Bovine Meat,exports,2023,1,I,FBS
+Bovine Meat,exports,2024,4,I,FBS
+Bovine Meat,imports,2014,233,I,FBS
+Bovine Meat,imports,2015,445,I,FBS
+Bovine Meat,imports,2016,317,I,FBS
+Bovine Meat,imports,2017,311,I,FBS
+Bovine Meat,imports,2018,475,I,FBS
+Bovine Meat,imports,2019,325,I,FBS
+Bovine Meat,imports,2020,267,I,FBS
+Bovine Meat,imports,2021,174,I,FBS
+Bovine Meat,imports,2022,169,I,FBS
+Bovine Meat,imports,2023,137,I,FBS
+Bovine Meat,imports,2024,176,I,FBS
+Bovine Meat,production,2014,801,I,FBS
+Bovine Meat,production,2015,837,I,FBS
+Bovine Meat,production,2016,827,I,FBS
+Bovine Meat,production,2017,758,I,FBS
+Bovine Meat,production,2018,779,I,FBS
+Bovine Meat,production,2019,642,I,FBS
+Bovine Meat,production,2020,585,I,FBS
+Bovine Meat,production,2021,622,I,FBS
+Bovine Meat,production,2022,692,I,FBS
+Bovine Meat,production,2023,545,I,FBS
+Bovine Meat,production,2024,521,I,FBS
+Bovine Meat,stock_change,2014,-80,I,FBS
+Bovine Meat,stock_change,2015,-57,I,FBS
+Bovine Meat,stock_change,2016,-29,I,FBS
+Bovine Meat,stock_change,2017,-1,I,FBS
+Bovine Meat,stock_change,2018,0,I,FBS
+Bovine Meat,stock_change,2019,0,I,FBS
+Bovine Meat,stock_change,2020,0,I,FBS
+Bovine Meat,stock_change,2021,0,I,FBS
+Bovine Meat,stock_change,2022,27,I,FBS
+Bovine Meat,stock_change,2023,7,I,FBS
+Bovine Meat,stock_change,2024,7,I,FBS
+"Broad beans and horse beans, dry",exports,2014,19.912,A,TCL
+"Broad beans and horse beans, dry",exports,2015,14.4,E,TCL
+"Broad beans and horse beans, dry",exports,2016,36.1,E,TCL
+"Broad beans and horse beans, dry",exports,2017,66.587,X,TCL
+"Broad beans and horse beans, dry",exports,2018,42.944,X,TCL
+"Broad beans and horse beans, dry",exports,2019,71.022,A,TCL
+"Broad beans and horse beans, dry",exports,2020,62.283,I,TCL
+"Broad beans and horse beans, dry",exports,2021,100.593,I,TCL
+"Broad beans and horse beans, dry",exports,2022,140.807,I,TCL
+"Broad beans and horse beans, dry",exports,2023,171.423,I,TCL
+"Broad beans and horse beans, dry",exports,2024,217.793,I,TCL
+"Broad beans and horse beans, dry",imports,2014,402.0,E,TCL
+"Broad beans and horse beans, dry",imports,2015,373.0,E,TCL
+"Broad beans and horse beans, dry",imports,2016,294.0,E,TCL
+"Broad beans and horse beans, dry",imports,2017,326.871,X,TCL
+"Broad beans and horse beans, dry",imports,2018,412.144,I,TCL
+"Broad beans and horse beans, dry",imports,2019,309.355,I,TCL
+"Broad beans and horse beans, dry",imports,2020,265.043,I,TCL
+"Broad beans and horse beans, dry",imports,2021,258.504,I,TCL
+"Broad beans and horse beans, dry",imports,2022,334.173,I,TCL
+"Broad beans and horse beans, dry",imports,2023,234.729,I,TCL
+"Broad beans and horse beans, dry",imports,2024,309.475,I,TCL
+"Broad beans and horse beans, dry",production,2014,134.175,A,QCL
+"Broad beans and horse beans, dry",production,2015,119.85,A,QCL
+"Broad beans and horse beans, dry",production,2016,119.056,A,QCL
+"Broad beans and horse beans, dry",production,2017,170.456,A,QCL
+"Broad beans and horse beans, dry",production,2018,116.435,A,QCL
+"Broad beans and horse beans, dry",production,2019,100.35,A,QCL
+"Broad beans and horse beans, dry",production,2020,125.123,A,QCL
+"Broad beans and horse beans, dry",production,2021,132.21,A,QCL
+"Broad beans and horse beans, dry",production,2022,130.093,A,QCL
+"Broad beans and horse beans, dry",production,2023,163.036,A,QCL
+"Broad beans and horse beans, dry",production,2024,128.25,I,QCL
+Cottonseed,exports,2014,0,I,FBS
+Cottonseed,exports,2015,0,I,FBS
+Cottonseed,exports,2016,0,I,FBS
+Cottonseed,exports,2017,0,I,FBS
+Cottonseed,exports,2020,0,I,FBS
+Cottonseed,exports,2022,0,I,FBS
+Cottonseed,imports,2015,0,I,FBS
+Cottonseed,imports,2016,0,I,FBS
+Cottonseed,imports,2018,0,I,FBS
+Cottonseed,imports,2020,0,I,FBS
+Cottonseed,imports,2021,0,I,FBS
+Cottonseed,imports,2022,0,I,FBS
+Cottonseed,imports,2023,0,I,FBS
+Cottonseed,imports,2024,0,I,FBS
+Cottonseed,production,2014,164,I,FBS
+Cottonseed,production,2015,83,I,FBS
+Cottonseed,production,2016,62,I,FBS
+Cottonseed,production,2017,104,I,FBS
+Cottonseed,production,2018,160,I,FBS
+Cottonseed,production,2019,101,I,FBS
+Cottonseed,production,2020,101,I,FBS
+Cottonseed,production,2021,183,I,FBS
+Cottonseed,production,2022,258,I,FBS
+Cottonseed,production,2023,195,I,FBS
+Cottonseed,production,2024,141,I,FBS
+Cottonseed,stock_change,2014,-2,I,FBS
+Cottonseed,stock_change,2015,1,I,FBS
+Cottonseed,stock_change,2016,1,I,FBS
+Cottonseed,stock_change,2017,-1,I,FBS
+Cottonseed,stock_change,2018,0,I,FBS
+Cottonseed,stock_change,2019,0,I,FBS
+Cottonseed,stock_change,2020,0,I,FBS
+Cottonseed,stock_change,2021,0,I,FBS
+Cottonseed,stock_change,2022,0,I,FBS
+Cottonseed,stock_change,2023,0,I,FBS
+Cottonseed,stock_change,2024,0,I,FBS
+Cottonseed Oil,exports,2014,0,I,FBS
+Cottonseed Oil,exports,2015,0,I,FBS
+Cottonseed Oil,exports,2016,0,I,FBS
+Cottonseed Oil,exports,2017,0,I,FBS
+Cottonseed Oil,exports,2018,0,I,FBS
+Cottonseed Oil,exports,2019,0,I,FBS
+Cottonseed Oil,exports,2020,0,I,FBS
+Cottonseed Oil,exports,2021,1,I,FBS
+Cottonseed Oil,exports,2022,0,I,FBS
+Cottonseed Oil,exports,2023,0,I,FBS
+Cottonseed Oil,exports,2024,0,I,FBS
+Cottonseed Oil,imports,2014,0,I,FBS
+Cottonseed Oil,imports,2015,0,I,FBS
+Cottonseed Oil,imports,2016,0,I,FBS
+Cottonseed Oil,imports,2017,0,I,FBS
+Cottonseed Oil,imports,2018,1,I,FBS
+Cottonseed Oil,imports,2019,1,I,FBS
+Cottonseed Oil,imports,2021,0,I,FBS
+Cottonseed Oil,imports,2024,0,I,FBS
+Cottonseed Oil,production,2014,20,I,FBS
+Cottonseed Oil,production,2015,18,I,FBS
+Cottonseed Oil,production,2016,11,I,FBS
+Cottonseed Oil,production,2017,12,I,FBS
+Cottonseed Oil,production,2018,18,I,FBS
+Cottonseed Oil,production,2019,24,I,FBS
+Cottonseed Oil,production,2020,14,I,FBS
+Cottonseed Oil,production,2021,15,I,FBS
+Cottonseed Oil,production,2022,18,I,FBS
+Cottonseed Oil,production,2023,22,I,FBS
+Cottonseed Oil,production,2024,19,I,FBS
+Cottonseed Oil,stock_change,2014,0,I,FBS
+Cottonseed Oil,stock_change,2015,0,I,FBS
+Cottonseed Oil,stock_change,2016,0,I,FBS
+Cottonseed Oil,stock_change,2017,0,I,FBS
+Cottonseed Oil,stock_change,2018,0,I,FBS
+Cottonseed Oil,stock_change,2019,2,I,FBS
+Cottonseed Oil,stock_change,2020,-2,I,FBS
+Cottonseed Oil,stock_change,2021,-1,I,FBS
+Cottonseed Oil,stock_change,2022,1,I,FBS
+Cottonseed Oil,stock_change,2023,-1,I,FBS
+Cottonseed Oil,stock_change,2024,-1,I,FBS
+"Lentils, dry",exports,2014,4.488,X,TCL
+"Lentils, dry",exports,2015,7.227,X,TCL
+"Lentils, dry",exports,2016,2.873,X,TCL
+"Lentils, dry",exports,2017,2.739,X,TCL
+"Lentils, dry",exports,2018,16.945,I,TCL
+"Lentils, dry",exports,2019,17.401,A,TCL
+"Lentils, dry",exports,2020,7.78,I,TCL
+"Lentils, dry",exports,2021,15.317,I,TCL
+"Lentils, dry",exports,2022,9.722,I,TCL
+"Lentils, dry",exports,2023,12.798,I,TCL
+"Lentils, dry",exports,2024,28.975,I,TCL
+"Lentils, dry",imports,2014,133.663,X,TCL
+"Lentils, dry",imports,2015,126.176,X,TCL
+"Lentils, dry",imports,2016,110.069,X,TCL
+"Lentils, dry",imports,2017,81.666,X,TCL
+"Lentils, dry",imports,2018,99.427,I,TCL
+"Lentils, dry",imports,2019,36.655,I,TCL
+"Lentils, dry",imports,2020,40.382,I,TCL
+"Lentils, dry",imports,2021,45.221,I,TCL
+"Lentils, dry",imports,2022,39.308,I,TCL
+"Lentils, dry",imports,2023,46.771,I,TCL
+"Lentils, dry",imports,2024,64.103,I,TCL
+"Lentils, dry",production,2014,0.843,A,QCL
+"Lentils, dry",production,2015,1.25,A,QCL
+"Lentils, dry",production,2016,1.591,A,QCL
+"Lentils, dry",production,2017,2.381,A,QCL
+"Lentils, dry",production,2018,1.585,A,QCL
+"Lentils, dry",production,2019,1.279,A,QCL
+"Lentils, dry",production,2020,1.469,A,QCL
+"Lentils, dry",production,2021,0.527,A,QCL
+"Lentils, dry",production,2022,0.235,A,QCL
+"Lentils, dry",production,2023,0.49,A,QCL
+"Lentils, dry",production,2024,0.407,I,QCL
+Maize Germ Oil,exports,2014,3,I,FBS
+Maize Germ Oil,exports,2015,5,I,FBS
+Maize Germ Oil,exports,2016,12,I,FBS
+Maize Germ Oil,exports,2017,8,I,FBS
+Maize Germ Oil,exports,2018,7,I,FBS
+Maize Germ Oil,exports,2019,11,I,FBS
+Maize Germ Oil,exports,2020,11,I,FBS
+Maize Germ Oil,exports,2021,12,I,FBS
+Maize Germ Oil,exports,2022,7,I,FBS
+Maize Germ Oil,exports,2023,11,I,FBS
+Maize Germ Oil,exports,2024,14,I,FBS
+Maize Germ Oil,imports,2014,32,I,FBS
+Maize Germ Oil,imports,2015,41,I,FBS
+Maize Germ Oil,imports,2016,62,I,FBS
+Maize Germ Oil,imports,2017,48,I,FBS
+Maize Germ Oil,imports,2018,25,I,FBS
+Maize Germ Oil,imports,2019,49,I,FBS
+Maize Germ Oil,imports,2020,38,I,FBS
+Maize Germ Oil,imports,2021,35,I,FBS
+Maize Germ Oil,imports,2022,12,I,FBS
+Maize Germ Oil,imports,2023,27,I,FBS
+Maize Germ Oil,imports,2024,22,I,FBS
+Maize Germ Oil,stock_change,2014,0,I,FBS
+Maize Germ Oil,stock_change,2015,0,I,FBS
+Maize Germ Oil,stock_change,2016,12,I,FBS
+Maize Germ Oil,stock_change,2017,0,I,FBS
+Maize Germ Oil,stock_change,2018,-12,I,FBS
+Maize Germ Oil,stock_change,2019,0,I,FBS
+Maize Germ Oil,stock_change,2020,0,I,FBS
+Maize Germ Oil,stock_change,2021,0,I,FBS
+Maize Germ Oil,stock_change,2022,0,I,FBS
+Maize Germ Oil,stock_change,2023,0,I,FBS
+Maize Germ Oil,stock_change,2024,0,I,FBS
+Maize and products,exports,2014,5,I,FBS
+Maize and products,exports,2015,34,I,FBS
+Maize and products,exports,2016,48,I,FBS
+Maize and products,exports,2017,22,I,FBS
+Maize and products,exports,2018,53,I,FBS
+Maize and products,exports,2019,143,I,FBS
+Maize and products,exports,2020,106,I,FBS
+Maize and products,exports,2021,119,I,FBS
+Maize and products,exports,2022,128,I,FBS
+Maize and products,exports,2023,104,I,FBS
+Maize and products,exports,2024,160,I,FBS
+Maize and products,imports,2014,10548,I,FBS
+Maize and products,imports,2015,9887,I,FBS
+Maize and products,imports,2016,9606,I,FBS
+Maize and products,imports,2017,11304,I,FBS
+Maize and products,imports,2018,10430,I,FBS
+Maize and products,imports,2019,10312,I,FBS
+Maize and products,imports,2020,9784,I,FBS
+Maize and products,imports,2021,9964,I,FBS
+Maize and products,imports,2022,7825,I,FBS
+Maize and products,imports,2023,8337,I,FBS
+Maize and products,imports,2024,10300,I,FBS
+Maize and products,production,2014,8060,I,FBS
+Maize and products,production,2015,7803,I,FBS
+Maize and products,production,2016,7818,I,FBS
+Maize and products,production,2017,8543,I,FBS
+Maize and products,production,2018,5111,I,FBS
+Maize and products,production,2019,7593,I,FBS
+Maize and products,production,2020,7593,I,FBS
+Maize and products,production,2021,8036,I,FBS
+Maize and products,production,2022,6857,I,FBS
+Maize and products,production,2023,7447,I,FBS
+Maize and products,production,2024,7206,I,FBS
+Maize and products,stock_change,2014,3074,I,FBS
+Maize and products,stock_change,2015,636,I,FBS
+Maize and products,stock_change,2016,1230,I,FBS
+Maize and products,stock_change,2017,0,I,FBS
+Maize and products,stock_change,2018,-1888,I,FBS
+Maize and products,stock_change,2019,1804,I,FBS
+Maize and products,stock_change,2020,1303,I,FBS
+Maize and products,stock_change,2021,982,I,FBS
+Maize and products,stock_change,2022,-1987,I,FBS
+Maize and products,stock_change,2023,-498,I,FBS
+Maize and products,stock_change,2024,-235,I,FBS
+Potatoes and products,exports,2014,813,I,FBS
+Potatoes and products,exports,2015,704,I,FBS
+Potatoes and products,exports,2016,559,I,FBS
+Potatoes and products,exports,2017,785,I,FBS
+Potatoes and products,exports,2018,562,I,FBS
+Potatoes and products,exports,2019,837,I,FBS
+Potatoes and products,exports,2020,726,I,FBS
+Potatoes and products,exports,2021,707,I,FBS
+Potatoes and products,exports,2022,1053,I,FBS
+Potatoes and products,exports,2023,1041,I,FBS
+Potatoes and products,exports,2024,1188,I,FBS
+Potatoes and products,imports,2014,169,I,FBS
+Potatoes and products,imports,2015,131,I,FBS
+Potatoes and products,imports,2016,294,I,FBS
+Potatoes and products,imports,2017,174,I,FBS
+Potatoes and products,imports,2018,153,I,FBS
+Potatoes and products,imports,2019,165,I,FBS
+Potatoes and products,imports,2020,136,I,FBS
+Potatoes and products,imports,2021,168,I,FBS
+Potatoes and products,imports,2022,224,I,FBS
+Potatoes and products,imports,2023,146,I,FBS
+Potatoes and products,imports,2024,228,I,FBS
+Potatoes and products,production,2014,4611,I,FBS
+Potatoes and products,production,2015,4955,I,FBS
+Potatoes and products,production,2016,4113,I,FBS
+Potatoes and products,production,2017,4841,I,FBS
+Potatoes and products,production,2018,4960,I,FBS
+Potatoes and products,production,2019,5201,I,FBS
+Potatoes and products,production,2020,6786,I,FBS
+Potatoes and products,production,2021,6274,I,FBS
+Potatoes and products,production,2022,7210,I,FBS
+Potatoes and products,production,2023,8573,I,FBS
+Potatoes and products,production,2024,8082,I,FBS
+Potatoes and products,stock_change,2014,-177,I,FBS
+Potatoes and products,stock_change,2015,-176,I,FBS
+Potatoes and products,stock_change,2016,-142,I,FBS
+Potatoes and products,stock_change,2017,-140,I,FBS
+Potatoes and products,stock_change,2018,-170,I,FBS
+Potatoes and products,stock_change,2019,0,I,FBS
+Potatoes and products,stock_change,2020,1,I,FBS
+Potatoes and products,stock_change,2021,-1,I,FBS
+Potatoes and products,stock_change,2022,1,I,FBS
+Potatoes and products,stock_change,2023,1,I,FBS
+Potatoes and products,stock_change,2024,0,I,FBS
+Poultry Meat,exports,2014,1,I,FBS
+Poultry Meat,exports,2015,1,I,FBS
+Poultry Meat,exports,2016,1,I,FBS
+Poultry Meat,exports,2017,1,I,FBS
+Poultry Meat,exports,2018,2,I,FBS
+Poultry Meat,exports,2019,2,I,FBS
+Poultry Meat,exports,2020,3,I,FBS
+Poultry Meat,exports,2021,3,I,FBS
+Poultry Meat,exports,2022,3,I,FBS
+Poultry Meat,exports,2023,3,I,FBS
+Poultry Meat,exports,2024,12,I,FBS
+Poultry Meat,imports,2014,85,I,FBS
+Poultry Meat,imports,2015,80,I,FBS
+Poultry Meat,imports,2016,127,I,FBS
+Poultry Meat,imports,2017,133,I,FBS
+Poultry Meat,imports,2018,46,I,FBS
+Poultry Meat,imports,2019,36,I,FBS
+Poultry Meat,imports,2020,20,I,FBS
+Poultry Meat,imports,2021,26,I,FBS
+Poultry Meat,imports,2022,20,I,FBS
+Poultry Meat,imports,2023,25,I,FBS
+Poultry Meat,imports,2024,15,I,FBS
+Poultry Meat,production,2014,1152,I,FBS
+Poultry Meat,production,2015,1154,I,FBS
+Poultry Meat,production,2016,1127,I,FBS
+Poultry Meat,production,2017,1429,I,FBS
+Poultry Meat,production,2018,1451,I,FBS
+Poultry Meat,production,2019,1630,I,FBS
+Poultry Meat,production,2020,2121,I,FBS
+Poultry Meat,production,2021,2503,I,FBS
+Poultry Meat,production,2022,1999,I,FBS
+Poultry Meat,production,2023,2247,I,FBS
+Poultry Meat,production,2024,2677,I,FBS
+Poultry Meat,stock_change,2014,12,I,FBS
+Poultry Meat,stock_change,2015,16,I,FBS
+Poultry Meat,stock_change,2016,5,I,FBS
+Poultry Meat,stock_change,2017,7,I,FBS
+Poultry Meat,stock_change,2018,-215,I,FBS
+Poultry Meat,stock_change,2019,0,I,FBS
+Poultry Meat,stock_change,2020,8,I,FBS
+Poultry Meat,stock_change,2021,7,I,FBS
+Poultry Meat,stock_change,2022,0,I,FBS
+Poultry Meat,stock_change,2023,0,I,FBS
+Poultry Meat,stock_change,2024,0,I,FBS
+Rice and products,exports,2014,120,I,FBS
+Rice and products,exports,2015,199,I,FBS
+Rice and products,exports,2016,73,I,FBS
+Rice and products,exports,2017,45,I,FBS
+Rice and products,exports,2018,44,I,FBS
+Rice and products,exports,2019,74,I,FBS
+Rice and products,exports,2020,49,I,FBS
+Rice and products,exports,2021,51,I,FBS
+Rice and products,exports,2022,68,I,FBS
+Rice and products,exports,2023,6,I,FBS
+Rice and products,exports,2024,158,I,FBS
+Rice and products,imports,2014,47,I,FBS
+Rice and products,imports,2015,48,I,FBS
+Rice and products,imports,2016,70,I,FBS
+Rice and products,imports,2017,88,I,FBS
+Rice and products,imports,2018,1152,I,FBS
+Rice and products,imports,2019,704,I,FBS
+Rice and products,imports,2020,451,I,FBS
+Rice and products,imports,2021,477,I,FBS
+Rice and products,imports,2022,310,I,FBS
+Rice and products,imports,2023,317,I,FBS
+Rice and products,imports,2024,253,I,FBS
+Rice and products,production,2014,5467,I,FBS
+Rice and products,production,2015,4818,I,FBS
+Rice and products,production,2016,5309,I,FBS
+Rice and products,production,2017,4961,I,FBS
+Rice and products,production,2018,3124,I,FBS
+Rice and products,production,2019,4804,I,FBS
+Rice and products,production,2020,4804,I,FBS
+Rice and products,production,2021,4242,I,FBS
+Rice and products,production,2022,4301,I,FBS
+Rice and products,production,2023,6229,I,FBS
+Rice and products,production,2024,6430,I,FBS
+Rice and products,stock_change,2014,268,I,FBS
+Rice and products,stock_change,2015,-574,I,FBS
+Rice and products,stock_change,2016,-72,I,FBS
+Rice and products,stock_change,2017,-442,I,FBS
+Rice and products,stock_change,2018,-542,I,FBS
+Rice and products,stock_change,2019,472,I,FBS
+Rice and products,stock_change,2020,-228,I,FBS
+Rice and products,stock_change,2021,-245,I,FBS
+Rice and products,stock_change,2022,-19,I,FBS
+Rice and products,stock_change,2023,-213,I,FBS
+Rice and products,stock_change,2024,-131,I,FBS
+Soyabean Oil,exports,2014,96,I,FBS
+Soyabean Oil,exports,2015,31,I,FBS
+Soyabean Oil,exports,2016,37,I,FBS
+Soyabean Oil,exports,2017,40,I,FBS
+Soyabean Oil,exports,2018,32,I,FBS
+Soyabean Oil,exports,2019,126,I,FBS
+Soyabean Oil,exports,2020,170,I,FBS
+Soyabean Oil,exports,2021,205,I,FBS
+Soyabean Oil,exports,2022,52,I,FBS
+Soyabean Oil,exports,2023,76,I,FBS
+Soyabean Oil,exports,2024,166,I,FBS
+Soyabean Oil,imports,2014,100,I,FBS
+Soyabean Oil,imports,2015,325,I,FBS
+Soyabean Oil,imports,2016,253,I,FBS
+Soyabean Oil,imports,2017,147,I,FBS
+Soyabean Oil,imports,2018,123,I,FBS
+Soyabean Oil,imports,2019,227,I,FBS
+Soyabean Oil,imports,2020,412,I,FBS
+Soyabean Oil,imports,2021,412,I,FBS
+Soyabean Oil,imports,2022,256,I,FBS
+Soyabean Oil,imports,2023,279,I,FBS
+Soyabean Oil,imports,2024,117,I,FBS
+Soyabean Oil,production,2014,297,I,FBS
+Soyabean Oil,production,2015,316,I,FBS
+Soyabean Oil,production,2016,208,I,FBS
+Soyabean Oil,production,2017,358,I,FBS
+Soyabean Oil,production,2018,560,I,FBS
+Soyabean Oil,production,2019,653,I,FBS
+Soyabean Oil,production,2020,697,I,FBS
+Soyabean Oil,production,2021,718,I,FBS
+Soyabean Oil,production,2022,672,I,FBS
+Soyabean Oil,production,2023,394,I,FBS
+Soyabean Oil,production,2024,563,I,FBS
+Soyabean Oil,stock_change,2014,38,I,FBS
+Soyabean Oil,stock_change,2015,-115,I,FBS
+Soyabean Oil,stock_change,2016,-17,I,FBS
+Soyabean Oil,stock_change,2017,74,I,FBS
+Soyabean Oil,stock_change,2018,-64,I,FBS
+Soyabean Oil,stock_change,2019,50,I,FBS
+Soyabean Oil,stock_change,2020,-42,I,FBS
+Soyabean Oil,stock_change,2021,-43,I,FBS
+Soyabean Oil,stock_change,2022,-10,I,FBS
+Soyabean Oil,stock_change,2023,-18,I,FBS
+Soyabean Oil,stock_change,2024,28,I,FBS
+Soyabeans,exports,2014,0,I,FBS
+Soyabeans,exports,2015,0,I,FBS
+Soyabeans,exports,2016,1,I,FBS
+Soyabeans,exports,2017,1,I,FBS
+Soyabeans,exports,2018,1,I,FBS
+Soyabeans,exports,2019,1,I,FBS
+Soyabeans,exports,2020,0,I,FBS
+Soyabeans,exports,2021,0,I,FBS
+Soyabeans,exports,2022,0,I,FBS
+Soyabeans,exports,2023,0,I,FBS
+Soyabeans,exports,2024,0,I,FBS
+Soyabeans,imports,2014,1794,I,FBS
+Soyabeans,imports,2015,1764,I,FBS
+Soyabeans,imports,2016,1775,I,FBS
+Soyabeans,imports,2017,2021,I,FBS
+Soyabeans,imports,2018,3633,I,FBS
+Soyabeans,imports,2019,4257,I,FBS
+Soyabeans,imports,2020,4063,I,FBS
+Soyabeans,imports,2021,4100,I,FBS
+Soyabeans,imports,2022,3715,I,FBS
+Soyabeans,imports,2023,2921,I,FBS
+Soyabeans,imports,2024,3365,I,FBS
+Soyabeans,production,2014,40,I,FBS
+Soyabeans,production,2015,47,I,FBS
+Soyabeans,production,2016,45,I,FBS
+Soyabeans,production,2017,36,I,FBS
+Soyabeans,production,2018,47,I,FBS
+Soyabeans,production,2019,36,I,FBS
+Soyabeans,production,2020,36,I,FBS
+Soyabeans,production,2021,63,I,FBS
+Soyabeans,production,2022,117,I,FBS
+Soyabeans,production,2023,188,I,FBS
+Soyabeans,production,2024,75,I,FBS
+Soyabeans,stock_change,2014,0,I,FBS
+Soyabeans,stock_change,2015,0,I,FBS
+Soyabeans,stock_change,2016,255,I,FBS
+Soyabeans,stock_change,2017,-255,I,FBS
+Soyabeans,stock_change,2018,0,I,FBS
+Soyabeans,stock_change,2019,52,I,FBS
+Soyabeans,stock_change,2020,-33,I,FBS
+Soyabeans,stock_change,2021,-59,I,FBS
+Soyabeans,stock_change,2022,0,I,FBS
+Soyabeans,stock_change,2023,367,I,FBS
+Soyabeans,stock_change,2024,-367,I,FBS
+Sugar (Raw Equivalent),exports,2014,332,I,FBS
+Sugar (Raw Equivalent),exports,2015,291,I,FBS
+Sugar (Raw Equivalent),exports,2016,472,I,FBS
+Sugar (Raw Equivalent),exports,2017,449,I,FBS
+Sugar (Raw Equivalent),exports,2018,503,I,FBS
+Sugar (Raw Equivalent),exports,2019,345,I,FBS
+Sugar (Raw Equivalent),exports,2020,349,I,FBS
+Sugar (Raw Equivalent),exports,2021,349,I,FBS
+Sugar (Raw Equivalent),exports,2022,413,I,FBS
+Sugar (Raw Equivalent),exports,2023,696,I,FBS
+Sugar (Raw Equivalent),exports,2024,640,I,FBS
+Sugar (Raw Equivalent),imports,2014,819,I,FBS
+Sugar (Raw Equivalent),imports,2015,1102,I,FBS
+Sugar (Raw Equivalent),imports,2016,1333,I,FBS
+Sugar (Raw Equivalent),imports,2017,1232,I,FBS
+Sugar (Raw Equivalent),imports,2018,1380,I,FBS
+Sugar (Raw Equivalent),imports,2019,610,I,FBS
+Sugar (Raw Equivalent),imports,2020,155,I,FBS
+Sugar (Raw Equivalent),imports,2021,232,I,FBS
+Sugar (Raw Equivalent),imports,2022,193,I,FBS
+Sugar (Raw Equivalent),imports,2023,438,I,FBS
+Sugar (Raw Equivalent),imports,2024,840,I,FBS
+Sugar (Raw Equivalent),production,2014,2114,I,FBS
+Sugar (Raw Equivalent),production,2015,2485,I,FBS
+Sugar (Raw Equivalent),production,2016,2500,I,FBS
+Sugar (Raw Equivalent),production,2017,2550,I,FBS
+Sugar (Raw Equivalent),production,2018,2600,I,FBS
+Sugar (Raw Equivalent),production,2019,2600,I,FBS
+Sugar (Raw Equivalent),production,2020,2900,I,FBS
+Sugar (Raw Equivalent),production,2021,2780,I,FBS
+Sugar (Raw Equivalent),production,2022,2460,I,FBS
+Sugar (Raw Equivalent),production,2023,2850,I,FBS
+Sugar (Raw Equivalent),production,2024,2600,I,FBS
+Sugar (Raw Equivalent),stock_change,2014,-288,I,FBS
+Sugar (Raw Equivalent),stock_change,2015,133,I,FBS
+Sugar (Raw Equivalent),stock_change,2016,52,I,FBS
+Sugar (Raw Equivalent),stock_change,2017,-78,I,FBS
+Sugar (Raw Equivalent),stock_change,2018,31,I,FBS
+Sugar (Raw Equivalent),stock_change,2019,-274,I,FBS
+Sugar (Raw Equivalent),stock_change,2020,120,I,FBS
+Sugar (Raw Equivalent),stock_change,2021,-120,I,FBS
+Sugar (Raw Equivalent),stock_change,2022,-172,I,FBS
+Sugar (Raw Equivalent),stock_change,2023,48,I,FBS
+Sugar (Raw Equivalent),stock_change,2024,14,I,FBS
+Sunflower seed,exports,2014,4,I,FBS
+Sunflower seed,exports,2015,3,I,FBS
+Sunflower seed,exports,2016,2,I,FBS
+Sunflower seed,exports,2017,3,I,FBS
+Sunflower seed,exports,2018,3,I,FBS
+Sunflower seed,exports,2019,4,I,FBS
+Sunflower seed,exports,2020,3,I,FBS
+Sunflower seed,exports,2021,3,I,FBS
+Sunflower seed,exports,2022,6,I,FBS
+Sunflower seed,exports,2023,19,I,FBS
+Sunflower seed,exports,2024,17,I,FBS
+Sunflower seed,imports,2014,43,I,FBS
+Sunflower seed,imports,2015,58,I,FBS
+Sunflower seed,imports,2016,53,I,FBS
+Sunflower seed,imports,2017,89,I,FBS
+Sunflower seed,imports,2018,90,I,FBS
+Sunflower seed,imports,2019,103,I,FBS
+Sunflower seed,imports,2020,63,I,FBS
+Sunflower seed,imports,2021,44,I,FBS
+Sunflower seed,imports,2022,26,I,FBS
+Sunflower seed,imports,2023,7,I,FBS
+Sunflower seed,imports,2024,8,I,FBS
+Sunflower seed,production,2014,22,I,FBS
+Sunflower seed,production,2015,22,I,FBS
+Sunflower seed,production,2016,19,I,FBS
+Sunflower seed,production,2017,20,I,FBS
+Sunflower seed,production,2018,21,I,FBS
+Sunflower seed,production,2019,21,I,FBS
+Sunflower seed,production,2020,21,I,FBS
+Sunflower seed,production,2021,22,I,FBS
+Sunflower seed,production,2022,59,I,FBS
+Sunflower seed,production,2023,107,I,FBS
+Sunflower seed,production,2024,118,I,FBS
+Sunflower seed,stock_change,2014,-51,I,FBS
+Sunflower seed,stock_change,2015,-25,I,FBS
+Sunflower seed,stock_change,2016,0,I,FBS
+Sunflower seed,stock_change,2017,0,I,FBS
+Sunflower seed,stock_change,2018,0,I,FBS
+Sunflower seed,stock_change,2019,-1,I,FBS
+Sunflower seed,stock_change,2020,-2,I,FBS
+Sunflower seed,stock_change,2021,-8,I,FBS
+Sunflower seed,stock_change,2022,32,I,FBS
+Sunflower seed,stock_change,2023,11,I,FBS
+Sunflower seed,stock_change,2024,-32,I,FBS
+Sunflowerseed Oil,exports,2014,26,I,FBS
+Sunflowerseed Oil,exports,2015,24,I,FBS
+Sunflowerseed Oil,exports,2016,25,I,FBS
+Sunflowerseed Oil,exports,2017,32,I,FBS
+Sunflowerseed Oil,exports,2018,21,I,FBS
+Sunflowerseed Oil,exports,2019,51,I,FBS
+Sunflowerseed Oil,exports,2020,36,I,FBS
+Sunflowerseed Oil,exports,2021,36,I,FBS
+Sunflowerseed Oil,exports,2022,23,I,FBS
+Sunflowerseed Oil,exports,2023,51,I,FBS
+Sunflowerseed Oil,exports,2024,85,I,FBS
+Sunflowerseed Oil,imports,2014,437,I,FBS
+Sunflowerseed Oil,imports,2015,160,I,FBS
+Sunflowerseed Oil,imports,2016,119,I,FBS
+Sunflowerseed Oil,imports,2017,332,I,FBS
+Sunflowerseed Oil,imports,2018,262,I,FBS
+Sunflowerseed Oil,imports,2019,355,I,FBS
+Sunflowerseed Oil,imports,2020,332,I,FBS
+Sunflowerseed Oil,imports,2021,221,I,FBS
+Sunflowerseed Oil,imports,2022,239,I,FBS
+Sunflowerseed Oil,imports,2023,479,I,FBS
+Sunflowerseed Oil,imports,2024,695,I,FBS
+Sunflowerseed Oil,production,2014,23,I,FBS
+Sunflowerseed Oil,production,2015,24,I,FBS
+Sunflowerseed Oil,production,2016,24,I,FBS
+Sunflowerseed Oil,production,2017,28,I,FBS
+Sunflowerseed Oil,production,2018,36,I,FBS
+Sunflowerseed Oil,production,2019,14,I,FBS
+Sunflowerseed Oil,production,2020,9,I,FBS
+Sunflowerseed Oil,production,2021,9,I,FBS
+Sunflowerseed Oil,production,2022,9,I,FBS
+Sunflowerseed Oil,production,2023,3,I,FBS
+Sunflowerseed Oil,production,2024,3,I,FBS
+Sunflowerseed Oil,stock_change,2014,92,I,FBS
+Sunflowerseed Oil,stock_change,2015,-82,I,FBS
+Sunflowerseed Oil,stock_change,2016,-118,I,FBS
+Sunflowerseed Oil,stock_change,2017,8,I,FBS
+Sunflowerseed Oil,stock_change,2018,13,I,FBS
+Sunflowerseed Oil,stock_change,2019,-40,I,FBS
+Sunflowerseed Oil,stock_change,2020,-13,I,FBS
+Sunflowerseed Oil,stock_change,2021,3,I,FBS
+Sunflowerseed Oil,stock_change,2022,-10,I,FBS
+Sunflowerseed Oil,stock_change,2023,80,I,FBS
+Sunflowerseed Oil,stock_change,2024,104,I,FBS
+Tea (including mate),exports,2014,3,I,FBS
+Tea (including mate),exports,2015,2,I,FBS
+Tea (including mate),exports,2016,3,I,FBS
+Tea (including mate),exports,2017,1,I,FBS
+Tea (including mate),exports,2018,1,I,FBS
+Tea (including mate),exports,2019,2,I,FBS
+Tea (including mate),exports,2020,2,I,FBS
+Tea (including mate),exports,2021,2,I,FBS
+Tea (including mate),exports,2022,3,I,FBS
+Tea (including mate),exports,2023,3,I,FBS
+Tea (including mate),exports,2024,5,I,FBS
+Tea (including mate),imports,2014,103,I,FBS
+Tea (including mate),imports,2015,88,I,FBS
+Tea (including mate),imports,2016,89,I,FBS
+Tea (including mate),imports,2017,97,I,FBS
+Tea (including mate),imports,2018,80,I,FBS
+Tea (including mate),imports,2019,109,I,FBS
+Tea (including mate),imports,2020,76,I,FBS
+Tea (including mate),imports,2021,78,I,FBS
+Tea (including mate),imports,2022,96,I,FBS
+Tea (including mate),imports,2023,91,I,FBS
+Tea (including mate),imports,2024,97,I,FBS
+Tea (including mate),stock_change,2014,-4,I,FBS
+Tea (including mate),stock_change,2015,-16,I,FBS
+Tea (including mate),stock_change,2016,0,I,FBS
+Tea (including mate),stock_change,2017,0,I,FBS
+Tea (including mate),stock_change,2018,0,I,FBS
+Tea (including mate),stock_change,2019,0,I,FBS
+Tea (including mate),stock_change,2020,0,I,FBS
+Tea (including mate),stock_change,2021,0,I,FBS
+Tea (including mate),stock_change,2022,0,I,FBS
+Tea (including mate),stock_change,2023,0,I,FBS
+Tea (including mate),stock_change,2024,0,I,FBS
+Tomatoes and products,exports,2014,86,I,FBS
+Tomatoes and products,exports,2015,96,I,FBS
+Tomatoes and products,exports,2016,96,I,FBS
+Tomatoes and products,exports,2017,45,I,FBS
+Tomatoes and products,exports,2018,53,I,FBS
+Tomatoes and products,exports,2019,149,I,FBS
+Tomatoes and products,exports,2020,128,I,FBS
+Tomatoes and products,exports,2021,182,I,FBS
+Tomatoes and products,exports,2022,225,I,FBS
+Tomatoes and products,exports,2023,290,I,FBS
+Tomatoes and products,exports,2024,253,I,FBS
+Tomatoes and products,imports,2014,14,I,FBS
+Tomatoes and products,imports,2015,25,I,FBS
+Tomatoes and products,imports,2016,30,I,FBS
+Tomatoes and products,imports,2017,16,I,FBS
+Tomatoes and products,imports,2018,21,I,FBS
+Tomatoes and products,imports,2019,48,I,FBS
+Tomatoes and products,imports,2020,25,I,FBS
+Tomatoes and products,imports,2021,14,I,FBS
+Tomatoes and products,imports,2022,32,I,FBS
+Tomatoes and products,imports,2023,23,I,FBS
+Tomatoes and products,imports,2024,18,I,FBS
+Tomatoes and products,production,2014,8288,I,FBS
+Tomatoes and products,production,2015,7738,I,FBS
+Tomatoes and products,production,2016,7321,I,FBS
+Tomatoes and products,production,2017,6729,I,FBS
+Tomatoes and products,production,2018,6778,I,FBS
+Tomatoes and products,production,2019,6814,I,FBS
+Tomatoes and products,production,2020,6494,I,FBS
+Tomatoes and products,production,2021,6389,I,FBS
+Tomatoes and products,production,2022,6368,I,FBS
+Tomatoes and products,production,2023,7116,I,FBS
+Tomatoes and products,production,2024,7521,I,FBS
+Tomatoes and products,stock_change,2014,1,I,FBS
+Tomatoes and products,stock_change,2015,1,I,FBS
+Tomatoes and products,stock_change,2016,0,I,FBS
+Tomatoes and products,stock_change,2017,1,I,FBS
+Tomatoes and products,stock_change,2018,-1,I,FBS
+Tomatoes and products,stock_change,2019,0,I,FBS
+Tomatoes and products,stock_change,2020,1,I,FBS
+Tomatoes and products,stock_change,2021,0,I,FBS
+Tomatoes and products,stock_change,2022,0,I,FBS
+Tomatoes and products,stock_change,2023,0,I,FBS
+Tomatoes and products,stock_change,2024,0,I,FBS
+Wheat and products,exports,2014,251,I,FBS
+Wheat and products,exports,2015,344,I,FBS
+Wheat and products,exports,2016,344,I,FBS
+Wheat and products,exports,2017,421,I,FBS
+Wheat and products,exports,2018,420,I,FBS
+Wheat and products,exports,2019,1087,I,FBS
+Wheat and products,exports,2020,746,I,FBS
+Wheat and products,exports,2021,886,I,FBS
+Wheat and products,exports,2022,530,I,FBS
+Wheat and products,exports,2023,1269,I,FBS
+Wheat and products,exports,2024,1749,I,FBS
+Wheat and products,imports,2014,11871,I,FBS
+Wheat and products,imports,2015,10791,I,FBS
+Wheat and products,imports,2016,11439,I,FBS
+Wheat and products,imports,2017,10432,I,FBS
+Wheat and products,imports,2018,9593,I,FBS
+Wheat and products,imports,2019,10867,I,FBS
+Wheat and products,imports,2020,9920,I,FBS
+Wheat and products,imports,2021,7016,I,FBS
+Wheat and products,imports,2022,8377,I,FBS
+Wheat and products,imports,2023,8377,I,FBS
+Wheat and products,imports,2024,13430,I,FBS
+Wheat and products,production,2014,8804,I,FBS
+Wheat and products,production,2015,9612,I,FBS
+Wheat and products,production,2016,9344,I,FBS
+Wheat and products,production,2017,8423,I,FBS
+Wheat and products,production,2018,8349,I,FBS
+Wheat and products,production,2019,8574,I,FBS
+Wheat and products,production,2020,9117,I,FBS
+Wheat and products,production,2021,9863,I,FBS
+Wheat and products,production,2022,9654,I,FBS
+Wheat and products,production,2023,9097,I,FBS
+Wheat and products,production,2024,9437,I,FBS
+Wheat and products,stock_change,2014,236,I,FBS
+Wheat and products,stock_change,2015,364,I,FBS
+Wheat and products,stock_change,2016,-588,I,FBS
+Wheat and products,stock_change,2017,278,I,FBS
+Wheat and products,stock_change,2018,-393,I,FBS
+Wheat and products,stock_change,2019,306,I,FBS
+Wheat and products,stock_change,2020,-152,I,FBS
+Wheat and products,stock_change,2021,-576,I,FBS
+Wheat and products,stock_change,2022,144,I,FBS
+Wheat and products,stock_change,2023,-1341,I,FBS
+Wheat and products,stock_change,2024,2547,I,FBS
